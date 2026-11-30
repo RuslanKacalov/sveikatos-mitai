@@ -58,3 +58,7 @@ DI gali padėti parengti pirminę santrauką, tačiau kiekvienas šaltinis ir sv
 ## 7. Atsakymas pasiūlymo autoriui
 
 Issue pažymima kaip priimta, atmesta arba sujungta su esamu įrašu, pateikiant trumpą paaiškinimą. Pasiūlymo pateikimas negarantuoja, kad straipsnis bus sukurtas.
+
+## Redakcinės užduoties registravimas
+
+Kiekvienam pilnam auditui, šaltinio įspėjimui, recenzijai ar reikšmingam pataisymui naudokite GitHub Issue šabloną „Redakcinė užduotis“. Vienas Issue = viena aiški užduotis. Privalomi darbo laukai, būsenos, prioritetai ir kokybės kontrolinis sąrašas aprašyti `docs/redakcijos-darbo-registras.md`. Užduoties uždarymas nėra automatinis viešas patvirtinimas: viešas pataisymas įrašomas tik tada, kai straipsnis iš tiesų atnaujintas ir pridėtas į `src/data/pataisymai.json`.
