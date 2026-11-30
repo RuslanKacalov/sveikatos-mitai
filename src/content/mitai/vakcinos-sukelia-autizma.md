@@ -26,7 +26,7 @@ saltiniai:
     leidinys: Annals of Internal Medicine
     pmid: "30831578"
     doi: 10.7326/M18-2101
-    tipas: kohortinis
+    tipas: stebejimo
     patikrinta: true
   - pavadinimas: "Vaccines, thiomersal and autism spectrum disorder: evidence review 2010-2025"
     autoriai: World Health Organization
