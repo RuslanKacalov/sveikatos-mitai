@@ -1,0 +1,31 @@
+name: Pasiūlyti naują teiginį tikrinimui
+description: Pasiūlyk sveikatos mitą ar populiarų teiginį, kurį verta patikrinti.
+title: "[Naujas teiginys] "
+labels: ["naujas-teiginys"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pateik viešai skelbiamą teiginį, o ne asmeninį medicininį klausimą. Nesiųsk savo ar kitų žmonių sveikatos duomenų.
+  - type: input
+    id: claim
+    attributes:
+      label: Tikslus teiginys
+      description: Ką tiksliai žmonės teigia apie sveikatą?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Kur jį matei?
+      description: Vieša nuoroda į įrašą, vaizdo įrašą, reklamą ar straipsnį.
+  - type: textarea
+    id: why
+    attributes:
+      label: Kodėl verta tai patikrinti?
+      description: Ar teiginys plačiai plinta, gali suklaidinti ar paskatinti rizikingą elgesį?
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Moksliniai šaltiniai (nebūtina)
+      description: Jei jau radai tyrimų, pridėk PMID, DOI arba patikimos institucijos nuorodą.
