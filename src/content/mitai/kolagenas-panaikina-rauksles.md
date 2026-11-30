@@ -58,7 +58,7 @@ saltiniai:
     leidinys: Journal of Cosmetic Dermatology
     pmid: "43047302"
     doi: 10.1111/jocd.71208
-    tipas: metodologine-analize
+    tipas: apzvalga
     patikrinta: true
 gydytojo_perziura:
   busena: laukia
