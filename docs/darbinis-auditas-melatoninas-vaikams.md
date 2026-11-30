@@ -20,6 +20,7 @@ Pilnas tekstas: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/284
 - Atranką ir duomenų ištraukimą atliko nepriklausomi vertintojai poromis; nesutarimus sprendė trečias vertintojas.
 - Įtraukta 19 publikacijų: 12 stebėjimo tyrimų, 6 baigti eksperimentiniai tyrimai ir 1 protokolas.
 - Tyrimų kokybė: 3 prasta, 9 vidutinė (fair), 6 gera; vieno protokolo kokybės įvertinimas nebuvo taikomas.
+- Atrankos ribos: įtraukti tik anglų kalba publikuoti šaltiniai; atmesti atvejų aprašymai, komentarai, nuomonės tekstai ir ne anglų kalbos publikacijos. Tai gali riboti įrodymų aprėptį.
 - Šeši baigti tyrimai iš viso turėjo 245 dalyvius; 0–6 metų vaikų analizėje pateikti 167 vaikų duomenys. Tyrimai daugiausia apėmė vaikus su autizmo spektro ar kitais neurologiniais / raidos sutrikimais.
 - Nė vienas įtrauktas tyrimas netyrė melatonino veiksmingumo įprastai besivystantiems vaikams.
 - Stebėjimo tyrimai rodė kai kuriose šalyse didėjančius skyrimo, ilgesnio vartojimo ir atsitiktinio nurijimo rodiklius. Tai nėra Lietuvos paplitimo duomenys.
