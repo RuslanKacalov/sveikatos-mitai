@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="Ekspertų kompetencijos" description="Sveikatos mitų straipsnių temos ir reikalingos recenzentų kompetencijos.">
+  <div class="puslapio-ivadas"><span class="eyebrow">Ekspertų bendruomenė</span><h1>Kur reikalingos ekspertų žinios?</h1><p>Šis žemėlapis padeda parinkti recenzentą konkrečiam straipsniui. Nurodytos sritys yra poreikis, o ne jau atliktos recenzijos.</p></div>
+  <div class="kortele"><p><strong>Svarbu:</strong> vienas specialistas neturėtų tvirtinti temų, kurios nepatenka į jo kompetenciją. Recenzijos faktas viešinamas tik ją atlikus ir gavus recenzento sutikimą.</p></div>
+  <div class="mitu-tinklelis">
+    {[
+      ['Angliavandeniai po 18 val.','Klinikinė mityba / dietologija','Endokrinologija'],
+      ['Badavimas išvalo ir atjaunina','Klinikinė mityba','Valgymo sutrikimų medicina / psichiatrija'],
+      ['Be baltymų kokteilių neužauginsi raumenų','Sporto medicina','Sporto dietologija'],
+      ['Ciberžolė gydo vėžį','Medicininė onkologija','Klinikinė farmakologija'],
+      ['Detox išvalo toksinus','Klinikinė toksikologija','Vidaus ligos / gastroenterologija'],
+      ['Energiniai gėrimai nekenksmingi','Pediatrija','Visuomenės sveikata'],
+      ['Glitimas kenkia visiems','Gastroenterologija','Alergologija / klinikinė dietologija'],
+      ['Kolagenas panaikina raukšles','Dermatologija','Įrodymais pagrįsta medicina'],
+      ['Kreatinas kenkia inkstams','Nefrologija','Sporto medicina'],
+      ['Kremas nuo saulės sukelia vėžį','Dermatologija','Onkologija / visuomenės sveikata'],
+      ['Magnis padeda nuo visko','Šeimos medicina','Klinikinė farmakologija'],
+      ['Melatonino galima kiek nori','Miego medicina','Pediatrija / klinikinė farmakologija'],
+      ['Nikotino pagalvėlės be priklausomybės','Priklausomybių medicina','Visuomenės sveikata'],
+      ['Obuolių actas tirpdo riebalus','Klinikinė mityba','Endokrinologija'],
+      ['Šaltas dušas gydo depresiją','Psichiatrija','Sporto medicina'],
+      ['SARM saugus paaugliams','Endokrinologija','Sporto medicina / klinikinė toksikologija'],
+      ['Šarminė dieta keičia kraują','Onkologija','Nefrologija / fiziologija'],
+      ['Vakcinos sukelia autizmą','Pediatrija / infekcinės ligos','Epidemiologija'],
+      ['Vape – tik garai','Pulmonologija','Priklausomybių medicina / visuomenės sveikata'],
+      ['Vitaminas C apsaugo nuo peršalimo','Šeimos medicina','Klinikinė mityba'],
+    ].map(([tema,pagrindine,papildoma]) => <article class="kortele"><h3>{tema}</h3><p class="mazas blankus">Pagrindinė kompetencija</p><p><strong>{pagrindine}</strong></p><p class="mazas blankus">Papildoma kompetencija</p><p>{papildoma}</p></article>)}
+  </div>
+  <p><a class="mygtukas" href="../">Grįžti į ekspertų puslapį</a></p>
+</Base>
