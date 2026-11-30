@@ -37,7 +37,7 @@ def main():
     print()
     for path in FILES:
         raw = path.read_text(encoding="utf-8")
-        match = re.match(r"^---\\s*\\n(.*?)\\n---(?:\\s*\\n|$)", raw, re.S)
+        match = re.match(r"^---\s*\n(.*?)\n---(?:\s*\n|$)", raw, re.S)
         if not match:
             errors.append(f"{path.name}: nerasta YAML frontmatter pradžia/pabaiga")
             continue
