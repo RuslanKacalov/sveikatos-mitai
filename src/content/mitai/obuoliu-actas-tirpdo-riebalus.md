@@ -2,15 +2,15 @@
 teiginys: Obuolių actas tirpdo riebalus
 verdiktas: is-dalies
 irodymu_lygis: C
-trumpai: Keli nedideli trumpi tyrimai rodo nedidelį svorio sumažėjimą suaugusiems su antsvoriu, bet riebalų jis „netirpdo“. Vienas populiariausių tyrimų buvo atšauktas, o rūgštis gali gadinti dantų emalį.
+trumpai: Obuolių actas riebalų netirpdo. 2025 m. metaanalizė rado nedidelius trumpalaikius svorio ir KMI pokyčius 10 RCT tyrimų, tačiau dalyvių buvo mažiau nei 800, tyrimų nevienalytiškumas didelis, o ilgalaikė nauda neaiški. Vienas plačiai išgarsėjęs tyrimas buvo atšauktas.
 tema: Mityba
 zymos: [obuolių actas, svorio metimas, riebalai, dieta, dantys]
 raudonos_veliaveles:
   - „Išgerk šaukštą ryte ir riebalai ištirps.“
-  - Cituojamas tyrimas, kuris vėliau buvo atšauktas.
-  - Gerti neskiestą actą.
+  - Cituojamas 2024 m. tyrimas su paaugliais ir jaunais suaugusiaisiais, kuris vėliau buvo atšauktas.
+  - Gerti neskiestą actą arba naudoti jį vietoje įprasto gydymo.
 ka_aptarti_su_gydytoju:
-  - Jei sergate skrandžio ligomis ar vartojate vaistų nuo diabeto, prieš reguliariai gerdami actą pasitarkite su gydytoju.
+  - Jei sergate diabetu, turite virškinamojo trakto ar inkstų problemų arba vartojate gliukozę mažinančius vaistus, prieš reguliariai vartodami didelius acto kiekius pasitarkite su gydytoju.
 saltiniai:
   - pavadinimas: "Effect of Apple Cider Vinegar Intake on Body Composition in Humans with Type 2 Diabetes and/or Overweight: A Systematic Review and Meta-Analysis of Randomized Controlled Trials"
     autoriai: Castagna A, Ferro Y, Noto FR ir kt.
@@ -24,8 +24,8 @@ saltiniai:
     autoriai: BMJ Nutrition, Prevention & Health
     metai: 2025
     leidinys: BMJ Nutrition, Prevention & Health
-    pmid: "41789013"
     doi: 10.1136/bmjnph-2023-000823ret
+    url: https://nutrition.bmj.com/content/early/2025/09/23/bmjnph-2023-000823ret
     tipas: kita
     patikrinta: true
   - pavadinimas: "Unhealthy weight loss. Erosion by apple cider vinegar"
@@ -42,16 +42,26 @@ sukurta: "2026-11-30"
 atnaujinta: "2026-11-30"
 ---
 
-## Ką rodo tyrimai
+## Ar actas tirpdo riebalus?
 
-2025 m. metaanalizė apjungė 10 atsitiktinių imčių tyrimų (~800 suaugusiųjų su antsvoriu arba 2 tipo diabetu). Kasdien geriant obuolių acto, svoris ir kūno masės indeksas **šiek tiek sumažėjo**. Kitiems kūno sudėties rodikliams poveikio nerasta. Tyrimai buvo nedideli ir trumpi (iki 12 savaičių).
+Ne. Obuolių actas nėra riebalų tirpiklis ir nepašalina riebalinio audinio. Kai kuriuose trumpuose tyrimuose pastebėti nedideli kūno svorio ar KMI pokyčiai, tačiau tai nėra tas pats, kas įrodymas, jog actas tiesiogiai „tirpdo“ riebalus.
 
-**Svarbu:** 2024 m. labai išpopuliarėjo tyrimas, kuriame paaugliai ir jauni žmonės neva numetė daug svorio gerdami obuolių actą. 2025 m. žurnalas tą tyrimą **atšaukė**. Atšauktas tyrimas reiškia, kad jo rezultatais negalima pasitikėti.
+## Ką rodo 2025 m. metaanalizė
 
-## Rizikos
+2025 m. sisteminė apžvalga ir metaanalizė apėmė 10 atsitiktinių imčių tyrimų, kuriuose dalyvavo 789 suaugusieji, turintys antsvorio, nutukimą ar 2 tipo diabetą. Bendroje analizėje nustatyti statistiškai reikšmingi kūno svorio, KMI ir liemens apimties pokyčiai. Tačiau:
+- tyrimų nevienalytiškumas buvo didelis, ypač KMI rodikliui;
+- intervencijos truko ne ilgiau kaip kelis mėnesius, todėl ilgalaikis poveikis nežinomas;
+- kitiems kūno sudėties rodikliams reikšmingo poveikio nenustatyta;
+- rezultatai nėra pagrindas rekomenduoti actą kaip savarankišką svorio mažinimo gydymą.
 
-Actas yra rūgštis. Aprašyta atvejų, kai reguliariai geriant obuolių actą svorio metimui buvo **pažeistas dantų emalis**.
+## Svarbus atšauktas tyrimas
+
+2024 m. BMJ žurnale paskelbtas tyrimas apie obuolių actą ir svorio mažėjimą tarp Libano paauglių bei jaunų suaugusiųjų sulaukė plataus dėmesio. 2025 m. žurnalas jį atšaukė, nes analizės rezultatų nepavyko atkartoti, nustatyta klaidų ir duomenų patikimumo bei atsitiktinio paskirstymo problemų. Šio tyrimo išvadomis remtis negalima.
+
+## Galima rizika
+
+Actas yra rūgštus. Reguliarus ar neskiesto acto vartojimas gali dirginti virškinamąjį traktą, o ilgalaikis kontaktas su dantimis gali pažeisti emalį. Dideli kiekiai nėra saugesni ar veiksmingesni.
 
 ## Išvada
 
-Actas riebalų **„netirpdo“**. Gali būti nedidelis poveikis svoriui suaugusiems su antsvoriu, bet įrodymai silpni. Jei gersite, tai tik gerai praskiestą ir ne vietoje sveikos mitybos ir judėjimo.
+Teiginys, kad obuolių actas tirpdo riebalus, yra **mitas**. Kai kurie trumpi tyrimai rodo galimą nedidelį svorio pokytį tam tikroms suaugusiųjų grupėms, bet ilgalaikė klinikinė nauda ir saugi optimali vartojimo schema nėra nustatytos. Actas nepakeičia subalansuotos mitybos, fizinio aktyvumo ar gydytojo paskirto gydymo.
