@@ -1,49 +1,59 @@
 ---
 import '../styles/global.css';
 import { nuoroda } from '../lib/zodynas';
-
-interface Props {
-  title: string;
-  description?: string;
-}
+interface Props { title: string; description?: string; }
 const { title, description = 'Sveikatos teiginių tikrinimas pagal mokslinius tyrimus, paprasta kalba.' } = Astro.props;
 const pilnas = title === 'Sveikatos mitai' ? title : `${title} | Sveikatos mitai`;
+const kelias = Astro.url.pathname;
+const aktyvus = (segmentas: string) => segmentas === '/' ? kelias.endsWith('/sveikatos-mitai/') || kelias.endsWith('/sveikatos-mitai') : kelias.includes(segmentas);
 ---
 <!doctype html>
 <html lang="lt">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{pilnas}</title>
+    <meta name="theme-color" content="#f5f8f6" />
     <meta name="description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pilnas} />
+    <meta property="og:description" content={description} />
+    <title>{pilnas}</title>
     <link rel="icon" href={nuoroda('favicon.svg')} type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   </head>
   <body>
-    <div class="bandomoji">
-      Bandomoji versija. Turinys paruoštas su DI pagalba ir dar tikrinamas gydytojo. Tai ne medicininė konsultacija.
-    </div>
+    <div class="bandomoji">Informacinis projektas · Turinys nėra medicininė konsultacija · Kai kurie įrašai laukia ekspertų peržiūros</div>
     <header class="virsus">
       <div class="konteineris virsus-vidus">
-        <a class="logo" href={nuoroda('/')}>🔎 Sveikatos mitai</a>
-        <nav>
-          <a href={nuoroda('mitai/')}>Mitų archyvas</a>
-          <a href={nuoroda('tyrimai/')}>Ieškoti tyrimų</a>
-          <a href={nuoroda('metodika/')}>Kaip vertiname</a>
-          <a href={nuoroda('apie/')}>Apie</a>
+        <a class="logo" href={nuoroda('/')} aria-label="Sveikatos mitai – pradžia">
+          <span class="logo-zenklas" aria-hidden="true">✳</span>
+          <span>SVEIKATOS MITAI</span>
+        </a>
+        <nav aria-label="Pagrindinė navigacija">
+          <a href={nuoroda('mitai/')} aria-current={aktyvus('/mitai') ? 'page' : undefined}>Mitų archyvas</a>
+          <a href={nuoroda('tyrimai/')} aria-current={aktyvus('/tyrimai') ? 'page' : undefined}>Moksliniai tyrimai</a>
+          <a href={nuoroda('metodika/')} aria-current={aktyvus('/metodika') ? 'page' : undefined}>Metodika</a>
+          <a href={nuoroda('apie/')} aria-current={aktyvus('/apie') ? 'page' : undefined}>Apie projektą</a>
         </nav>
       </div>
     </header>
-    <main class="konteineris">
-      <slot />
-    </main>
+    <main class="konteineris"><slot /></main>
     <footer class="apacia">
       <div class="konteineris">
-        <p><strong>Reikia pagalbos dabar?</strong> Skubi pagalba: <a href="tel:112">112</a> ·
-          Vaikų linija: <a href="tel:116111">116 111</a> ·
-          Jaunimo linija: <a href="tel:880028888">8 800 28 888</a> ·
-          Vilties linija: <a href="tel:116123">116 123</a></p>
-        <p>Ši svetainė teikia bendrą mokslinę informaciją. Ji nediagnozuoja ir neskiria gydymo. Dėl savo sveikatos visada pasitarkite su gydytoju.</p>
-        <p>Ne pelno projektas, be reklamos. <a href={nuoroda('apie/')}>Pranešti apie klaidą</a></p>
+        <div class="two-col">
+          <div>
+            <p><strong>Sveikata verta tiesos.</strong></p>
+            <p>Padedame atskirti mokslu pagrįstą informaciją nuo klaidinančių sveikatos teiginių. Vertiname teiginius, ne žmones.</p>
+            <p><a href={nuoroda('metodika/')}>Kaip tikriname informaciją</a> · <a href={nuoroda('apie/')}>Pranešti apie klaidą</a></p>
+          </div>
+          <div>
+            <p><strong>Reikia pagalbos dabar?</strong></p>
+            <p>Skubi pagalba: <a href="tel:112">112</a> · Vaikų linija: <a href="tel:116111">116 111</a> · Jaunimo linija: <a href="tel:880028888">8 800 28 888</a> · Vilties linija: <a href="tel:116123">116 123</a></p>
+            <p>Ši svetainė nediagnozuoja ir neskiria gydymo. Dėl asmeninių sveikatos klausimų kreipkitės į sveikatos priežiūros specialistą.</p>
+          </div>
+        </div>
+        <p class="mazas">© {new Date().getFullYear()} Sveikatos mitai · Nepriklausomas informacinis projektas</p>
       </div>
     </footer>
   </body>
