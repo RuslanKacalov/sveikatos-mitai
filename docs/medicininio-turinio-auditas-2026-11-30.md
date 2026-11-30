@@ -2,7 +2,7 @@
 
 ## Apimtis ir ribos
 
-Peržiūrėta 20 Markdown įrašų kataloge `src/content/mitai/`. Patikrinta jų struktūra, pagrindinių teiginių formuluotės, pateiktų šaltinių bibliografiniai identifikatoriai ir akivaizdūs metodologiniai neatitikimai. Penkių įrašų tekstai atnaujinti šioje šakoje: kreatinas, apsauga nuo saulės, elektroninės cigaretės, nikotino pagalvėlės, ciberžolė ir vėžys; taip pat atnaujintas šeštas – šalti dušai ir depresija. (Šeši įrašai atnaujinti.)
+Peržiūrėta 20 Markdown įrašų kataloge `src/content/mitai/`. Patikrinta jų struktūra, pagrindinių teiginių formuluotės, pateiktų šaltinių bibliografiniai identifikatoriai ir akivaizdūs metodologiniai neatitikimai. Pirminėje audito versijoje atnaujinti šeši įrašai. Šio dokumento pabaigoje pridėtas 2026-11-30 papildymas, kuriame aprašyti dar penki pagal naujesnius šaltinius patikslinti straipsniai. Bendrai reikšmingai atnaujinta 10 unikalių straipsnių (11 pataisymų įrašų); 10 pažymėti „redakciškai patikslinta“, o 10 vis dar laukia pilno audito.
 
 **Svarbi riba:** tai nėra nepriklausoma medicinos eksperto ar gydytojo recenzija. PubMed įrašo egzistavimas patvirtina publikacijos bibliografinius duomenis, bet ne kiekvieną straipsnyje pateiktą skaičių ar jo interpretaciją. Prieš žymint „Patikrinta gydytojo“ būtina kvalifikuoto specialisto peržiūra. Šiame audite sąmoningai nekeičiama nė viena gydytojo peržiūros būsena.
 
@@ -59,3 +59,24 @@ Peržiūrėta 20 Markdown įrašų kataloge `src/content/mitai/`. Patikrinta jų
 3. Sukurti viešą redakcinės politikos ir pataisymų istorijos puslapį.
 4. Pakviesti nepriklausomą gydytoją / klinikinį farmakologą / dietologą recenzuoti atitinkamas temas.
 5. Tik po recenzijos atnaujinti peržiūros būsenas.
+
+
+## 2026-11-30 papildymas – penkių temų įrodymų atnaujinimas
+
+Šis papildymas yra naujesnis už aukščiau pateiktą pirminę lentelę ir turi pirmenybę vertinant šių penkių straipsnių redakcinius pakeitimus.
+
+| Straipsnis | Nauja informacija ir pataisos | Ribos |
+|---|---|---|
+| SARM ir „testosterono stiprintuvai“ | Įtraukta 2025 m. sisteminė apžvalga (72 publikacijos) ir FDA saugumo įspėjimas. SARM atskirti nuo nevienalytės „natūralių testosterono stiprintuvų“ kategorijos. | Sisteminei apžvalgai priskirtas IV įrodymų lygis; dalis žalos duomenų yra atvejų aprašymai. FDA įspėjimas nereiškia, kad kiekvienam vartotojui pasireikš visi išvardyti padariniai. |
+| Kelių dienų badavimas | Įtrauktas 2025 m. atsitiktinių imčių tyrimas su 121 nutukimu gyvenančiu suaugusiuoju, kuriame tirta autofagija. | Rezultatas buvo tiriamasis: po 6 mėn. iTRE grupės pokytis skyrėsi nuo kontrolės, bet pačioje iTRE grupėje reikšmingo padidėjimo nuo pradinio lygio nenustatyta. Tai neįrodo atjaunėjimo ar ilgaamžiškumo. |
+| Ciberžolė ir vėžys | Įtraukta 2025 m. sisteminė apžvalga (34 RCT, 2 580 pacientų) ir NCI PDQ 2025 m. atnaujinimas. | Tyrimų rezultatai nevienalyčiai, visų įtrauktų RCT šališkumo rizika buvo vidutinė arba didelė. Nėra pagrindo rekomenduoti kurkuminą vėžiui gydyti. |
+| Melatoninas | Įtraukta 2026 m. vaikų melatonino apžvalga; atskirtos konkrečios pediatrinės indikacijos nuo savarankiško vartojimo. | Vaikams įprastai pirmiausia taikomos elgesio ir miego režimo priemonės; tipinių vaikų ir paauglių ilgalaikio saugumo duomenys riboti. JAV apsinuodijimų duomenys nėra Lietuvos paplitimo rodiklis. |
+| Energiniai gėrimai | Papildyta 2024 m. sisteminės apžvalgos metodologinė išlyga, EFSA kofeino vertinimas ir Lietuvos teisės aktų / VMVT informacija apie draudimą jaunesniems nei 18 metų asmenims. | Dauguma jaunimo tyrimų stebi asociacijas, todėl negalima visų pasekmių pateikti kaip įrodytų priežasčių. EFSA 3 mg/kg per parą vertinimas nėra rekomenduojamas kofeino tikslas vaikams. |
+
+### Dabartinis redakcinis statusas
+
+- **10 straipsnių – redakciškai patikslinti.**
+- **10 straipsnių – pilnas auditas laukia.**
+- **0 straipsnių – patvirtinta gydytojo.**
+
+„Redakciškai patikslinta“ reiškia, kad tekstas atnaujintas pagal atliktą šaltinių peržiūrą, bet dar nebaigtas pilnas visų citatų, pilnų tekstų, skaičių ir metodologijos auditas. Gydytojo peržiūros būsena nekeičiama be tikros dokumentuotos recenzijos.
