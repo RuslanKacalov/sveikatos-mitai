@@ -80,3 +80,25 @@ Peržiūrėta 20 Markdown įrašų kataloge `src/content/mitai/`. Patikrinta jų
 - **0 straipsnių – patvirtinta gydytojo.**
 
 „Redakciškai patikslinta“ reiškia, kad tekstas atnaujintas pagal atliktą šaltinių peržiūrą, bet dar nebaigtas pilnas visų citatų, pilnų tekstų, skaičių ir metodologijos auditas. Gydytojo peržiūros būsena nekeičiama be tikros dokumentuotos recenzijos.
+
+
+## 2026-11-30 papildymas – dar penkių straipsnių peržiūra
+
+Šis papildymas yra naujesnis už ankstesnes šio dokumento lenteles. Jis aprašo penkių papildomų straipsnių redakcinius atnaujinimus.
+
+| Straipsnis | Nauji šaltiniai ir patikslinimai | Svarbios ribos |
+|---|---|---|
+| Vakcinos ir autizmas | Įtraukta PSO 2026-09-03 sisteminė įrodymų apžvalga (2010–2025) ir 2025 m. GACVS pareiškimas. | PSO nurodo, kad metodologiškai stipriausi tyrimai ir visos penkios įvertintos metaanalizės nerodo priežastinio ryšio. Teigiamą ryšį rodę tyrimai turėjo labai žemą įrodymų stiprumą ir didelę šališkumo riziką. |
+| Nikotino pagalvėlės | Įtraukta 2026 m. atnaujinta visuomenės sveikatos apžvalga (73 nauji tyrimai) ir 2026 m. paauglių sisteminė apžvalga bei metaanalizė. | Nikotinas yra priklausomybę sukelianti medžiaga, bet ilgalaikiai būtent nikotino pagalvėlių vartojimo ir sveikatos padarinių duomenys dar riboti. JAV paplitimo rodikliai nėra Lietuvos rodikliai. |
+| Vitaminas C | Patikslintas Cochrane išvadų aiškinimas ir įtrauktas NIH ODS faktų lapas apie toleruojamą viršutinę ribą bei didelių dozių šalutinius reiškinius. | Reguliarus vartojimas daugumai žmonių nesumažina peršalimo dažnio; galimas nedidelis ligos trukmės sutrumpėjimas. Pradėjus vartoti tik po simptomų pradžios patikimos naudos nenustatyta. |
+| Magnis | Įtraukta 2026 m. RCT sisteminė apžvalga apie miegą (12 tyrimų; žemas arba labai žemas įrodymų tikrumas) ir 2026 m. sisteminė apžvalga apie nerimą bei depresiją (21 žmogaus tyrimas). | Nuovargio, miego ir nuotaikos rezultatai priklauso nuo populiacijos, pradinio magnio statuso, preparato ir tyrimo kokybės. Papildas nėra universalus nerimo ar nemigos gydymas. |
+| Kolagenas | Palygintos 2025 m. metaanalizė (23 RCT, 1 474 dalyviai), 2026 m. atnaujinta metaanalizė (35 RCT, 2 534 dalyviai) ir 2026 m. metodologinė pakartotinė analizė. | Kai kurios analizės randa instrumentinių drėgmės ar elastingumo pokyčių, bet struktūrinių raukšlių rodiklių rezultatai jautrūs išskirtiniams tyrimams, heterogeniškumui ir metodologinėms prielaidoms. Raukšlių panaikinimas ar klinikinis atjaunėjimas neįrodytas. |
+
+### Dabartinis redakcinis statusas
+
+- **14 iš 20 straipsnių – redakciškai patikslinti.**
+- **6 iš 20 straipsnių – pilnas auditas laukia.**
+- **0 iš 20 – patvirtinta gydytojo.**
+- Viešame pataisymų registre yra **16 reikšmingų pakeitimų įrašų**.
+
+Redakcinis patikslinimas nereiškia, kad baigtas visų pirminių publikacijų pilno teksto auditas, ar kad straipsnį patvirtino gydytojas. Gydytojo peržiūros būsena nekeičiama be dokumentuotos realaus specialisto recenzijos.
