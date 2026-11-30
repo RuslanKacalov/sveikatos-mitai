@@ -28,7 +28,7 @@ Viršuje, tarp `---` eilučių, yra laukai. Žemiau jų rašomas tekstas.
 | `ka_aptarti_su_gydytoju` | Bendri klausimai gydytojui, **be asmeninių patarimų** |
 | `jautri_tema` | `true`, jei tema apie valgymo sutrikimus, savižudybę, narkotikus ir pan. Tada rodomi pagalbos telefonai |
 | `saltiniai` | Tyrimai: pavadinimas, autoriai, metai, leidinys, `pmid` ir (arba) `doi`, `tipas`, `patikrinta` |
-| `gydytojo_perziura.busena` | `laukia` → gydytojui patvirtinus `patvirtinta` (plius `data`) |
+| `gydytojo_perziura.busena` | `laukia` → tik po dokumentuotos recenzijos `patvirtinta` (plius `data`) |
 | `sukurta`, `atnaujinta` | Datos formatu `2026-11-30` |
 
 Teksto skyriai: **Ką rodo tyrimai**, (jei reikia) **Kodėl tai pavojinga** / **Kodėl atrodo, kad veikia**, **Išvada**.
@@ -44,3 +44,9 @@ npm run dev
 ```
 
 Atidarykite naršyklėje adresą, kurį parodys komanda (paprastai http://localhost:4321/sveikatos-mitai/).
+
+## Redakcinės būsenos ir pataisymų istorija
+
+Kiekvienas esamas straipsnis turi įrašą `src/data/redakcijos-registras.json`. Pridėjus naują mitą, į registrą būtina įtraukti jo failo ID ir pradinę audito būseną `pilnas-auditas-laukia`. Reikšmingus jau publikuoto straipsnio pakeitimus įrašykite į `src/data/pataisymai.json` tame pačiame pakeitime. Registrų nuoseklumą automatiškai tikrina `scripts/check_editorial_register.py` ir GitHub Actions.
+
+Būsenos `redakciskai-patikslinta` negalima naudoti kaip pilno audito ar gydytojo patvirtinimo. Gydytojo peržiūra valdoma atskirai kiekvieno straipsnio `gydytojo_perziura` lauke.

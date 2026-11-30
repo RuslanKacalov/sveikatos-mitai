@@ -1,0 +1,65 @@
+name: Redakcinė užduotis
+description: Užregistruok straipsnio auditą, šaltinio įspėjimą arba reikšmingą pataisymą.
+title: "[Redakcija] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Vidinis redakcijos darbo įrašas. Nerašyk pacientų ar kitų žmonių asmens sveikatos duomenų.
+  - type: dropdown
+    id: task_type
+    attributes:
+      label: Užduoties tipas
+      options:
+        - Pilnas straipsnio auditas
+        - Naujo teiginio atranka
+        - Bibliografinio šaltinio patikra
+        - Galimas atšaukimas arba pataisymas
+        - Reikšmingas straipsnio pataisymas
+        - Eksperto recenzija
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioritetas
+      options:
+        - Skubus
+        - Aukštas
+        - Įprastas
+    validations:
+      required: true
+  - type: input
+    id: article_id
+    attributes:
+      label: Straipsnio ID arba teiginys
+      description: Jei tai esamas straipsnis, nurodyk jo failo ID iš src/content/mitai/.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Ką reikia patikrinti?
+      description: Konkretus sakinys, skaičius, šaltinis ar teiginys.
+    validations:
+      required: true
+  - type: textarea
+    id: search_log
+    attributes:
+      label: Paieškos užklausa ir data
+      description: Užregistruok, kur ir kada ieškota (PubMed, Europe PMC, gairės, leidėjo puslapis).
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Šaltiniai ir bibliografiniai ID
+      description: PMID, DOI arba oficialios institucijos URL. Nurodyk, ar perskaitytas pilnas tekstas.
+  - type: textarea
+    id: reviewer
+    attributes:
+      label: Atsakingas redaktorius / reikalinga eksperto kompetencija
+      description: Nurodyk rolę arba viešą GitHub paskyrą; neįrašyk privačių kontaktų.
+  - type: textarea
+    id: decision
+    attributes:
+      label: Sprendimas ir likę neaiškumai
+      description: Pildoma atlikus patikrą. Nepateik automatinės DI išvados kaip patvirtinto fakto.

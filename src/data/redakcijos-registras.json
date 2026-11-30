@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-30",
+  "note": "Būsenos aprašo redakcinę pažangą, o ne medicininį patvirtinimą. Bibliografinė patikra nėra metodologinis auditas ar gydytojo recenzija.",
+  "articles": [
+    {
+      "id": "angliavandeniai-po-18-val",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "badavimas-isvalo-ir-atjaunina",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "be-baltymu-kokteiliu-neuzauginsi-raumenu",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "ciberzole-gydo-vezi",
+      "audito_busena": "redakciskai-patikslinta"
+    },
+    {
+      "id": "detox-isvalo-toksinus",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "energiniai-gerimai-nekenksmingi",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "glitimas-kenkia-visiems",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "kolagenas-panaikina-rauksles",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "kreatinas-kenkia-inkstams",
+      "audito_busena": "redakciskai-patikslinta"
+    },
+    {
+      "id": "kremas-nuo-saules-sukelia-vezi",
+      "audito_busena": "redakciskai-patikslinta"
+    },
+    {
+      "id": "magnis-padeda-nuo-visko",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "melatonino-galima-kiek-nori",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "nikotino-pagalveles-be-priklausomybes",
+      "audito_busena": "redakciskai-patikslinta"
+    },
+    {
+      "id": "obuoliu-actas-tirpdo-riebalus",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "saltas-dusas-gydo-depresija",
+      "audito_busena": "redakciskai-patikslinta"
+    },
+    {
+      "id": "sarm-saugus-paaugliams",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "sarmine-dieta-keicia-krauja",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "vakcinos-sukelia-autizma",
+      "audito_busena": "pilnas-auditas-laukia"
+    },
+    {
+      "id": "vape-tik-garai",
+      "audito_busena": "redakciskai-patikslinta"
+    },
+    {
+      "id": "vitaminas-c-apsaugo-nuo-persalimo",
+      "audito_busena": "pilnas-auditas-laukia"
+    }
+  ]
+}
