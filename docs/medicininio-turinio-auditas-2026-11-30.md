@@ -2,7 +2,7 @@
 
 ## Apimtis ir ribos
 
-Peržiūrėta 20 Markdown įrašų kataloge `src/content/mitai/`. Patikrinta jų struktūra, pagrindinių teiginių formuluotės, pateiktų šaltinių bibliografiniai identifikatoriai ir akivaizdūs metodologiniai neatitikimai. Pirminėje audito versijoje atnaujinti šeši įrašai. Šio dokumento pabaigoje pridėtas 2026-11-30 papildymas, kuriame aprašyti dar penki pagal naujesnius šaltinius patikslinti straipsniai. Bendrai reikšmingai atnaujinta 11 straipsnių; 10 pažymėti „redakciškai patikslinta“, o 10 vis dar laukia pilno audito.
+Peržiūrėta 20 Markdown įrašų kataloge `src/content/mitai/`. Patikrinta jų struktūra, pagrindinių teiginių formuluotės, pateiktų šaltinių bibliografiniai identifikatoriai ir akivaizdūs metodologiniai neatitikimai. Pirminėje audito versijoje atnaujinti šeši įrašai. Šio dokumento pabaigoje pridėtas 2026-11-30 papildymas, kuriame aprašyti dar penki pagal naujesnius šaltinius patikslinti straipsniai. Bendrai reikšmingai atnaujinta 10 unikalių straipsnių (11 pataisymų įrašų); 10 pažymėti „redakciškai patikslinta“, o 10 vis dar laukia pilno audito.
 
 **Svarbi riba:** tai nėra nepriklausoma medicinos eksperto ar gydytojo recenzija. PubMed įrašo egzistavimas patvirtina publikacijos bibliografinius duomenis, bet ne kiekvieną straipsnyje pateiktą skaičių ar jo interpretaciją. Prieš žymint „Patikrinta gydytojo“ būtina kvalifikuoto specialisto peržiūra. Šiame audite sąmoningai nekeičiama nė viena gydytojo peržiūros būsena.
 
