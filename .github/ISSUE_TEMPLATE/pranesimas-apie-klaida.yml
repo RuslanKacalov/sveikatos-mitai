@@ -1,7 +1,6 @@
 name: Pranešti apie klaidą
 description: Pastebėjai netikslumą straipsnyje, šaltinyje ar skaičiuje.
 title: "[Klaida] "
-labels: ["turinio-klaida"]
 body:
   - type: markdown
     attributes:
