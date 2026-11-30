@@ -1,0 +1,32 @@
+name: Pranešti apie klaidą
+description: Pastebėjai netikslumą straipsnyje, šaltinyje ar skaičiuje.
+title: "[Klaida] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ačiū, kad padedi gerinti tikslumą. Nesiųsk asmens sveikatos duomenų ar kitos privačios informacijos.
+  - type: input
+    id: article
+    attributes:
+      label: Straipsnio nuoroda arba pavadinimas
+      placeholder: https://... arba straipsnio pavadinimas
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Ką reikėtų pataisyti?
+      description: Nurodyk konkretų sakinį, skaičių ar šaltinį ir paaiškink, kodėl jis netikslus.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Įrodymai arba patikimas šaltinis
+      description: Įklijuok DOI, PMID arba institucijos nuorodą. Jei neturi, palik tuščią.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Siūlomas pataisymas
+      description: Kaip, tavo manymu, reikėtų suformuluoti tiksliau?
