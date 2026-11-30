@@ -3,63 +3,44 @@ import Base from '../../layouts/Base.astro';
 import MitoKortele from '../../components/MitoKortele.astro';
 import { getCollection } from 'astro:content';
 import { VERDIKTAI } from '../../lib/zodynas';
-
-const mitai = (await getCollection('mitai')).sort((a, b) => a.data.teiginys.localeCompare(b.data.teiginys, 'lt'));
-const temos = [...new Set(mitai.map((m) => m.data.tema))].sort((a, b) => a.localeCompare(b, 'lt'));
+const mitai = (await getCollection('mitai')).sort((a,b) => a.data.teiginys.localeCompare(b.data.teiginys,'lt'));
+const temos = [...new Set(mitai.map(m => m.data.tema))].sort((a,b) => a.localeCompare(b,'lt'));
 ---
-<Base title="Mitų archyvas" description="Visi patikrinti sveikatos teiginiai su verdiktais ir moksliniais šaltiniais.">
-  <h1>Mitų archyvas</h1>
-  <p class="blankus">Čia vertiname <strong>teiginius</strong>, ne žmones. Todėl nenurodome, kas teiginį paskleidė.</p>
-
-  <input id="paieska" type="search" placeholder="Ieškoti…" aria-label="Ieškoti archyve" />
-  <div class="filtrai">
-    <select id="tema" aria-label="Tema">
-      <option value="">Visos temos</option>
-      {temos.map((t) => <option value={t}>{t}</option>)}
-    </select>
-    <select id="verdiktas" aria-label="Verdiktas">
-      <option value="">Visi verdiktai</option>
-      {Object.entries(VERDIKTAI).map(([k, v]) => <option value={k}>{v.pavadinimas}</option>)}
-    </select>
+<Base title="Mitų archyvas" description="Sveikatos teiginių archyvas su verdiktais, įrodymų lygiais ir moksliniais šaltiniais.">
+  <div class="puslapio-ivadas">
+    <span class="eyebrow">Žinių biblioteka</span>
+    <h1>Mitų archyvas</h1>
+    <p>Ieškok teiginio, pasirink temą arba filtruok pagal verdiktą. Čia vertiname teiginius, ne žmones.</p>
   </div>
-  <p id="rasta" class="mazas blankus"></p>
-
-  <div id="sarasas">
-    {mitai.map((m) => <MitoKortele mitas={m} />)}
+  <div class="kortele">
+    <label for="paieska"><strong>Ko ieškai?</strong></label>
+    <input id="paieska" type="search" placeholder="Įrašyk žodį ar teiginį…" aria-label="Ieškoti archyve" />
+    <div class="filtrai">
+      <select id="tema" aria-label="Filtruoti pagal temą"><option value="">Visos temos</option>{temos.map(t => <option value={t}>{t}</option>)}</select>
+      <select id="verdiktas" aria-label="Filtruoti pagal verdiktą"><option value="">Visi verdiktai</option>{Object.entries(VERDIKTAI).map(([k,v]) => <option value={k}>{v.pavadinimas}</option>)}</select>
+    </div>
+    <p id="rasta" class="mazas blankus" aria-live="polite"></p>
   </div>
-  <p id="nieko" class="kortele" hidden>
-    Archyve tokio teiginio dar nėra. <a href="../tyrimai/">Ieškok tiesiogiai tyrimų duomenų bazėje</a>.
-  </p>
-
+  <div id="sarasas" class="mitu-tinklelis">{mitai.map(m => <MitoKortele mitas={m} />)}</div>
+  <p id="nieko" class="kortele" hidden>Tokio teiginio dar neradome. <a href="../apie/">Pasiūlyk jį patikrinti →</a></p>
   <script>
-    const laukas = document.getElementById('paieska') as HTMLInputElement;
-    const tema = document.getElementById('tema') as HTMLSelectElement;
-    const verdiktas = document.getElementById('verdiktas') as HTMLSelectElement;
-    const korteles = Array.from(document.querySelectorAll<HTMLElement>('.mito-kortele'));
-    const rasta = document.getElementById('rasta')!;
-    const nieko = document.getElementById('nieko')!;
-
-    const pradine = new URLSearchParams(location.search).get('q');
-    if (pradine) laukas.value = pradine;
-
-    function filtruoti() {
-      const zodziai = laukas.value.toLowerCase().split(/\s+/).filter(Boolean);
-      let kiek = 0;
-      for (const k of korteles) {
-        const tekstas = k.dataset.paieska ?? '';
-        const tinka =
-          zodziai.every((z) => tekstas.includes(z)) &&
-          (!tema.value || k.dataset.tema === tema.value) &&
-          (!verdiktas.value || k.dataset.verdiktas === verdiktas.value);
-        k.hidden = !tinka;
-        if (tinka) kiek++;
+    const laukas=document.getElementById('paieska') as HTMLInputElement;
+    const tema=document.getElementById('tema') as HTMLSelectElement;
+    const verdiktas=document.getElementById('verdiktas') as HTMLSelectElement;
+    const korteles=Array.from(document.querySelectorAll<HTMLElement>('.mito-kortele'));
+    const rasta=document.getElementById('rasta')!;
+    const nieko=document.getElementById('nieko')!;
+    const pradine=new URLSearchParams(location.search).get('q');
+    if(pradine) laukas.value=pradine;
+    function filtruoti(){
+      const zodziai=laukas.value.toLowerCase().split(/\s+/).filter(Boolean); let kiek=0;
+      for(const k of korteles){
+        const tekstas=k.dataset.paieska??'';
+        const tinka=zodziai.every(z=>tekstas.includes(z))&&(!tema.value||k.dataset.tema===tema.value)&&(!verdiktas.value||k.dataset.verdiktas===verdiktas.value);
+        k.hidden=!tinka;if(tinka)kiek++;
       }
-      rasta.textContent = `Rasta: ${kiek}`;
-      nieko.hidden = kiek > 0;
+      rasta.textContent=`Rasta įrašų: ${kiek} iš ${korteles.length}`;nieko.hidden=kiek>0;
     }
-    laukas.addEventListener('input', filtruoti);
-    tema.addEventListener('change', filtruoti);
-    verdiktas.addEventListener('change', filtruoti);
-    filtruoti();
+    laukas.addEventListener('input',filtruoti);tema.addEventListener('change',filtruoti);verdiktas.addEventListener('change',filtruoti);filtruoti();
   </script>
 </Base>
