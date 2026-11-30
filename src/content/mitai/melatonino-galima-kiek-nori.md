@@ -51,7 +51,7 @@ saltiniai:
     leidinys: European Journal of Pediatrics
     pmid: "38625388"
     doi: 10.1007/s00431-024-05556-w
-    tipas: gairės
+    tipas: gaires
     patikrinta: true
   - pavadinimas: "Melatonin in pediatric populations: promise or peril?"
     autoriai: Owens JA
