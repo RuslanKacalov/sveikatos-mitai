@@ -2,66 +2,66 @@
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { nuoroda, PERZIURA } from '../lib/zodynas';
+import registras from '../data/redakcijos-registras.json';
+import pataisymai from '../data/pataisymai.json';
 
 const mitai = (await getCollection('mitai')).sort((a,b) => a.data.teiginys.localeCompare(b.data.teiginys,'lt'));
-const redakciskaiPatikslinti = new Set([
-  'kreatinas-kenkia-inkstams',
-  'kremas-nuo-saules-sukelia-vezi',
-  'vape-tik-garai',
-  'nikotino-pagalveles-be-priklausomybes',
-  'ciberzole-gydo-vezi',
-  'saltas-dusas-gydo-depresija',
-]);
+const busenos = new Map(registras.articles.map(item => [item.id, item.audito_busena]));
+const redakciskaiPatikslinti = registras.articles.filter(item => item.audito_busena === 'redakciskai-patikslinta').length;
+const pilnasAuditasLaukia = registras.articles.filter(item => item.audito_busena === 'pilnas-auditas-laukia').length;
 const gydytojuPatvirtinta = mitai.filter(m => m.data.gydytojo_perziura.busena === 'patvirtinta').length;
+const pataisymaiNuoNaujausio = [...pataisymai].sort((a,b) => b.date.localeCompare(a.date));
 ---
 <Base title="Skaidrumas ir pakeitimų istorija" description="Viešai skelbiame straipsnių audito būseną, redakcinius pakeitimus ir ekspertų peržiūros eigą.">
   <div class="puslapio-ivadas">
     <span class="eyebrow">Atvirumas ir atsakomybė</span>
     <h1>Skaidrumas – ne pažadas, o procesas.</h1>
-    <p>Čia matysi, kas jau buvo redakciškai patikslinta, kurių šaltinių pilnas auditas dar laukia ir ar straipsnį iš tikrųjų peržiūrėjo sveikatos priežiūros specialistas.</p>
+    <p>Čia matysi kiekvieno straipsnio redakcinę būseną, reikšmingus pataisymus ir ar tekstą iš tikrųjų peržiūrėjo atitinkamos srities specialistas.</p>
   </div>
   <div class="info-juosta">
     <div class="info-blokas"><strong>{mitai.length} mitų straipsnių</strong><p>Visi esami įrašai išsaugoti. Archyvo skaičius atnaujinamas automatiškai.</p></div>
-    <div class="info-blokas"><strong>{redakciskaiPatikslinti.size} redakciškai patikslinti</strong><p>Atnaujinta formuluotė ar įrodymų interpretacija. Tai nėra pilno šaltinių audito patvirtinimas.</p></div>
-    <div class="info-blokas"><strong>{gydytojuPatvirtinta} gydytojo patvirtinimų</strong><p>Gydytojo peržiūra žymima tik po realios, dokumentuotos specialisto recenzijos.</p></div>
+    <div class="info-blokas"><strong>{redakciskaiPatikslinti} redakciškai patikslinti</strong><p>Pakeistos kai kurios formuluotės ar įrodymų interpretacijos. Tai nėra pilnas auditas.</p></div>
+    <div class="info-blokas"><strong>{pilnasAuditasLaukia} laukia pilno audito</strong><p>Bibliografinis ir metodologinis patikrinimas dar neužbaigtas.</p></div>
+    <div class="info-blokas"><strong>{gydytojuPatvirtinta} gydytojo patvirtinimų</strong><p>Žyma suteikiama tik po realios, dokumentuotos specialisto recenzijos.</p></div>
   </div>
   <section class="kortele">
     <h2 style="margin-top:0">Kaip skaityti būsenas</h2>
     <p><strong>Redakciškai patikslinta:</strong> pakeistos kai kurios formuluotės, statistika ar interpretacija, tačiau pilnas kiekvieno šaltinio ir pilno teksto auditas dar nėra užbaigtas.</p>
-    <p><strong>Pilnas šaltinių auditas laukia:</strong> straipsnis dar neperėjo dokumentuoto bibliografinio ir metodologinio patikrinimo pagal visą redakcinę tvarką.</p>
-    <p><strong>{PERZIURA.laukia}:</strong> specialisto recenzija neatlikta. Ši žyma nėra kokybės sertifikatas ar gydytojo rekomendacija.</p>
+    <p><strong>Pilnas auditas laukia:</strong> straipsnis dar neperėjo dokumentuoto bibliografinio ir metodologinio patikrinimo pagal visą redakcinę tvarką.</p>
+    <p><strong>${PERZIURA.laukia}</strong>: specialisto recenzija neatlikta. Ši žyma nėra kokybės sertifikatas ar gydytojo rekomendacija.</p>
+    <p class="mazas blankus">{registras.note}</p>
   </section>
   <h2>Visų straipsnių audito būsena</h2>
   <div class="mitu-tinklelis">
     {mitai.map(m => {
-      const patikslintas = redakciskaiPatikslinti.has(m.id);
+      const status = busenos.get(m.id) ?? 'pilnas-auditas-laukia';
+      const statusText = status === 'redakciskai-patikslinta' ? 'Redakciškai patikslinta' : 'Pilnas auditas laukia';
       return <article class="kortele">
         <p class="mazas blankus" style="margin-bottom:5px">{m.data.tema}</p>
         <h3 style="margin-top:0"><a href={nuoroda(`mitai/${m.id}/`)}>{m.data.teiginys}</a></h3>
-        <p><span class="zenklelis">{patikslintas ? 'Redakciškai patikslinta' : 'Pilnas auditas laukia'}</span></p>
+        <p><span class="zenklelis">{statusText}</span></p>
         <p class="mazas blankus">Straipsnio atnaujinimo data: {m.data.atnaujinta}</p>
         <p class="mazas blankus">Gydytojo peržiūra: {PERZIURA[m.data.gydytojo_perziura.busena]}</p>
       </article>;
     })}
   </div>
-  <h2>Vieša pakeitimų istorija</h2>
-  <div class="kortele">
-    <p class="mazas blankus">2026-11-30 · Mokslinės redakcijos etapas</p>
-    <ul>
-      <li><a href={nuoroda('mitai/kreatinas-kenkia-inkstams/')}>Kreatinas ir inkstai:</a> atskirtas kreatinino pokytis nuo tikro filtracijos funkcijos pablogėjimo; papildytas 2026 m. įrodymų kontekstas.</li>
-      <li><a href={nuoroda('mitai/kremas-nuo-saules-sukelia-vezi/')}>Apsauga nuo saulės:</a> patikslinta 2011 m. atsitiktinių imčių tyrimo statistinė interpretacija.</li>
-      <li><a href={nuoroda('mitai/vape-tik-garai/')}>Elektroninės cigaretės:</a> OR atskirtas nuo rizikos santykio, paaiškintas stebėjimo tyrimų priežastingumo ribotumas.</li>
-      <li><a href={nuoroda('mitai/nikotino-pagalveles-be-priklausomybes/')}>Nikotino pagalvėlės:</a> atskirtas snus nuo tabako neturinčių nikotino pagalvėlių.</li>
-      <li><a href={nuoroda('mitai/ciberzole-gydo-vezi/')}>Ciberžolė ir vėžys:</a> laboratoriniai duomenys atskirti nuo klinikinių gydymo įrodymų.</li>
-      <li><a href={nuoroda('mitai/saltas-dusas-gydo-depresija/')}>Šaltas vanduo ir depresija:</a> atnaujinta 2026 m. sisteminės apžvalgos interpretacija.</li>
-    </ul>
-    <p class="mazas blankus">Pakeitimų šaltinis: ankstesnio mokslinio audito pakeitimų įrašas. Sąrašas apima reikšmingus turinio pakeitimus; smulkios rašybos korekcijos atskirai nefiksuojamos.</p>
-  </div>
+  <h2>Vieša reikšmingų pataisymų istorija</h2>
+  <p class="blankus">Registruojame pakeitimus, kurie keičia teiginio formuluotę, įrodymų interpretaciją, statistiką ar saugumo kontekstą. Smulkios rašybos korekcijos atskirai nefiksuojamos.</p>
+  {pataisymaiNuoNaujausio.map(item => {
+    const mitas = mitai.find(m => m.id === item.article_id);
+    return <article class="kortele">
+      <p class="mazas blankus" style="margin-bottom:5px">{item.date} · Reikšmingas redakcinis pakeitimas</p>
+      <h3 style="margin-top:0"><a href={nuoroda(`mitai/${item.article_id}/`)}>{item.title}</a></h3>
+      <p>{item.summary}</p>
+      {mitas && <p class="mazas blankus">Straipsnio verdiktas: {mitas.data.verdiktas.replaceAll('-', ' ')} · Gydytojo peržiūra: {PERZIURA[mitas.data.gydytojo_perziura.busena]}</p>}
+    </article>;
+  })}
   <h2>Automatinė bibliografinė patikra</h2>
-  <div class="kortele"><p>Kas savaitę ir keičiant mitų straipsnius GitHub Actions patikrina PMID / DOI identifikatorių atitikimą PubMed ir Crossref duomenų bazėse ir ieško galimų atšaukimo signalų. Įspėjimai perduodami redakcinei peržiūrai; automatinė sistema pati nekeičia straipsnių verdiktų.</p><p class="mazas blankus">Patikros eiga: Automatinės patikros techninė eiga valdoma projekto redakcijos.. Tai bibliografinė, o ne metodologinės kokybės ar gydytojo peržiūra.</p></div>
-  <h2>Kaip dirbame</h2><div class="kortele"><p>Ekspertų recenzavimo eiga ir kompetencijų sritys pateiktos mūsų svetainėje:</p><ul><li><a href="../ekspertams/recenzavimo-taisykles/">Ekspertų recenzavimo taisyklės</a></li><li><a href="../ekspertams/kompetencijos/">Straipsnių kompetencijų žemėlapis</a></li></ul><p>Naujo teiginio pasiūlymą arba pranešimą apie klaidą galima pateikti <a href="../pateikti-teigini/">šioje formoje</a>.</p></div>
+  <div class="kortele"><p>Kas savaitę ir keičiant mitų straipsnius GitHub Actions patikrina PMID / DOI identifikatorių atitikimą PubMed ir Crossref duomenų bazėse ir ieško galimų atšaukimo signalų. Įspėjimai perduodami redakcinei peržiūrai; automatinė sistema pati nekeičia straipsnių verdiktų.</p><p class="mazas blankus">Tai bibliografinė, o ne metodologinės kokybės ar gydytojo peržiūra.</p></div>
+  <h2>Kaip dirbame</h2>
+  <div class="kortele"><p>Ekspertų recenzavimo eiga ir kompetencijų sritys pateiktos mūsų svetainėje:</p><ul><li><a href={nuoroda('ekspertams/recenzavimo-taisykles/')}>Ekspertų recenzavimo taisyklės</a></li><li><a href={nuoroda('ekspertams/kompetencijos/')}>Straipsnių kompetencijų žemėlapis</a></li></ul><p>Naujo teiginio pasiūlymą arba pranešimą apie klaidą galima pateikti <a href={nuoroda('pateikti-teigini/')}>šioje formoje</a>.</p></div>
   <h2>Projekto finansavimas ir tvarumas</h2>
-  <div class="kortele"><p>Projektas kuriamas pagal nulinio biudžeto principą: naudojame nemokamą talpinimą, atvirojo kodo įrankius ir viešas mokslinių šaltinių sąsajas. Steigėjas neprisiima įsipareigojimo finansuoti paslaugas asmeninėmis ar šeimos lėšomis. Jei nemokamos kvotos baigiasi, automatika pristabdoma, o mokami planai neįjungiami.</p><p><a href="../finansavimas/">Perskaityti nulinio biudžeto ir būsimos paramos principus →</a></p></div>
+  <div class="kortele"><p>Projektas kuriamas pagal nulinio biudžeto principą: naudojame nemokamą talpinimą, atvirojo kodo įrankius ir viešas mokslinių šaltinių sąsajas. Steigėjas neprisiima įsipareigojimo finansuoti paslaugas asmeninėmis ar šeimos lėšomis. Jei nemokamos kvotos baigiasi, automatika pristabdoma, o mokami planai neįjungiami.</p><p><a href={nuoroda('finansavimas/')}>Perskaityti nulinio biudžeto ir būsimos paramos principus →</a></p></div>
   <h2>Kas dar liko</h2>
   <ul>
     <li>Užbaigti visų 20 straipsnių pilno teksto, skaičių, šaltinių būsenos ir metodologinių apribojimų auditą.</li>
