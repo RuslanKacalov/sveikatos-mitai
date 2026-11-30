@@ -29,7 +29,7 @@ saltiniai:
     tipas: metaanalize
     patikrinta: true
   - pavadinimas: "Oral Collagen Peptides and Skin Rejuvenation: A Systematic Review and an Updated Meta-Analysis of Randomized Controlled Trials"
-    autoriai: autoriai nurodyti publikacijoje
+    autoriai: Batool A, Abbas MS, Farooq R, Akbar MA ir kt.
     metai: 2026
     leidinys: Journal of Cosmetic Dermatology
     doi: 10.1111/jocd.71041
