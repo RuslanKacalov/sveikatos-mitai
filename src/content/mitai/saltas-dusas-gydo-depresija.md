@@ -21,6 +21,14 @@ saltiniai:
     doi: 10.3389/fphys.2026.1926423
     tipas: metaanalize
     patikrinta: true
+  - pavadinimas: "Is cold exposure a viable lifestyle intervention for mental health? Reviewing evidence and mechanisms"
+    autoriai: Browning L, Fabiano N, Luu B ir kt.
+    metai: 2026
+    leidinys: Molecular Psychiatry
+    pmid: "42744977"
+    doi: 10.1038/s41380-026-03878-9
+    tipas: apzvalga
+    patikrinta: true
   - pavadinimas: "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis"
     autoriai: Cain T, Brinsley J, Bennett H ir kt.
     metai: 2025
@@ -37,14 +45,11 @@ atnaujinta: "2026-11-30"
 
 ## Ką rodo tyrimai
 
-2026 m. metaanalizė (13 tyrimų, ~4 100 žmonių) vertino šalto vandens poveikį nuotaikai, depresijos simptomams ir stresui. Rezultatai iš pradžių atrodė palankūs, bet:
+2026 m. sisteminė apžvalga ir metaanalizė apėmė 13 tyrimų ir 4 105 dalyvius. Kai kurių rezultatų suvestiniai įverčiai krypo į galimą naudą depresijos simptomams, stresui, savijautai ir nuotaikai, tačiau pasikliautinieji intervalai buvo platūs, o analizuojant tik kontroliuojamus tyrimus dalis poveikio sumažėjo. Daugumos tyrimų šališkumo rizika buvo didelė, rimta arba kritinė.
 
-- paliekant tik tyrimus su **kontroline grupe**, poveikis **sumažėdavo**;
-- dauguma tyrimų turėjo **didelę šališkumo riziką**.
+Autoriai padarė išvadą, kad turimi duomenys **neleidžia patvirtinti**, jog šalto vandens procedūros pagerina nuotaiką, depresijos simptomus ar bendrą psichologinę savijautą. Jų negalima laikyti savarankišku psichikos sutrikimų gydymu.
 
-Autorių išvada: įrodymai **neparodo**, kad šaltas vanduo pagerina nuotaiką ar depresijos simptomus, ir jo **negalima laikyti savarankišku psichikos ligų gydymu**.
-
-2025 m. metaanalizė rado tam tikrų užuominų apie streso sumažėjimą ir geresnę miego bei gyvenimo kokybę, bet **nuotaikos pagerėjimo nerado**. Tyrimų buvo nedaug, jie maži.
+2025 m. metaanalizė su sveikais suaugusiais rado trumpalaikį streso sumažėjimą praėjus 12 valandų po panardinimo į šaltą vandenį, taip pat kai kurių miego ir gyvenimo kokybės rodiklių pagerėjimo signalų, bet nuotaikos pagerėjimo nenustatė. Tyrimų buvo nedaug, jie maži, todėl šių rezultatų negalima perkelti į depresijos gydymą.
 
 ## Išvada
 
