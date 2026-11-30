@@ -102,3 +102,30 @@ Peržiūrėta 20 Markdown įrašų kataloge `src/content/mitai/`. Patikrinta jų
 - Viešame pataisymų registre yra **16 reikšmingų pakeitimų įrašų**.
 
 Redakcinis patikslinimas nereiškia, kad baigtas visų pirminių publikacijų pilno teksto auditas, ar kad straipsnį patvirtino gydytojas. Gydytojo peržiūros būsena nekeičiama be dokumentuotos realaus specialisto recenzijos.
+
+
+## 2026-11-30 galutinis papildymas – likę šeši straipsniai
+
+Šis papildymas atnaujina ankstesniuose šio dokumento skyriuose buvusią tarpinę statistiką. Tai galutinis visų 20 straipsnių redakcinio patikslinimo etapas.
+
+| Straipsnis | Nauja informacija ir pataisos | Ribos |
+|---|---|---|
+| Angliavandeniai po 18 val. | Įtraukta 2026 m. tinklinė metaanalizė (41 RCT, 2 287 dalyviai) ir patikslinta 2024 m. valgymo laiko metaanalizė. | Ankstesnis valgymo langas kai kuriems rodikliams gali būti palankesnis, bet tai neįrodo, kad po 18 val. angliavandeniai automatiškai virsta riebalais. Daugumos tyrimų trukmė trumpa. |
+| Baltymų kokteiliai | Įtrauktos dvi 2026 m. metaanalizės: 36 RCT / 1 552 dalyviai apie baltymų rūšis ir kūno sudėtį bei 23 RCT / 611 jaunų suaugusiųjų apie jėgą. | Papildai gali suteikti papildomą naudą, bet nėra būtini, jei pakankamai baltymų gaunama su maistu. Kai kurių pogrupių ir augalinių baltymų įrodymų tikrumas žemas arba labai žemas. |
+| Detox sultys ir arbatos | Įtraukta 2026 m. mini apžvalga apie lieknėjimo / detox arbatas (10 tyrimų) ir NIH NCCIH informacija. | Žmonių veiksmingumo įrodymų mažai; apžvalgoje aprašyti galimi elektrolitų, širdies ir kepenų nepageidaujami reiškiniai bei kai kurių produktų sudėties neatitikimai. Tai nėra įrodymas, kad kiekvienas produktas sukelia žalą. |
+| Glitimas | Įtrauktos 2025 m. Europos celiakijos diagnostikos gairės ir 2024 m. atsitiktinių imčių kryžminis tyrimas. | Celiakija ir kviečių alergija yra realios diagnozės. Įtariant celiakiją, glitimo nereikėtų pašalinti prieš diagnostinius tyrimus nepasitarus su gydytoju. |
+| Obuolių actas | Įtraukta 2025 m. metaanalizė (10 RCT, 789 suaugusieji) ir BMJ 2025 m. pranešimas apie plačiai cituoto 2024 m. tyrimo atšaukimą. | Metaanalizėje nustatyti trumpalaikiai antropometriniai pokyčiai, bet rezultatai nevienalyčiai, o ilgalaikė klinikinė nauda neaiški. Actas riebalų „netirpdo“. |
+| Šarminė dieta ir kraujo pH | Patikslinta 2016 m. sisteminė apžvalga ir pridėta Cancer Council Australia informacija. | Maistas gali pakeisti šlapimo pH, bet tai nereiškia, kad jis „pašarminti“ kraują ar gydyti vėžį. Šarminė dieta nėra onkologinis gydymas. |
+
+### Galutinė redakcinė statistika
+
+- **20 iš 20 straipsnių – redakciškai patikslinti (100 %).**
+- **0 iš 20 straipsnių – laukia pirminio redakcinio patikslinimo.**
+- **22 reikšmingi pakeitimų įrašai** viešame registre.
+- **0 straipsnių – patvirtinta gydytojo.**
+
+### Ką reiškia „100 %“
+
+100 % reiškia, kad visi 20 svetainės straipsnių perėjo redakcinį šaltinių atnaujinimo etapą. Tai **nereiškia**, kad atliktas visų pirminių publikacijų pilno teksto nepriklausomas sisteminis auditas, patikrinti visi skaičiai pagal originalias lenteles ar gautas gydytojo patvirtinimas. Tokia peržiūra ir dokumentuota nepriklausoma recenzija lieka kitu kokybės užtikrinimo etapu.
+
+Visų šaltinių bibliografiniai identifikatoriai tikrinami automatiniu bibliografiniu procesu, tačiau automatinė PMID / DOI patikra nėra publikacijos metodologijos ar klinikinio teiginio patvirtinimas.
