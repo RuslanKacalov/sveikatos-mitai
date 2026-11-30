@@ -93,10 +93,10 @@ def main():
     if warnings or errors:
         summary = Path(__import__("os").environ.get("GITHUB_STEP_SUMMARY", "/tmp/reference-check-summary.md"))
         summary.write_text(
-            "# Europe PMC bibliografinės patikros rezultatai\\n\\n" +
-            f"Straipsnių: {len(FILES)} · Šaltinių: {checked} · Įspėjimų: {len(warnings)} · Struktūrinių klaidų: {len(errors)}\\n\\n" +
-            "\\n".join([f"- ⚠️ {x}" for x in warnings] + [f"- ❌ {x}" for x in errors]) +
-            "\\n\\n**Pastaba:** automatinė patikra nenustato įrodymų kokybės ir nepakeičia pilno teksto ar specialisto recenzijos.\\n",
+            "# Europe PMC bibliografinės patikros rezultatai\n\n" +
+            f"Straipsnių: {len(FILES)} · Šaltinių: {checked} · Įspėjimų: {len(warnings)} · Struktūrinių klaidų: {len(errors)}\n\n" +
+            "\n".join([f"- ⚠️ {x}" for x in warnings] + [f"- ❌ {x}" for x in errors]) +
+            "\n\n**Pastaba:** automatinė patikra nenustato įrodymų kokybės ir nepakeičia pilno teksto ar specialisto recenzijos.\n",
             encoding="utf-8",
         )
     return 1 if errors else 0
