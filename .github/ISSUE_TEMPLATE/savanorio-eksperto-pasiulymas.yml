@@ -1,0 +1,86 @@
+name: Savanorio eksperto pasiūlymas
+description: Pasiūlykite savo profesinę kompetenciją straipsnių recenzijoms
+title: "[Savanoris ekspertas]: "
+labels: ["savanoris-ekspertas", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ačiū, kad svarstote prisidėti prie „Sveikatos mitų“.
+        Ši GitHub forma yra **vieša**. Nerašykite privataus telefono, asmeninio el. pašto, asmens kodo, pacientų ar kitos konfidencialios informacijos.
+        Savanorystė neatlygintina, savanoriška ir gali būti nutraukta bet kada.
+  - type: input
+    id: public_name
+    attributes:
+      label: Vardas ir pavardė arba viešas profesinis vardas
+      description: Nurodykite tik tai, ką sutinkate matyti viešame GitHub įraše.
+      placeholder: Vardas Pavardė
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Profesinis statusas
+      options:
+        - Gydytojas (-a)
+        - Gydytojas (-a) rezidentas (-ė)
+        - Visuomenės sveikatos specialistas (-ė)
+        - Biomedicinos / gyvybės mokslų tyrėjas (-a)
+        - Farmacijos specialistas (-ė)
+        - Slaugos specialistas (-ė)
+        - Kitas sveikatos mokslų specialistas (-ė)
+    validations:
+      required: true
+  - type: input
+    id: specialty
+    attributes:
+      label: Specializacija arba pagrindinė kompetencijos sritis
+      placeholder: Pvz., kardiologija, onkologija, epidemiologija
+    validations:
+      required: true
+  - type: input
+    id: public_profile
+    attributes:
+      label: Viešas profesinis profilis (neprivaloma)
+      description: LinkedIn, universiteto ar klinikos profilio nuoroda. Nedėkite privačių kontaktų.
+      placeholder: https://...
+    validations:
+      required: false
+  - type: dropdown
+    id: availability
+    attributes:
+      label: Kiek laiko realistiškai galėtumėte skirti?
+      options:
+        - Vienai recenzijai, kai turiu laiko
+        - Vienam straipsniui per mėnesį
+        - Vienam straipsniui per ketvirtį
+        - Galiu tik konsultuoti dėl konkrečių klausimų
+        - Kol kas tik noriu sužinoti daugiau
+    validations:
+      required: true
+  - type: textarea
+    id: topics
+    attributes:
+      label: Kokias temas galėtumėte peržiūrėti?
+      description: Nurodykite tik tas sritis, kuriose turite profesinę kompetenciją.
+      placeholder: Temos, kuriose galėčiau padėti...
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Patvirtinimai
+      options:
+        - label: Suprantu, kad šis įrašas yra viešas ir jame pateikiu tik viešinti tinkamą informaciją.
+          required: true
+        - label: Suprantu, kad dalyvavimas yra savanoriškas ir neatlygintinas.
+          required: true
+        - label: Sutinku, kad projekto komanda susisiektų per mano nurodytą viešą profesinį kanalą, jei jį pateikiau.
+          required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Ką dar norėtumėte pridėti? (neprivaloma)
+      description: Nerašykite pacientų atvejų ar konfidencialios informacijos.
+    validations:
+      required: false
