@@ -19,7 +19,7 @@ import Base from '../layouts/Base.astro';
       event.preventDefault();
       const value = (id) => document.querySelector('#' + id).value.trim();
       const body = ['Tipas: ' + value('tipas'), 'Aprašymas: ' + value('teiginys'), 'Vieša nuoroda: ' + value('saltinis'), 'Vardas / slapyvardis: ' + value('vardas'), 'Atsakymo el. paštas: ' + value('kontaktas')].join('\n\n');
-      const to = String.fromCharCode(114,107,97,99,97,108,111,118,43,115,118,101,105,107,97,116,111,115,109,105,116,97,105,64,103,109,97,105,108,46,99,111,109);
+      const to = 'sveikatosmitai.redakcija@gmail.com';
       window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Sveikatos mitai – pasiūlymas') + '&body=' + encodeURIComponent(body);
       document.querySelector('#formos-pranesimas').textContent = 'Atidaroma tavo el. pašto programa. Prieš išsiųsdamas gali peržiūrėti ir papildyti laišką.';
     });

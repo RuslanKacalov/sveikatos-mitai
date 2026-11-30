@@ -24,7 +24,7 @@ form?.addEventListener('submit', (event) => {
  event.preventDefault();
  const value = (id) => document.querySelector('#' + id).value.trim();
  const body = ['Vardas: '+value('vardas'),'Statusas: '+value('statusas'),'Kompetencija: '+value('kompetencija'),'Profilis: '+value('profilis'),'Galimas laikas: '+value('laikas'),'Temos: '+value('temos'),'Kontaktinis el. paštas: '+value('kontaktas'),'Sutikimas: duomenis naudoti susisiekti dėl savanorystės.'].join('\n\n');
- const to = String.fromCharCode(114,107,97,99,97,108,111,118,43,115,118,101,105,107,97,116,111,115,109,105,116,97,105,64,103,109,97,105,108,46,99,111,109);
+ const to = 'sveikatosmitai.redakcija@gmail.com';
  window.location.href = 'mailto:'+to+'?subject='+encodeURIComponent('Sveikatos mitai – eksperto savanorystė')+'&body='+encodeURIComponent(body);
  document.querySelector('#eksperto-pranesimas').textContent='Atidaroma jūsų el. pašto programa. Prieš išsiųsdami galite peržiūrėti ir papildyti laišką.';
 });
