@@ -22,7 +22,7 @@ saltiniai:
     tipas: metaanalize
     patikrinta: true
   - pavadinimas: "Dose–structure–population interactions of protein supplementation combined with resistance training on body composition: a Bayesian network meta-analysis with dose–response modeling"
-    autoriai: Li Y, Qin G, Wang Z, Jinghao W
+    autoriai: Li Y, Qin G, Wang Z, Wang J
     metai: 2026
     leidinys: Frontiers in Nutrition
     pmid: "42625626"
