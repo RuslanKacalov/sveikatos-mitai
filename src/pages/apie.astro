@@ -1,22 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
-// TODO: įrašyti kontaktinį el. paštą, kai jis bus sukurtas.
-const elPastas = 'info@pavyzdys.lt';
 ---
-<Base title="Apie" description="Ne pelno projektas, kurio misija – apsaugoti žmones nuo sveikatos melo.">
-  <h1>Apie projektą</h1>
-  <p><strong>Misija:</strong> padėti žmonėms, ypač jaunimui, atskirti moksliniais tyrimais pagrįstą sveikatos informaciją nuo socialiniuose tinkluose plintančių mitų ir pavojingų patarimų.</p>
-  <p>Tai <strong>ne pelno projektas</strong>. Svetainė nemokama, be reklamos ir be partnerysčių su papildų ar sveikatos produktų gamintojais.</p>
-
-  <h2>Komanda</h2>
-  <ul>
-    <li><strong>Projekto autorius</strong>: kuria ir prižiūri svetainę.</li>
-    <li><strong>Medicininis patarėjas</strong>: gydytojas, peržiūrintis turinį. <span class="blankus">(Vardas bus paskelbtas, kai patarėjas patvirtins.)</span></li>
-  </ul>
-
-  <h2>Pranešk apie klaidą arba pasiūlyk teiginį patikrinti</h2>
-  <p>Matei socialiniuose tinkluose keistą sveikatos patarimą? Ar manai, kad mūsų vertinime yra klaida? Parašyk: <a href={`mailto:${elPastas}`}>{elPastas}</a></p>
-
-  <h2>Privatumas</h2>
-  <p>Svetainė nenaudoja slapukų sekimui ir nesaugo tavo paieškų. Paieška tyrimų puslapyje siunčiama tiesiai į Europe PMC duomenų bazę.</p>
+<Base title="Apie projektą" description="Mūsų misija – padėti žmonėms atskirti mokslu pagrįstą sveikatos informaciją nuo klaidinančių teiginių.">
+  <div class="puslapio-ivadas"><span class="eyebrow">Kodėl tai svarbu</span><h1>Sveikata verta tiesos.</h1><p>Informacijos apie sveikatą internete netrūksta. Patikimos, aiškiai paaiškintos ir patikrinamais šaltiniais pagrįstos informacijos – gerokai mažiau.</p></div>
+  <div class="two-col">
+    <section class="kortele"><h2 style="margin-top:0">Mūsų misija</h2><p>Padėti žmonėms, ypač jaunimui, atskirti moksliniais tyrimais pagrįstą sveikatos informaciją nuo socialiniuose tinkluose plintančių mitų, perdėtų pažadų ir pavojingų patarimų.</p><p>Norime ne nurodinėti, kuo tikėti, o parodyti, kaip informaciją patikrinti pačiam.</p></section>
+    <section class="kortele"><h2 style="margin-top:0">Mūsų principai</h2><ul><li>Vertiname teiginius, ne žmones.</li><li>Nurodome pirminius šaltinius.</li><li>Pripažįstame nežinomybę ir tyrimų ribas.</li><li>Taisome klaidas ir atnaujiname įrašus.</li><li>Nediagnozuojame ir neskiriame gydymo.</li></ul></section>
+  </div>
+  <h2>Nepriklausomumas ir atsakomybė</h2>
+  <div class="kortele"><p>Projektas siekia veikti nepriklausomai nuo papildų, vaistų ar sveikatos produktų gamintojų komercinių interesų. Jei ateityje atsiras finansavimo ar partnerystės šaltinių, jie bus aiškiai atskleisti.</p><p>Turinys rengiamas naudojant mokslinius šaltinius ir gali būti padedamas dirbtinio intelekto. DI nėra medicinos ekspertas: publikacijų duomenys ir išvados turi būti tikrinami žmogaus. Gydytojo peržiūra žymima tik tada, kai ji iš tikrųjų atlikta.</p></div>
+  <h2>Pasiūlyk teiginį arba pranešk apie klaidą</h2>
+  <div class="kortele"><p>Matei abejotiną sveikatos patarimą? Pastebėjai netikslumą mūsų straipsnyje? Parašyk mums. Kontaktinis el. paštas bus paskelbtas, kai bus sukurtas oficialus projekto adresas.</p><p class="mazas blankus">Kol kas gali pasiūlyti pakeitimus per projekto <a href="https://github.com/RuslanKacalov/sveikatos-mitai/issues" target="_blank" rel="noopener">GitHub Issues</a>.</p></div>
+  <h2>Privatumas</h2><p class="blankus">Tyrimų paieška siunčiama tiesiogiai į Europe PMC. Neskelbk ir neįvesk svetainėje asmeninių sveikatos duomenų. Prieš įdiegiant analitiką ar kontaktines formas, privatumo informacija bus atnaujinta.</p>
 </Base>
