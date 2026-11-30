@@ -1,0 +1,61 @@
+# Medicininio turinio auditas – 2026-11-30
+
+## Apimtis ir ribos
+
+Peržiūrėta 20 Markdown įrašų kataloge `src/content/mitai/`. Patikrinta jų struktūra, pagrindinių teiginių formuluotės, pateiktų šaltinių bibliografiniai identifikatoriai ir akivaizdūs metodologiniai neatitikimai. Penkių įrašų tekstai atnaujinti šioje šakoje: kreatinas, apsauga nuo saulės, elektroninės cigaretės, nikotino pagalvėlės, ciberžolė ir vėžys; taip pat atnaujintas šeštas – šalti dušai ir depresija. (Šeši įrašai atnaujinti.)
+
+**Svarbi riba:** tai nėra nepriklausoma medicinos eksperto ar gydytojo recenzija. PubMed įrašo egzistavimas patvirtina publikacijos bibliografinius duomenis, bet ne kiekvieną straipsnyje pateiktą skaičių ar jo interpretaciją. Prieš žymint „Patikrinta gydytojo“ būtina kvalifikuoto specialisto peržiūra. Šiame audite sąmoningai nekeičiama nė viena gydytojo peržiūros būsena.
+
+## Visi 20 įrašų
+
+| Įrašas | Pagrindinis audito komentaras | Būsena |
+|---|---|---|
+| Angliavandeniai po 18 val. | 2024 m. meal-timing metaanalizės poveikis nedidelis; būtina pabrėžti žemą įrodymų tikrumą ir tai, kad ji netiria „angliavandeniai virsta riebalais“ mechanizmo. | Reikia papildomo šaltinio patikrinimo |
+| Kelių dienų badavimas išvalo ir atjaunina | Teiginys apie „detoksikaciją“ nepagrįstas; paauglių valgymo sutrikimų rizikos šaltinis yra stebėjimo tyrimas, ne priežastingumo įrodymas. | Reikia sušvelninti priežastingumo kalbą |
+| Be baltymų kokteilių neužauginsi raumenų | Morton 2018 metaanalizė tinka; 1,6 g/kg riba yra populiacijos vidurkio įvertis, ne universali riba ar individualus receptas. | Iš esmės tinkama, reikia paaiškinti ribas |
+| Ciberžolė gydo vėžį | Atskirtas laboratorinis kurkumino tyrimas nuo klinikinio gydymo; alternatyviosios medicinos išgyvenamumo tyrimas nėra ciberžolės tyrimas. | Atnaujinta |
+| Detox sultys ir arbatos | NCCIH institucinio šaltinio URL pažymėtas nepatikrintu; būtina patikrinti tiesiogiai. Teiginys apie kepenis ir inkstus neturi sudaryti įspūdžio, kad visi toksinai visada pašalinami be išimčių. | Reikia patikrinti institucijos šaltinį |
+| Energiniai gėrimai paaugliams | Sisteminė apžvalga daugiausia apima asociacijas; išvardytų sveikatos pasekmių negalima pateikti kaip visų įrodytų priežasčių. | Reikia tikslinti priežastingumą |
+| Glitimas kenkia visiems | Skodje tyrimas svarbus, bet netaikomas celiakijai ar kviečių alergijai; neceliakinio jautrumo simptomų priežastys nevienalytės. | Iš esmės tinkama |
+| Kolagenas panaikina raukšles | 2025 m. metaanalizės finansavimo ir tyrimų kokybės pogrupių rezultatai svarbūs; vengti kategoriško teiginio, kad visi kolageno preparatai neveikia. | Iš esmės tinkama |
+| Kreatinas kenkia inkstams | Atnaujinta įtraukiant 2025–2026 m. apžvalgas. Pažymėta, kad kreatininas gali kilti dėl metabolizmo, o tiesioginio filtracijos matavimo įrodymų mažai. | Atnaujinta |
+| Kremas nuo saulės sukelia vėžį | Atnaujintas Green 2011 tyrimo aprašymas: bendras melanomų rezultatas buvo ties statistinio reikšmingumo riba; invazinių melanomų pogrupis statistiškai reikšmingas. | Atnaujinta |
+| Magnis padeda nuo visko | Boyle 2017 apžvalga ir miego apžvalga nepagrindžia plataus pažado; būtina atskirti magnio trūkumą nuo papildų naudos netrūkstant. | Reikia patikslinti populiaciją ir įrodymų tikrumą |
+| Melatonino galima kiek nori | Mažo vidutinio poveikio metaanalizė, papildų etikečių neatitikimai ir vaikų atsitiktinio suvartojimo duomenys yra skirtingų tipų įrodymai; nepainioti jų tarpusavyje. | Reikia patikrinti skaičius ir saugos kontekstą |
+| Nikotino pagalvėlės be priklausomybės | Pataisyta snus ir tabako neturinčių nikotino pagalvėlių terminologija. Peržiūrėti 2025 m. apžvalgų išvadas ir finansavimo šališkumą. | Atnaujinta |
+| Obuolių actas tirpdo riebalus | Atšauktas 2024 m. tyrimas turi būti aiškiai atskirtas nuo kitų tyrimų; metaanalizės trumpa trukmė ir dalyvių grupė neleidžia teigti apie ilgalaikį riebalų mažinimą. | Reikia tikrinti atšaukimo PMID/DOI ir metaanalizės duomenis |
+| Šalti dušai gydo depresiją | Atnaujinta pagal 2026 m. 13 tyrimų / 4 105 dalyvių metaanalizę; įrodymų nepakanka klinikinei naudai patvirtinti, daugumos tyrimų šališkumo rizika didelė. | Atnaujinta |
+| SARM saugūs paaugliams | Svarbu atskirti patvirtinimo statusą, atvejų aprašymus ir sportininkų sisteminę apžvalgą. Kepenų pažeidimų atvejai neleidžia apskaičiuoti tikslios rizikos dažnio. | Reikia patikrinti reguliavimo formuluotes ir šaltinių išvadas |
+| Šarminė dieta keičia kraują | Fenton 2016 apžvalga palaiko teiginį, kad nėra pagrindo šarmine dieta gydyti vėžį; tiksliau paaiškinti kraujo pH reguliaciją ir šlapimo pH skirtumą. | Iš esmės tinkama |
+| Vakcinos sukelia autizmą | Taylor 2014 metaanalizė ir Hviid 2019 kohorta yra svarbūs šaltiniai; aiškiai nurodyti, kad tyrimai vertino ryšį, o ne kiekvieną įmanomą vakcinos nepageidaujamą reiškinį. | Iš esmės tinkama |
+| Vape yra tik garai | Pataisyta OR ir rizikos santykio painiava: 3,62 yra šansų santykis (OR), ne „3,6 karto didesnė rizika“. Pabrėžta, kad stebėjimo ryšys neįrodo priežastingumo. | Atnaujinta |
+| Didelės vitamino C dozės apsaugo nuo peršalimo | Cochrane apžvalga palaiko išvadą, kad įprastai populiacijai profilaktinis poveikis susirgimų dažniui nenustatytas; atskirti reguliarų vartojimą nuo vartojimo prasidėjus simptomams. | Reikia atnaujinti naujausiais Cochrane duomenimis |
+
+## Pataisymai šioje šakoje
+
+1. Kreatino įraše pašalintas abejotinas 2025 m. metaanalizės kreatinino pokyčio vienetas; pridėtos 2026 m. apžvalgos ir paaiškintas tiesioginio GFR matavimo trūkumas.
+2. Apsaugos nuo saulės įraše pataisytas 2011 m. tyrimo rezultatų statistinio reikšmingumo aprašymas.
+3. Elektroninių cigarečių įraše „3,6 karto didesnė rizika“ pakeista į tikslų „3,62 karto didesni šansai (OR)“ ir pridėtas priežastingumo apribojimas.
+4. Nikotino pagalvėlių įraše atskirtas snus (tabako gaminys) nuo tabako neturinčių nikotino pagalvėlių.
+5. Ciberžolės įraše atskirtas kurkumino laboratorinis/chemijos įrodymų kontekstas nuo klinikinių vėžio gydymo įrodymų; alternatyviosios medicinos išgyvenamumo tyrimas nebepriskiriamas ciberžolei.
+6. Šalto vandens įraše atnaujintos 2026 m. metaanalizės išvados ir tiksliai įvardyta, kad duomenys nepatvirtina gydymo poveikio.
+
+## Privalomi redakciniai standartai prieš viešą paskelbimą
+
+- Kiekvienam šaltiniui patikrinti PMID, DOI, pavadinimą, autorius, metus, žurnalą ir publikacijos būseną.
+- Patikrinti, ar straipsnis atšauktas, pataisytas arba turi išreikštą susirūpinimą.
+- Kiekvieną skaičių sutikrinti su publikacijos pilnu tekstu ar lentelėmis; PubMed santraukos ne visada pakanka.
+- Stebėjimo tyrimuose rašyti „susiję su“, o ne „sukelia“.
+- Atskirti santykinę riziką, absoliučią riziką, šansų santykį (OR), rizikos santykį (RR) ir hazard ratio (HR).
+- Nurodyti tyrimo populiaciją, imtį, trukmę ir pagrindinius apribojimus.
+- Neperkelti suaugusiųjų rezultatų vaikams ar paaugliams be atskiro pagrindo.
+- „Patikrinta gydytojo“ žymą naudoti tik gavus realią dokumentuotą specialisto peržiūrą.
+- Prie kiekvieno įrašo rodyti paskutinio mokslinio patikrinimo datą ir reikšmingų pakeitimų istoriją.
+
+## Rekomenduojami kiti darbai
+
+1. Patikrinti visų 20 įrašų šaltinių pilnus tekstus, ypač atšaukimus, pataisymus ir skaičių lenteles.
+2. Atnaujinti vitamino C, magnio, melatonino, energinių gėrimų, SARM ir nikotino pagalvėlių įrašus pagal pilnus tekstus ir aktualias institucijų gaires.
+3. Sukurti viešą redakcinės politikos ir pataisymų istorijos puslapį.
+4. Pakviesti nepriklausomą gydytoją / klinikinį farmakologą / dietologą recenzuoti atitinkamas temas.
+5. Tik po recenzijos atnaujinti peržiūros būsenas.

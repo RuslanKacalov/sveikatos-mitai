@@ -1,10 +1,10 @@
 ---
-teiginys: Nikotino pagalvėlės (snus, pouches) nesukelia priklausomybės, nes jose nėra tabako
+teiginys: Nikotino pagalvėlės be tabako nesukelia priklausomybės
 verdiktas: mitas
 irodymu_lygis: C
 trumpai: Pagalvėlės be tabako vis tiek tiekia nikotiną tokiais kiekiais, kurių pakanka priklausomybei sukelti. Dauguma jų tyrimų finansuoti tabako pramonės.
 tema: Rūkymas ir vaipas
-zymos: [nikotino pagalvėlės, snus, pouches, nikotinas, priklausomybė, paaugliai]
+zymos: [nikotino pagalvėlės, nicotine pouches, nikotinas, priklausomybė, paaugliai]
 raudonos_veliaveles:
   - „Be tabako“ pateikiama kaip „be žalos“.
   - Saldūs ir vaisių skoniai, patrauklūs jaunimui.

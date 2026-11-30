@@ -2,7 +2,7 @@
 teiginys: Elektroninės cigaretės (vape) yra tik garai, visiškai nekenksmingi
 verdiktas: mitas
 irodymu_lygis: B
-trumpai: Elektroninių cigarečių aerozolis nėra „tik garai“. Jame yra nikotino ir metalų. Jaunimas, pradėjęs nuo elektroninių cigarečių, dažniau vėliau pradeda rūkyti ir įprastas cigaretes.
+trumpai: Elektroninių cigarečių aerozolis nėra „tik garai“. Jame yra nikotino ir metalų. Jaunimas, pradėjęs nuo elektroninių cigarečių, stebėjimo tyrimuose dažniau vėliau pradeda rūkyti ir įprastas cigaretes; tai yra ryšys, o ne savaiminis priežastinio poveikio įrodymas.
 tema: Rūkymas ir vaipas
 zymos: [elektroninės cigaretės, vape, vaipas, nikotinas, rūkymas, paaugliai]
 raudonos_veliaveles:
@@ -38,7 +38,7 @@ atnaujinta: "2026-11-30"
 
 **Ne tik garai.** Sisteminė apžvalga rado, kad elektroninių cigarečių skysčiuose, aerozolyje ir vartotojų organizme (šlapime, kraujyje, seilėse) yra **metalų**: švino, nikelio, chromo, kadmio, arseno ir kitų. Dalis jų greičiausiai patenka iš įrenginio kaitinimo spiralės.
 
-**Kelias į cigaretes.** Metaanalizė (~17 000 paauglių ir jaunų žmonių) parodė, kad tie, kurie bandė elektronines cigaretes, vėliau **apie 3,6 karto dažniau** pradėdavo rūkyti įprastas cigaretes nei tie, kurie nebandė. Net atsižvelgus į kitus rizikos veiksnius, ryšys išliko.
+**Kelias į cigaretes.** Metaanalizė apėmė 9 išilginius tyrimus ir 17 389 paauglius bei jaunus suaugusiuosius. Pradėję naudoti elektronines cigaretes vėliau **turėjo 3,62 karto didesnius šansus** pradėti rūkyti įprastas cigaretes (šansų santykis, OR 3,62; 95 % PI 2,42–5,41), palyginti su jų nenaudojusiais. Analizėje atsižvelgta į žinomus demografinius, psichosocialinius ir elgesio veiksnius. Kadangi tai stebėjimo tyrimai, jie patvirtina ryšį, bet neįrodo, kad elektroninės cigaretės vienos pačios sukėlė vėlesnį rūkymą.
 
 **Nikotinas** sukelia priklausomybę, o paauglių smegenys dar vystosi.
 

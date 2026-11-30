@@ -40,7 +40,7 @@ atnaujinta: "2026-11-30"
 
 **Kurkuminas** yra pagrindinė ciberžolės medžiaga. Laboratorijose, su vėžio ląstelėmis mėgintuvėlyje, jis dažnai atrodo „veikiantis“. Todėl internete daug straipsnių, kad „tyrimai įrodė“.
 
-Tačiau 2017 m. išsami chemikų apžvalga parodė, kad kurkuminas yra **nestabili medžiaga**, kuri prastai pasisavinama organizme, o laboratoriniuose testuose dažnai duoda **klaidingai teigiamus rezultatus** (sukelia „veikimo“ signalą net ten, kur tikro poveikio nėra). Autoriai nerado nė vieno sėkmingo dvigubai aklo, placebu kontroliuojamo klinikinio tyrimo, kuris patvirtintų kurkumino naudą gydant kokią nors ligą.
+Tačiau 2017 m. chemikų apžvalga iškėlė rimtų klausimų dėl kurkumino stabilumo, biologinio prieinamumo ir laboratorinių tyrimų patikimumo. Joje pažymėta, kad tuo metu nebuvo sėkmingų dvigubai aklų, placebu kontroliuojamų tyrimų, patvirtinusių kurkumino gydomąjį veiksmingumą. Tai nėra įrodymas, kad joks vėlesnis tyrimas neegzistuoja, tačiau ši apžvalga nepateikia pagrindo teigti, kad ciberžolė gydo vėžį.
 
 **Svarbiausia: tyrimų su žmonėmis, kurie rodytų, kad ciberžolė išgydo vėžį, nėra.**
 
@@ -48,7 +48,7 @@ Tačiau 2017 m. išsami chemikų apžvalga parodė, kad kurkuminas yra **nestabi
 
 Pati ciberžolė kaip prieskonis maiste paprastai saugi. Pavojus kyla tada, kai žmogus **atsisako įprasto gydymo** ir renkasi „natūralias“ priemones.
 
-Didelis JAV tyrimas palygino pacientus, kurie išgijimui įmanomą vėžį gydė tik alternatyviomis priemonėmis, su pacientais, kurie gavo įprastą gydymą. Per 5 metus pirmosios grupės pacientų mirė gerokai daugiau: sergant krūties vėžiu rizika buvo ~5,7 karto didesnė, storosios žarnos vėžiu ~4,6 karto, plaučių vėžiu ~2,2 karto.
+Didelis JAV stebėjimo tyrimas palygino pacientus, kurie pasirinko alternatyviąją mediciną kaip pagrindinį vėžio gydymą, su pacientais, gavusiais įprastą gydymą. Alternatyviosios medicinos grupėje nustatyta didesnė mirties rizika: krūties vėžio atveju HR 5,68, storosios žarnos – HR 4,57, plaučių – HR 2,17. Tai stebėjimo tyrimas: jis neįrodo, kad konkrečiai ciberžolė sukelia tokį skirtumą, ir nevertino ciberžolės kaip atskiros intervencijos. Jis parodo pavojų atsisakyti veiksmingo gydymo ir jį pakeisti neįrodytais metodais.
 
 Be to, didelės papildų dozės gali **sąveikauti su vaistais**, pavyzdžiui, su kraujo krešėjimą mažinančiais.
 

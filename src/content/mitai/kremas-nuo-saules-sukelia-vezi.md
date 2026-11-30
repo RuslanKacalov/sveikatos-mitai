@@ -29,12 +29,13 @@ atnaujinta: "2026-11-30"
 
 ## Ką rodo tyrimai
 
-Australijoje atliktas **atsitiktinių imčių** tyrimas: ~1 600 suaugusiųjų buvo atsitiktinai suskirstyti į dvi grupes. Viena grupė **kasdien** tepė kremą nuo saulės ant galvos ir rankų, kita tepė tik kada norėjo. Po 10 metų stebėjimo:
+Australijoje atliktame atsitiktinių imčių tyrime dalyvavo 1 621 suaugęs žmogus. 1992–1996 m. viena grupė buvo skatinama kremą naudoti kasdien, kita – savo nuožiūra. Dalyviai vėliau stebėti iki 2006 m.
 
-- kasdien kremą naudojusiųjų grupėje naujų melanomų buvo **11**, o kitoje grupėje **22**;
-- **invazinių** (pavojingiausių) melanomų skirtumas buvo dar didesnis: 3 prieš 11.
+- Kasdienio naudojimo grupėje nustatyta **11 melanomų**, o palyginamojoje – **22**.
+- Visų melanomų skirtumas buvo ties statistinio reikšmingumo riba (HR 0,50; 95 % PI 0,24–1,02; p=0,051), todėl jo negalima pateikti kaip galutinio įrodymo.
+- **Invazinių melanomų** buvo 3 ir 11; šio pogrupio skirtumas pasiekė statistinį reikšmingumą (HR 0,27; 95 % PI 0,08–0,97).
 
-Autorių išvada: reguliarus kremo nuo saulės naudojimas gali padėti išvengti melanomos.
+Tai svarbus atsitiktinių imčių tyrimas, bet vien jo imtis nedidelė, o bendras melanomų rezultatas nebuvo statistiškai reikšmingas. Jis papildo, o ne pakeičia platesnius įrodymus apie UV spinduliuotės žalą ir apsaugos nuo saulės svarbą.
 
 ## Kodėl „saulė be apsaugos sveika“ yra pavojinga
 
