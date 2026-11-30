@@ -26,6 +26,7 @@ saltiniai:
     autoriai: Johnson SB, Park HS, Gross CP, Yu JB
     metai: 2018
     leidinys: Journal of the National Cancer Institute
+    pmid: "28922780"
     doi: 10.1093/jnci/djx145
     tipas: stebejimo
     patikrinta: true

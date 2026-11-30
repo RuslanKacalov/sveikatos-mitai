@@ -24,6 +24,7 @@ saltiniai:
     metai: 2023
     leidinys: BMC Public Health
     pmid: "38082300"
+    doi: 10.1186/s12889-023-17229-8
     tipas: metaanalize
     patikrinta: true
 gydytojo_perziura:

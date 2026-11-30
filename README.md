@@ -14,7 +14,7 @@ Projektas ne pelno: pagrindinės funkcijos nemokamos, be reklamos ir be partnery
 
 ## Būsena
 
-Etapas 0 (0 €): veikia statinė svetainė su mitų archyvu (3 pavyzdžiai, laukia gydytojo peržiūros), nemokama tyrimų paieška per Europe PMC ir mygtukas „Paklausk savo DI“.
+Etapas 0 (0 €): veikia statinė svetainė su mitų archyvu (20 mitų, visi laukia gydytojo peržiūros), nemokama tyrimų paieška per Europe PMC ir mygtukas „Paklausk savo DI“.
 
 ## Paleisti savo kompiuteryje
 

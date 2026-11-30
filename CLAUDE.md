@@ -25,3 +25,8 @@ Ne pelno projektas: sveikatos teiginių (ypač influencerių) tikrinimas pagal m
 - Jokios reklamos ar partnerysčių su gamintojais.
 - Nesaugoti lankytojų paieškų. Nedėti sekimo slapukų.
 - Mokamas DI kol kas nenaudojamas. Jį įjungus (etapas 1), naudoti pigiausią modelį su griežtu mėnesio limitu.
+
+## Techninės pastabos
+
+- Mito failo viršutinėje dalyje (YAML) tekstą, kuriame yra dvitaškis su tarpu („: “), būtina rašyti kabutėse, kitaip `npm run build` nepavyks.
+- Po naujų mitų visada paleisti `npm run build` ir patikrinti visus PMID / DOI per PubMed API (eutils.ncbi.nlm.nih.gov).
