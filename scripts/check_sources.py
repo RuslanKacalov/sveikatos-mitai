@@ -20,7 +20,7 @@ def fetch_record(source):
     query = f"EXT_ID:{pmid}" if pmid else f'DOI:"{doi}"'
     url = BASE + "?" + urlencode({"query": query, "format": "json", "resultType": "core", "pageSize": 5})
     req = Request(url, headers={"User-Agent": "SveikatosMitai-ReferenceCheck/1.0"})
-    with urlopen(req, timeout=12) as response:
+    with urlopen(req, timeout=8) as response:
         payload = json.loads(response.read().decode("utf-8"))
     results = payload.get("resultList", {}).get("result", [])
     if pmid:
@@ -53,7 +53,7 @@ def main():
             tasks.append((label, source))
 
     checked = 0
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=10) as pool:
         futures = {pool.submit(fetch_record, source): (label, source) for label, source in tasks}
         for future in as_completed(futures):
             label, source = futures[future]
