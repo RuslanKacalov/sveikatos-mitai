@@ -4,12 +4,12 @@ const { mitas } = Astro.props;
 const v = VERDIKTAI[mitas.data.verdiktas as keyof typeof VERDIKTAI];
 const paieskai = [mitas.data.teiginys, mitas.data.trumpai, mitas.data.tema, ...mitas.data.zymos].join(' ').toLowerCase();
 ---
-<div class="kortele mito-kortele" data-paieska={paieskai} data-tema={mitas.data.tema} data-verdiktas={mitas.data.verdiktas}>
+<article class="kortele mito-kortele" data-paieska={paieskai} data-tema={mitas.data.tema} data-verdiktas={mitas.data.verdiktas}>
   <a class="kortele-nuoroda" href={nuoroda(`mitai/${mitas.id}/`)}>
     <span class={`zenklelis ${v.klase}`}>{v.pavadinimas}</span>
-    <span class="zenklelis blankus">Įrodymai: {mitas.data.irodymu_lygis}</span>
+    <span class="zenklelis blankus">Įrodymų lygis {mitas.data.irodymu_lygis}</span>
     <h3>„{mitas.data.teiginys}“</h3>
     <p class="blankus" style="margin:0">{mitas.data.trumpai}</p>
-    <p class="perziura" style="margin:6px 0 0">{mitas.data.tema} · {PERZIURA[mitas.data.gydytojo_perziura.busena as keyof typeof PERZIURA]}</p>
+    <p class="perziura">{mitas.data.tema} <span aria-hidden="true">·</span> {PERZIURA[mitas.data.gydytojo_perziura.busena as keyof typeof PERZIURA]}</p>
   </a>
-</div>
+</article>
