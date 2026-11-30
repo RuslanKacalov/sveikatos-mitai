@@ -31,7 +31,7 @@ saltiniai:
     tipas: sistemine-apzvalga
     patikrinta: true
   - pavadinimas: "Oral nicotine pouches and public health: evidence from an updated scoping review"
-    autoriai: autoriai nurodyti publikacijoje
+    autoriai: Travis N, Warner KE, Hartmann-Boyce J, Goniewicz ML, Ma C, Meza R, Levy DT
     metai: 2026
     leidinys: Nicotine & Tobacco Research
     doi: 10.1093/ntr/ntag203
