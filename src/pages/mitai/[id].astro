@@ -2,75 +2,29 @@
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
 import { VERDIKTAI, LYGIAI, SALTINIO_TIPAI, PERZIURA, nuoroda } from '../../lib/zodynas';
-
-export async function getStaticPaths() {
-  const mitai = await getCollection('mitai');
-  return mitai.map((m) => ({ params: { id: m.id }, props: { mitas: m } }));
-}
-
-const { mitas } = Astro.props;
-const d = mitas.data;
-const { Content } = await render(mitas);
-const v = VERDIKTAI[d.verdiktas];
-const l = LYGIAI[d.irodymu_lygis];
+export async function getStaticPaths(){const mitai=await getCollection('mitai');return mitai.map(m=>({params:{id:m.id},props:{mitas:m}}));}
+const {mitas}=Astro.props;const d=mitas.data;const {Content}=await render(mitas);const v=VERDIKTAI[d.verdiktas];const l=LYGIAI[d.irodymu_lygis];
 ---
-<Base title={`„${d.teiginys}“`} description={d.trumpai}>
-  <p class="mazas"><a href={nuoroda('mitai/')}>← Mitų archyvas</a> · {d.tema}</p>
-  <p class="blankus" style="margin-bottom:0">Teiginys:</p>
-  <h1>„{d.teiginys}“</h1>
-
-  <div class="kortele">
-    <div class={`verdiktas-didelis ${v.klase}`}>{v.pavadinimas}</div>
-    <p style="margin:4px 0 8px"><strong>{d.trumpai}</strong></p>
-    <p class="mazas blankus" style="margin:0">{v.aprasymas}</p>
-    <p class="mazas" style="margin:8px 0 0"><strong>Įrodymų lygis {l.pavadinimas}.</strong> <span class="blankus">{l.aprasymas}</span></p>
+<Base title={d.teiginys} description={d.trumpai}>
+  <div class="article-top">
+    <p class="article-meta"><a href={nuoroda('mitai/')}>← Mitų archyvas</a> <span aria-hidden="true">/</span> {d.tema}</p>
+    <span class="eyebrow">Teiginio patikrinimas</span>
+    <h1>„{d.teiginys}“</h1>
   </div>
-
-  {d.jautri_tema && (
-    <div class="ispejimas">
-      <strong>Jei tau ar artimam žmogui sunku, nelik vienas.</strong> Vaikų linija <a href="tel:116111">116 111</a>,
-      Jaunimo linija <a href="tel:880028888">8 800 28 888</a>, Vilties linija <a href="tel:116123">116 123</a>.
-      Pavojaus atveju skambink <a href="tel:112">112</a>.
-    </div>
-  )}
-
-  <Content />
-
-  {d.raudonos_veliaveles.length > 0 && (
-    <>
-      <h2>🚩 Kaip atpažinti tokius teiginius</h2>
-      <ul>{d.raudonos_veliaveles.map((r) => <li>{r}</li>)}</ul>
-    </>
-  )}
-
-  {d.ka_aptarti_su_gydytoju.length > 0 && (
-    <>
-      <h2>Ką aptarti su gydytoju</h2>
-      <ul>{d.ka_aptarti_su_gydytoju.map((r) => <li>{r}</li>)}</ul>
-    </>
-  )}
-
-  <h2>Šaltiniai</h2>
-  <ul class="saltiniai">
-    {d.saltiniai.map((s) => (
-      <li>
-        <strong>{s.pavadinimas}</strong><br />
-        <span class="mazas">{s.autoriai} ({s.metai}). <em>{s.leidinys}</em>. {SALTINIO_TIPAI[s.tipas]}.</span><br />
-        <span class="mazas">
-          {s.pmid && <a href={`https://pubmed.ncbi.nlm.nih.gov/${s.pmid}/`} rel="noopener" target="_blank">PubMed {s.pmid}</a>}
-          {s.pmid && (s.doi || s.url) && ' · '}
-          {s.doi && <a href={`https://doi.org/${s.doi}`} rel="noopener" target="_blank">DOI {s.doi}</a>}
-          {s.doi && s.url && ' · '}
-          {s.url && <a href={s.url} rel="noopener" target="_blank">Šaltinis</a>}
-          {!s.patikrinta && ' · ⚠️ nuoroda dar nepatikrinta'}
-        </span>
-      </li>
-    ))}
-  </ul>
-
-  <p class="perziura">
-    {d.paruose}. {PERZIURA[d.gydytojo_perziura.busena]}{d.gydytojo_perziura.data ? ` (${d.gydytojo_perziura.data})` : ''}.
-    Sukurta {d.sukurta}, atnaujinta {d.atnaujinta}.
-    <a href={nuoroda('apie/')}>Radai klaidą?</a>
-  </p>
+  <section class="kortele article-verdict">
+    <div class={`verdiktas-didelis ${v.klase}`}>{v.pavadinimas}</div>
+    <p style="font-size:18px;font-weight:600;margin:10px 0">{d.trumpai}</p>
+    <p class="mazas blankus">{v.aprasymas}</p>
+    <div class="tag-list"><span>Įrodymų lygis: {l.pavadinimas}</span><span>{d.tema}</span></div>
+    <p class="mazas blankus" style="margin:0">{l.aprasymas}</p>
+  </section>
+  {d.jautri_tema && <div class="ispejimas"><strong>Jei tau ar artimam žmogui sunku, nelik vienas.</strong> Vaikų linija <a href="tel:116111">116 111</a>, Jaunimo linija <a href="tel:880028888">8 800 28 888</a>, Vilties linija <a href="tel:116123">116 123</a>. Pavojaus atveju skambink <a href="tel:112">112</a>.</div>}
+  <article class="article-body"><Content /></article>
+  {d.raudonos_veliaveles.length>0 && <section class="article-body"><h2>Kaip atpažinti tokius teiginius</h2><ul>{d.raudonos_veliaveles.map(r=><li>{r}</li>)}</ul></section>}
+  {d.ka_aptarti_su_gydytoju.length>0 && <section class="article-body"><div class="kortele"><h2 style="margin-top:0">Ką aptarti su gydytoju</h2><ul>{d.ka_aptarti_su_gydytoju.map(r=><li>{r}</li>)}</ul></div></section>}
+  <section class="article-saltiniai">
+    <span class="eyebrow">Skaidrumas ir patikrinamumas</span><h2 style="margin-top:10px">Moksliniai šaltiniai</h2>
+    <ul class="saltiniai">{d.saltiniai.map(s=><li><strong>{s.pavadinimas}</strong><br/><span class="mazas blankus">{s.autoriai} ({s.metai}). <em>{s.leidinys}</em>. {SALTINIO_TIPAI[s.tipas]}.</span><br/><span class="mazas">{s.pmid&&<a href={`https://pubmed.ncbi.nlm.nih.gov/${s.pmid}/`} rel="noopener" target="_blank">Atidaryti PubMed ↗</a>}{s.pmid&&(s.doi||s.url)&&' · '}{s.doi&&<a href={`https://doi.org/${s.doi}`} rel="noopener" target="_blank">DOI ↗</a>}{s.doi&&s.url&&' · '}{s.url&&<a href={s.url} rel="noopener" target="_blank">Šaltinis ↗</a>}{!s.patikrinta&&' · ⚠️ Nuoroda dar nepatikrinta'}</span></li>)}</ul>
+    <div class="kortele"><p class="mazas blankus">{d.paruose}. {PERZIURA[d.gydytojo_perziura.busena]}{d.gydytojo_perziura.data? ` (${d.gydytojo_perziura.data})`:''}.</p><p class="mazas blankus">Sukurta {d.sukurta}; paskutinį kartą atnaujinta {d.atnaujinta}. <a href={nuoroda('apie/')}>Pranešti apie klaidą →</a></p></div>
+  </section>
 </Base>
