@@ -2,14 +2,16 @@
 teiginys: Didelės vitamino C dozės apsaugo nuo peršalimo
 verdiktas: is-dalies
 irodymu_lygis: A
-trumpai: Daugumai žmonių vitaminas C nuo peršalimo neapsaugo. Reguliariai vartojamas jis šiek tiek sutrumpina ligą, o apsaugo tik žmones, patiriančius didelį fizinį krūvį.
+trumpai: Daugumai žmonių reguliarus vitaminas C nesumažina tikimybės peršalti. Jis gali šiek tiek sutrumpinti peršalimo trukmę, o pradėjus vartoti tik po simptomų pradžios patikimos naudos nenustatyta. Didelės dozės nėra būtinos ir gali sukelti šalutinių reiškinių.
 tema: Papildai
 zymos: [vitaminas C, peršalimas, imunitetas, papildai]
 raudonos_veliaveles:
-  - „Išgerk didelę dozę, kai pajunti pirmus simptomus, ir liga praeis.“ Pradėjus vartoti jau susirgus, aiškaus poveikio nerasta.
-  - „Kuo daugiau, tuo geriau.“ Daugiau nereiškia geriau, o didelės dozės kai kuriems žmonėms gali kenkti.
+  - „Išgerk didelę dozę, kai pajunti pirmus simptomus, ir liga praeis.“
+  - „Kuo daugiau, tuo geriau.“ Didesnė dozė nebūtinai duoda daugiau naudos.
+  - Peršalimo prevencijai reklamuojamos megadozės be aiškių įrodymų.
 ka_aptarti_su_gydytoju:
-  - Jei sergate inkstų ligomis arba jums buvo inkstų akmenų, prieš vartodami dideles vitamino C dozes pasitarkite su gydytoju.
+  - Jei sergate inkstų liga, jums buvo inkstų akmenų ar vartojate labai dideles vitamino C dozes, pasitarkite su gydytoju.
+  - Jei vartojate papildus, įvertinkite bendrą vitamino C kiekį iš visų produktų.
 saltiniai:
   - pavadinimas: Vitamin C for preventing and treating the common cold
     autoriai: Hemilä H, Chalker E
@@ -27,6 +29,13 @@ saltiniai:
     doi: 10.1186/s12889-023-17229-8
     tipas: metaanalize
     patikrinta: true
+  - pavadinimas: "Vitamin C Fact Sheet for Health Professionals"
+    autoriai: National Institutes of Health, Office of Dietary Supplements
+    metai: 2025
+    leidinys: NIH ODS
+    url: https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/
+    tipas: institucija
+    patikrinta: true
 gydytojo_perziura:
   busena: laukia
 sukurta: "2026-11-30"
@@ -35,15 +44,19 @@ atnaujinta: "2026-11-30"
 
 ## Ką rodo tyrimai
 
-Tai vienas geriausiai ištirtų papildų. **Cochrane** sisteminė apžvalga apibendrino dešimtis placebu kontroliuojamų tyrimų:
+Cochrane sisteminė apžvalga apibendrino dešimtis placebu kontroliuojamų tyrimų:
 
-- **Apsauga nuo peršalimo:** reguliariai vartojamas vitaminas C (bent 0,2 g per dieną) **nesumažino** to, kaip dažnai žmonės peršąla. Tai rodo 29 palyginimai, kuriuose dalyvavo daugiau nei 11 000 žmonių.
-- **Ligos trukmė:** reguliariai vartojant, peršalimas šiek tiek trumpesnis: suaugusiems ~8 %, vaikams ~14 %. Tai maždaug pusė dienos per savaitės trukmės ligą.
-- **Pradėjus vartoti jau susirgus:** aiškaus poveikio ligos trukmei ar sunkumui **nerasta**.
-- **Išimtis:** žmonėms, patiriantiems didelį trumpalaikį fizinį krūvį (maratono bėgikai, slidininkai, kariai), vitaminas C peršalimo riziką sumažino maždaug perpus.
+- **Peršalimo prevencija:** reguliariai vartojamas vitaminas C (bent 200 mg per dieną) daugumai žmonių nesumažino tikimybės peršalti.
+- **Ligos trukmė:** reguliariai vartojant, peršalimo trukmė vidutiniškai sumažėjo apie 8 % suaugusiesiems ir 14 % vaikams. Tai nedidelis poveikis, o ne garantija išvengti ligos.
+- **Pradėjus vartoti jau susirgus:** tyrimai neparodė nuoseklaus poveikio peršalimo trukmei ar sunkumui.
+- **Didelis trumpalaikis fizinis krūvis:** žmonėms, patiriantiems labai didelį fizinį krūvį ar ekstremalias sąlygas, reguliarus vitaminas C kai kuriuose tyrimuose sumažino peršalimo atvejų skaičių maždaug perpus. Tai specifinė grupė, kurios rezultatų negalima taikyti visiems.
 
-Vėlesnė 2023 m. metaanalizė rodo, kad bent 1 g per dieną gali šiek tiek palengvinti peršalimo simptomus.
+2023 m. metaanalizė nagrinėjo peršalimo simptomų sunkumą ir rado galimą nedidelį simptomų palengvėjimą reguliariai vartojant vitaminą C. Ji nepaneigia pagrindinės išvados, kad daugumai žmonių vitaminas C neapsaugo nuo paties peršalimo.
+
+## Ar verta vartoti dideles dozes?
+
+Didelės dozės nėra būtinos norint gauti įprastą vitamino C naudą. NIH nurodo, kad suaugusiųjų toleruojama viršutinė paros riba yra 2 000 mg iš visų šaltinių. Tai nėra rekomenduojama dozė: didelis kiekis gali sukelti viduriavimą, pykinimą ir pilvo spazmus, o kai kuriems žmonėms didinti inkstų akmenų riziką.
 
 ## Išvada
 
-Teiginys **perdėtas**. Daugumai žmonių vitaminas C nuo peršalimo neapsaugo. Kasdien vartojamas, jis gali šiek tiek sutrumpinti ar palengvinti ligą. Daugiau naudos gali gauti tik žmonės, patiriantys didelį fizinį krūvį. Įvairi mityba su daržovėmis ir vaisiais paprastai suteikia pakankamai vitamino C.
+Teiginys, kad didelės vitamino C dozės apsaugo nuo peršalimo, yra **perdėtas**. Daugumai žmonių reguliarus vartojimas peršalimo dažnio nesumažina, nors gali šiek tiek sutrumpinti ligos trukmę. Pradėjus vartoti tik susirgus, patikimos naudos nenustatyta. Įvairi mityba paprastai yra geriausias būdas gauti vitamino C.
