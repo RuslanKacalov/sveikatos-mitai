@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-30",
+  "note": "Pradinis nepriklausomo pilno teksto audito registras. Bibliografinė PMID / DOI patikra nėra pilno teksto ar metodologijos auditas. Kiekvienas kriterijus žymimas tik po dokumentuotos žmogaus patikros.",
+  "criteria": [
+    "Pilno teksto prieinamumas ir perskaitymas",
+    "Tyrimo dizainas ir protokolas",
+    "Populiacija, imtis ir atranka",
+    "Intervencija, palyginamoji grupė ir trukmė",
+    "Baigtys, skaičiai ir statistinė interpretacija",
+    "Šališkumo rizika, apribojimai ir finansavimas",
+    "Atšaukimas, pataisymas ar susirūpinimo pareiškimas",
+    "Ar šaltinis tiesiogiai atsako į straipsnio teiginį",
+    "Klinikinė reikšmė, saugumas ir galimos žalos rizika"
+  ],
+  "articles": [
+    {
+      "article_id": "angliavandeniai-po-18-val",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "badavimas-isvalo-ir-atjaunina",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "be-baltymu-kokteiliu-neuzauginsi-raumenu",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "ciberzole-gydo-vezi",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "detox-isvalo-toksinus",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "energiniai-gerimai-nekenksmingi",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "glitimas-kenkia-visiems",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "kolagenas-panaikina-rauksles",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "kreatinas-kenkia-inkstams",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "kremas-nuo-saules-sukelia-vezi",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "magnis-padeda-nuo-visko",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "melatonino-galima-kiek-nori",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "nikotino-pagalveles-be-priklausomybes",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "obuoliu-actas-tirpdo-riebalus",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "saltas-dusas-gydo-depresija",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "sarm-saugus-paaugliams",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "sarmine-dieta-keicia-krauja",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "vakcinos-sukelia-autizma",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "vape-tik-garai",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "vitaminas-c-apsaugo-nuo-persalimo",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    }
+  ]
+}
