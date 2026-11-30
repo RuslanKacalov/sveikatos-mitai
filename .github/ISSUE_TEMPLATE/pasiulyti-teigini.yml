@@ -1,7 +1,6 @@
 name: Pasiūlyti naują teiginį tikrinimui
 description: Pasiūlyk sveikatos mitą ar populiarų teiginį, kurį verta patikrinti.
 title: "[Naujas teiginys] "
-labels: ["naujas-teiginys"]
 body:
   - type: markdown
     attributes:
