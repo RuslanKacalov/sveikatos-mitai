@@ -1,0 +1,50 @@
+---
+import '../styles/global.css';
+import { nuoroda } from '../lib/zodynas';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = 'Sveikatos teiginių tikrinimas pagal mokslinius tyrimus, paprasta kalba.' } = Astro.props;
+const pilnas = title === 'Sveikatos mitai' ? title : `${title} | Sveikatos mitai`;
+---
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pilnas}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href={nuoroda('favicon.svg')} type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="bandomoji">
+      Bandomoji versija. Turinys paruoštas su DI pagalba ir dar tikrinamas gydytojo. Tai ne medicininė konsultacija.
+    </div>
+    <header class="virsus">
+      <div class="konteineris virsus-vidus">
+        <a class="logo" href={nuoroda('/')}>🔎 Sveikatos mitai</a>
+        <nav>
+          <a href={nuoroda('mitai/')}>Mitų archyvas</a>
+          <a href={nuoroda('tyrimai/')}>Ieškoti tyrimų</a>
+          <a href={nuoroda('metodika/')}>Kaip vertiname</a>
+          <a href={nuoroda('apie/')}>Apie</a>
+        </nav>
+      </div>
+    </header>
+    <main class="konteineris">
+      <slot />
+    </main>
+    <footer class="apacia">
+      <div class="konteineris">
+        <p><strong>Reikia pagalbos dabar?</strong> Skubi pagalba: <a href="tel:112">112</a> ·
+          Vaikų linija: <a href="tel:116111">116 111</a> ·
+          Jaunimo linija: <a href="tel:880028888">8 800 28 888</a> ·
+          Vilties linija: <a href="tel:116123">116 123</a></p>
+        <p>Ši svetainė teikia bendrą mokslinę informaciją. Ji nediagnozuoja ir neskiria gydymo. Dėl savo sveikatos visada pasitarkite su gydytoju.</p>
+        <p>Ne pelno projektas, be reklamos. <a href={nuoroda('apie/')}>Pranešti apie klaidą</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

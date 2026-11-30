@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+// TODO: įrašyti kontaktinį el. paštą, kai jis bus sukurtas.
+const elPastas = 'info@pavyzdys.lt';
+---
+<Base title="Apie" description="Ne pelno projektas, kurio misija – apsaugoti žmones nuo sveikatos melo.">
+  <h1>Apie projektą</h1>
+  <p><strong>Misija:</strong> padėti žmonėms, ypač jaunimui, atskirti moksliniais tyrimais pagrįstą sveikatos informaciją nuo socialiniuose tinkluose plintančių mitų ir pavojingų patarimų.</p>
+  <p>Tai <strong>ne pelno projektas</strong>. Svetainė nemokama, be reklamos ir be partnerysčių su papildų ar sveikatos produktų gamintojais.</p>
+
+  <h2>Komanda</h2>
+  <ul>
+    <li><strong>Projekto autorius</strong>: kuria ir prižiūri svetainę.</li>
+    <li><strong>Medicininis patarėjas</strong>: gydytojas, peržiūrintis turinį. <span class="blankus">(Vardas bus paskelbtas, kai patarėjas patvirtins.)</span></li>
+  </ul>
+
+  <h2>Pranešk apie klaidą arba pasiūlyk teiginį patikrinti</h2>
+  <p>Matei socialiniuose tinkluose keistą sveikatos patarimą? Ar manai, kad mūsų vertinime yra klaida? Parašyk: <a href={`mailto:${elPastas}`}>{elPastas}</a></p>
+
+  <h2>Privatumas</h2>
+  <p>Svetainė nenaudoja slapukų sekimui ir nesaugo tavo paieškų. Paieška tyrimų puslapyje siunčiama tiesiai į Europe PMC duomenų bazę.</p>
+</Base>

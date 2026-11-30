@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import MitoKortele from '../components/MitoKortele.astro';
+import { getCollection } from 'astro:content';
+import { nuoroda } from '../lib/zodynas';
+
+const mitai = (await getCollection('mitai')).sort((a, b) => b.data.atnaujinta.localeCompare(a.data.atnaujinta));
+const naujausi = mitai.slice(0, 6);
+---
+<Base title="Sveikatos mitai">
+  <h1>Influenceris pasakė, kad tai veikia? Patikrink, ką rodo mokslas.</h1>
+  <p>Paprasta kalba paaiškiname, ką apie populiarius sveikatos teiginius sako tikri moksliniai tyrimai:
+    kas įrodyta, kas ne, ir kur slypi pavojai. Kiekvienas teiginys susietas su šaltiniu, kurį gali patikrinti pats.</p>
+
+  <form class="eilute" action={nuoroda('mitai/')} method="get" role="search">
+    <input type="search" name="q" placeholder="Pvz.: ciberžolė, detox, vitaminas C…" aria-label="Ieškoti mitų archyve" />
+    <button type="submit">Ieškoti archyve</button>
+  </form>
+  <p class="mazas blankus">Neradai? <a href={nuoroda('tyrimai/')}>Ieškok tiesiogiai mokslinių tyrimų duomenų bazėje →</a></p>
+
+  <h2>Naujausi patikrinimai</h2>
+  {naujausi.map((m) => <MitoKortele mitas={m} />)}
+  <p><a href={nuoroda('mitai/')}>Visas archyvas ({mitai.length}) →</a></p>
+
+  <h2>Kaip atpažinti sveikatos melą</h2>
+  <div class="kortele">
+    <ul>
+      <li><strong>„Gydo viską“</strong> arba „išgydo vėžį“. Vienas produktas beveik niekada neveikia nuo daugelio ligų.</li>
+      <li><strong>„Gydytojai tai slepia“</strong>. Tikri atradimai skelbiami ir tikrinami viešai.</li>
+      <li><strong>Nuolaidos kodas aprašyme</strong>. Tas, kuris uždirba iš pardavimo, nėra nešališkas.</li>
+      <li><strong>Tik asmeninė istorija</strong> („man padėjo“) vietoj tyrimų.</li>
+      <li><strong>„Tyrimai įrodė“, bet be nuorodos</strong>, arba tyrimas atliktas su pelėmis.</li>
+    </ul>
+  </div>
+</Base>

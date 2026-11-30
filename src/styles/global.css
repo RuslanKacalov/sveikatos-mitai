@@ -1,0 +1,81 @@
+:root {
+  --fonas: #f7f7f4;
+  --kortele: #ffffff;
+  --tekstas: #1c1d1f;
+  --blankus: #5b5f66;
+  --linija: #e2e2dc;
+  --akcentas: #1f5fbf;
+  --patvirtinta: #1e7a3c;
+  --is-dalies: #9a6b00;
+  --nepatvirtinta: #5b5f66;
+  --mitas: #b3261e;
+  --pavojinga: #7a0d0d;
+  --ispejimas-fonas: #fff4d6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fonas: #15161a;
+    --kortele: #1e2026;
+    --tekstas: #ececea;
+    --blankus: #a4a8b0;
+    --linija: #32353d;
+    --akcentas: #7aa7ff;
+    --patvirtinta: #5fcf86;
+    --is-dalies: #e8b54a;
+    --nepatvirtinta: #a4a8b0;
+    --mitas: #ff7a70;
+    --pavojinga: #ff5a5a;
+    --ispejimas-fonas: #3a3016;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: var(--fonas);
+  color: var(--tekstas);
+  line-height: 1.6;
+  font-size: 17px;
+}
+a { color: var(--akcentas); }
+.konteineris { max-width: 860px; margin: 0 auto; padding: 0 16px; }
+.bandomoji { background: var(--ispejimas-fonas); text-align: center; font-size: 14px; padding: 6px 16px; }
+.virsus { border-bottom: 1px solid var(--linija); background: var(--kortele); }
+.virsus-vidus { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+.logo { font-weight: 700; font-size: 20px; text-decoration: none; color: var(--tekstas); }
+nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+nav a { text-decoration: none; font-size: 15px; }
+main { padding-top: 24px; padding-bottom: 48px; }
+.apacia { border-top: 1px solid var(--linija); background: var(--kortele); font-size: 14px; color: var(--blankus); padding: 16px 0; }
+h1 { line-height: 1.25; font-size: 30px; margin: 8px 0 16px; }
+h2 { font-size: 22px; margin-top: 32px; }
+.kortele { background: var(--kortele); border: 1px solid var(--linija); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+.kortele h3 { margin: 4px 0 6px; font-size: 19px; }
+.kortele a.kortele-nuoroda { text-decoration: none; color: inherit; }
+.blankus { color: var(--blankus); }
+.mazas { font-size: 14px; }
+.zenklelis { display: inline-block; font-size: 13px; font-weight: 600; border-radius: 999px; padding: 2px 10px; border: 1.5px solid currentColor; margin-right: 6px; white-space: nowrap; }
+.v-patvirtinta { color: var(--patvirtinta); }
+.v-is-dalies { color: var(--is-dalies); }
+.v-nepatvirtinta { color: var(--nepatvirtinta); }
+.v-mitas { color: var(--mitas); }
+.v-pavojinga { color: var(--pavojinga); }
+.verdiktas-didelis { font-size: 22px; font-weight: 800; }
+.perziura { font-size: 13px; color: var(--blankus); }
+ul.saltiniai { padding-left: 20px; }
+ul.saltiniai li { margin-bottom: 10px; }
+.ispejimas { background: var(--ispejimas-fonas); border-radius: 10px; padding: 12px 16px; margin: 16px 0; }
+input[type='search'], input[type='text'], select {
+  font: inherit; width: 100%; padding: 10px 12px; border-radius: 8px;
+  border: 1px solid var(--linija); background: var(--kortele); color: var(--tekstas);
+}
+button {
+  font: inherit; padding: 10px 16px; border-radius: 8px; border: 0;
+  background: var(--akcentas); color: #fff; cursor: pointer; font-weight: 600;
+}
+button.antrinis { background: transparent; color: var(--akcentas); border: 1.5px solid var(--akcentas); }
+.eilute { display: flex; gap: 8px; flex-wrap: wrap; }
+.eilute > input { flex: 1 1 240px; }
+.filtrai { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.filtrai select { width: auto; flex: 1 1 160px; }
+textarea { width: 100%; min-height: 180px; font: 14px/1.5 ui-monospace, monospace; padding: 10px; border-radius: 8px; border: 1px solid var(--linija); background: var(--kortele); color: var(--tekstas); }

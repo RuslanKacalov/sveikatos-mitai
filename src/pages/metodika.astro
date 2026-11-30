@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { VERDIKTAI, LYGIAI } from '../lib/zodynas';
+---
+<Base title="Kaip vertiname" description="Verdiktų ir įrodymų lygio skalė, šaltiniai ir taisymų politika.">
+  <h1>Kaip vertiname teiginius</h1>
+
+  <h2>1. Vertiname teiginius, ne žmones</h2>
+  <p>Mūsų tikslas yra padėti atskirti tiesą nuo mitų, o ne ką nors gėdinti. Todėl archyve nenurodome, kas teiginį paskleidė, ir neskelbiame svetimų įrašų ekrano nuotraukų.</p>
+
+  <h2>2. Iš kur imame informaciją</h2>
+  <ul>
+    <li>Moksliniai tyrimai iš <strong>PubMed</strong> ir <strong>Europe PMC</strong>.</li>
+    <li>Sisteminės apžvalgos (pvz., <strong>Cochrane</strong>), kurios apibendrina daug tyrimų.</li>
+    <li>Sveikatos institucijų ir klinikinės gairės (PSO, EMA, Lietuvos SAM ir kt.).</li>
+  </ul>
+  <p>Kiekvienas teiginys susietas su šaltiniu (PubMed numeriu arba DOI), kurį gali atsidaryti pats. Atšauktų tyrimų nenaudojame.</p>
+
+  <h2>3. Verdiktai</h2>
+  {Object.values(VERDIKTAI).map((v) => (
+    <div class="kortele"><span class={`zenklelis ${v.klase}`}>{v.pavadinimas}</span> {v.aprasymas}</div>
+  ))}
+
+  <h2>4. Įrodymų lygis</h2>
+  {Object.values(LYGIAI).map((l) => (
+    <div class="kortele"><strong>{l.pavadinimas}.</strong> {l.aprasymas}</div>
+  ))}
+  <p>Papildomos žymos: 🐭 tik gyvūnai, 🧫 tik ląstelės, 📝 nerecenzuota (preprintas), 💰 finansuota gamintojo, 👥 maža imtis.</p>
+
+  <h2>5. Dirbtinio intelekto naudojimas</h2>
+  <p>Turinį ruošiame su dirbtinio intelekto (DI) pagalba: jis padeda surasti ir apibendrinti tyrimus. Kiekvieną nuorodą tikriname, o prieš pažymint „Patikrinta gydytojo“, įrašą peržiūri medicininis patarėjas. Įrašai su žyma „Laukia gydytojo peržiūros“ dar nėra patikrinti.</p>
+
+  <h2>6. Taisymai</h2>
+  <p>Jei manai, kad suklydome arba atsirado naujų tyrimų, <a href="../apie/">parašyk mums</a>. Klaidas taisome ir nurodome atnaujinimo datą.</p>
+
+  <h2>7. Ko nedarome</h2>
+  <ul>
+    <li>Nediagnozuojame ir neskiriame gydymo.</li>
+    <li>Nerodome reklamos ir neimame pinigų iš gamintojų.</li>
+    <li>Nesaugome tavo paieškų.</li>
+  </ul>
+</Base>

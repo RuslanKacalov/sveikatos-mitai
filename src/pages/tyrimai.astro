@@ -1,0 +1,184 @@
+---
+import Base from '../layouts/Base.astro';
+import zodynas from '../data/zodynas-lt-en.json';
+---
+<Base title="Ieškoti tyrimų" description="Ieškok mokslinių tyrimų apie sveikatos teiginį Europe PMC duomenų bazėje (apima PubMed).">
+  <h1>Ieškoti mokslinių tyrimų</h1>
+  <p>Paieška vyksta <a href="https://europepmc.org/" target="_blank" rel="noopener">Europe PMC</a> duomenų bazėje,
+    kurioje yra ir visi PubMed tyrimai. Rezultatus išrikiuojame taip, kad patikimiausi tyrimų tipai būtų viršuje.
+    Atšauktus straipsnius slepiame.</p>
+
+  <form id="forma" class="eilute" role="search">
+    <input id="uzklausa" type="search" placeholder="Pvz.: kolagenas oda, energiniai gėrimai paaugliai" aria-label="Ko ieškoti" required />
+    <button type="submit">Ieškoti</button>
+  </form>
+  <p id="vertimas" class="mazas blankus"></p>
+  <p class="mazas blankus">Patarimas: tyrimai rašomi angliškai. Jei nerandama, pabandyk angliškai, pvz., <em>collagen skin</em>.</p>
+
+  <div id="busena" class="mazas"></div>
+
+  <div id="dirbtinis" hidden>
+    <div class="kortele">
+      <h3 style="margin-top:0">Nori paaiškinimo paprasta kalba?</h3>
+      <p class="mazas">Paruošėme užklausą su rastais tyrimais ir griežtomis taisyklėmis. Nukopijuok ją į savo nemokamą DI asistentą (ChatGPT, Gemini, Claude). Taip jis rems atsakymą tik šiais tikrais tyrimais.</p>
+      <div class="eilute">
+        <button id="kopijuoti" type="button">Kopijuoti užklausą</button>
+        <a class="mazas" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>
+        <a class="mazas" href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a>
+        <a class="mazas" href="https://claude.ai/" target="_blank" rel="noopener">Claude</a>
+      </div>
+      <details style="margin-top:8px"><summary class="mazas">Rodyti užklausą</summary><textarea id="uzklausos-tekstas" readonly></textarea></details>
+      <p class="mazas blankus">⚠️ DI asistentai gali klysti. Neįrašyk į juos savo asmeninių sveikatos duomenų, jei nenori, kad jie būtų saugomi.</p>
+    </div>
+  </div>
+
+  <div id="rezultatai"></div>
+
+  <script define:vars={{ zodynas }}>
+    const forma = document.getElementById('forma');
+    const laukas = document.getElementById('uzklausa');
+    const busena = document.getElementById('busena');
+    const rezultatai = document.getElementById('rezultatai');
+    const vertimas = document.getElementById('vertimas');
+    const dirbtinis = document.getElementById('dirbtinis');
+    const uzklausosTekstas = document.getElementById('uzklausos-tekstas');
+
+    // Tipų svoriai: kuo didesnis, tuo aukščiau sąraše.
+    const TIPAI = [
+      { raktas: ['systematic review', 'systematic-review'], pavadinimas: 'Sisteminė apžvalga', svoris: 100 },
+      { raktas: ['meta-analysis'], pavadinimas: 'Metaanalizė', svoris: 95 },
+      { raktas: ['practice guideline', 'guideline'], pavadinimas: 'Klinikinės gairės', svoris: 90 },
+      { raktas: ['randomized controlled trial'], pavadinimas: 'Atsitiktinių imčių klinikinis tyrimas', svoris: 80 },
+      { raktas: ['clinical trial'], pavadinimas: 'Klinikinis tyrimas', svoris: 60 },
+      { raktas: ['observational study', 'comparative study', 'multicenter study'], pavadinimas: 'Stebėjimo tyrimas', svoris: 50 },
+      { raktas: ['review', 'review-article'], pavadinimas: 'Apžvalginis straipsnis', svoris: 40 },
+      { raktas: ['case reports'], pavadinimas: 'Atvejo aprašymas', svoris: 15 },
+    ];
+    const GYVUNAI = /\b(mice|mouse|murine|rats?|rodents?|zebrafish|porcine|canine|in vivo model)\b/i;
+    const LASTELES = /\b(in vitro|cell lines?|cultured cells|hela)\b/i;
+
+    function isverstiUzklausa(tekstas) {
+      let t = ' ' + tekstas.toLowerCase().trim() + ' ';
+      const naudoti = [];
+      // Ilgesnės frazės pirmos, kad „protarpinis badavimas“ laimėtų prieš „badavimas“.
+      const raktai = Object.keys(zodynas).sort((a, b) => b.length - a.length);
+      for (const r of raktai) {
+        const re = new RegExp(`(^|\\s)${r.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?=\\s|$)`, 'g');
+        if (re.test(t)) {
+          naudoti.push(`(${zodynas[r]})`);
+          t = t.replace(re, ' ');
+        }
+      }
+      const likusieji = t.split(/\s+/).filter((z) => z.length > 2);
+      return { en: [...naudoti, ...likusieji].join(' AND '), isversta: naudoti.length > 0 };
+    }
+
+    function klasifikuoti(irasas) {
+      const tipai = (irasas.pubTypeList?.pubType ?? []).map((x) => String(x).toLowerCase());
+      const tekstas = `${irasas.title ?? ''} ${irasas.abstractText ?? ''}`;
+      const atsauktas = tipai.some((t) => t.includes('retract')) || /^\s*(retracted|retraction)/i.test(irasas.title ?? '');
+      let tipas = null;
+      for (const T of TIPAI) {
+        if (tipai.some((t) => T.raktas.includes(t))) { tipas = T; break; }
+      }
+      const zymos = [];
+      if (irasas.source === 'PPR') zymos.push('📝 Nerecenzuota (preprintas)');
+      if (GYVUNAI.test(tekstas) && !(tipas && tipas.svoris >= 80)) zymos.push('🐭 Galimai tik gyvūnų tyrimas');
+      if (LASTELES.test(tekstas) && !(tipas && tipas.svoris >= 80)) zymos.push('🧫 Galimai tik ląstelių tyrimas');
+      let svoris = tipas ? tipas.svoris : 30;
+      if (zymos.length) svoris -= 25;
+      return { atsauktas, tipas: tipas ? tipas.pavadinimas : 'Kitas tyrimas', zymos, svoris };
+    }
+
+    function svarus(tekstas) {
+      const d = document.createElement('div');
+      d.innerHTML = tekstas ?? '';
+      return d.textContent ?? '';
+    }
+
+    function sukurtiDiUzklausa(klausimas, irasai) {
+      const sarasas = irasai.slice(0, 8).map((r, i) => {
+        const id = r.pmid ? `PMID ${r.pmid}` : r.doi ? `DOI ${r.doi}` : r.id;
+        const santrauka = svarus(r.abstractText).slice(0, 900);
+        return `[${i + 1}] ${svarus(r.title)} (${r.pubYear}). Tipas: ${r._k.tipas}${r._k.zymos.length ? ', ' + r._k.zymos.join(', ') : ''}. ${id}.\nSantrauka: ${santrauka || 'nėra'}`;
+      }).join('\n\n');
+      return `Esi mokslo komunikatorius. Paaiškink lietuviškai, paprasta kalba (kaip 16 metų žmogui), ką šie moksliniai tyrimai sako apie klausimą: „${klausimas}“.
+
+Taisyklės:
+1. Remkis TIK žemiau pateiktais tyrimais. Necituok jokių kitų tyrimų ir negalvok nuorodų.
+2. Prie kiekvieno teiginio nurodyk tyrimo numerį, pvz., [2].
+3. Pasakyk, kas įrodyta, kas ne, ir kokie gali būti šalutiniai poveikiai ar rizikos.
+4. Atskirk tyrimus su žmonėmis nuo gyvūnų ar ląstelių tyrimų.
+5. Pabaigoje įvertink įrodymų stiprumą: A (stiprūs), B (vidutiniai), C (silpni) arba D (įrodymų žmonėms nėra).
+6. Jei tyrimų nepakanka atsakyti, taip ir pasakyk.
+7. Neduok asmeninių gydymo ar dozavimo patarimų. Primink, kad dėl savo sveikatos reikia tartis su gydytoju.
+
+Tyrimai:
+${sarasas}`;
+    }
+
+    function rodyti(irasai) {
+      rezultatai.innerHTML = '';
+      for (const r of irasai) {
+        const k = r._k;
+        const div = document.createElement('div');
+        div.className = 'kortele';
+        const nuoroda = r.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${r.pmid}/` : r.doi ? `https://doi.org/${r.doi}` : `https://europepmc.org/article/${r.source}/${r.id}`;
+        const zurnalas = r.journalInfo?.journal?.title ?? r.journalTitle ?? r.bookOrReportDetails?.publisher ?? '';
+        div.innerHTML = `
+          <span class="zenklelis">${k.tipas}</span>${k.zymos.map((z) => `<span class="zenklelis blankus">${z}</span>`).join('')}
+          <h3><a href="${nuoroda}" target="_blank" rel="noopener"></a></h3>
+          <p class="mazas blankus" style="margin:0"></p>`;
+        div.querySelector('h3 a').textContent = svarus(r.title);
+        div.querySelector('p').textContent = `${r.authorString ?? ''} (${r.pubYear ?? '?'}). ${zurnalas}`;
+        rezultatai.appendChild(div);
+      }
+    }
+
+    forma.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const klausimas = laukas.value.trim();
+      if (!klausimas) return;
+      const { en, isversta } = isverstiUzklausa(klausimas);
+      vertimas.textContent = isversta ? `Ieškome angliškai: ${en}` : '';
+      busena.textContent = 'Ieškoma…';
+      rezultatai.innerHTML = '';
+      dirbtinis.hidden = true;
+      const q = `(${en}) AND (SRC:MED OR SRC:PPR) AND (HAS_ABSTRACT:y)`;
+      const url = `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${encodeURIComponent(q)}&format=json&resultType=core&pageSize=40`;
+      try {
+        const atsakas = await fetch(url);
+        if (!atsakas.ok) throw new Error(String(atsakas.status));
+        const duomenys = await atsakas.json();
+        const visi = (duomenys.resultList?.result ?? []).map((r) => ({ ...r, _k: klasifikuoti(r) }));
+        const atsaukti = visi.filter((r) => r._k.atsauktas).length;
+        const irasai = visi
+          .filter((r) => !r._k.atsauktas)
+          .sort((a, b) => b._k.svoris - a._k.svoris || (Number(b.pubYear) || 0) - (Number(a.pubYear) || 0))
+          .slice(0, 20);
+        if (!irasai.length) {
+          busena.textContent = 'Nieko nerasta. Pabandyk kitais žodžiais arba angliškai.';
+          return;
+        }
+        busena.textContent = `Rodoma ${irasai.length} iš ~${duomenys.hitCount} rastų${atsaukti ? `, paslėpta atšauktų: ${atsaukti}` : ''}. Patikimiausi tyrimų tipai viršuje. Gyvūnų ir ląstelių tyrimų žymos nustatomos automatiškai ir gali būti netikslios.`;
+        rodyti(irasai);
+        uzklausosTekstas.value = sukurtiDiUzklausa(klausimas, irasai);
+        dirbtinis.hidden = false;
+      } catch (klaida) {
+        busena.textContent = 'Nepavyko susisiekti su Europe PMC. Pabandyk vėliau.';
+      }
+    });
+
+    document.getElementById('kopijuoti').addEventListener('click', async (e) => {
+      try {
+        await navigator.clipboard.writeText(uzklausosTekstas.value);
+        e.target.textContent = 'Nukopijuota ✓';
+      } catch {
+        uzklausosTekstas.closest('details').open = true;
+        uzklausosTekstas.select();
+        e.target.textContent = 'Pažymėk ir kopijuok ranka';
+      }
+      setTimeout(() => (e.target.textContent = 'Kopijuoti užklausą'), 2500);
+    });
+  </script>
+</Base>
