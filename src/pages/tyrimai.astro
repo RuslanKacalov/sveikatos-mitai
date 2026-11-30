@@ -2,20 +2,21 @@
 import Base from '../layouts/Base.astro';
 import zodynas from '../data/zodynas-lt-en.json';
 ---
-<Base title="Ieškoti tyrimų" description="Ieškok mokslinių tyrimų apie sveikatos teiginį Europe PMC duomenų bazėje (apima PubMed).">
-  <h1>Ieškoti mokslinių tyrimų</h1>
+<Base title="Mokslinių tyrimų paieška" description="Ieškok mokslinių tyrimų apie sveikatos teiginį Europe PMC duomenų bazėje (apima PubMed).">
+  <div class="puslapio-ivadas"><span class="eyebrow">Mokslo biblioteka</span><h1>Ieškoti mokslinių tyrimų</h1>
   <p>Paieška vyksta <a href="https://europepmc.org/" target="_blank" rel="noopener">Europe PMC</a> duomenų bazėje,
     kurioje yra ir visi PubMed tyrimai. Rezultatus išrikiuojame taip, kad patikimiausi tyrimų tipai būtų viršuje.
-    Atšauktus straipsnius slepiame.</p>
+    Atšauktus straipsnius slepiame.</p></div>
 
-  <form id="forma" class="eilute" role="search">
+  <section class="kortele"><form id="forma" class="eilute" role="search">
     <input id="uzklausa" type="search" placeholder="Pvz.: kolagenas oda, energiniai gėrimai paaugliai" aria-label="Ko ieškoti" required />
     <button type="submit">Ieškoti</button>
   </form>
   <p id="vertimas" class="mazas blankus"></p>
   <p class="mazas blankus">Patarimas: tyrimai rašomi angliškai. Jei nerandama, pabandyk angliškai, pvz., <em>collagen skin</em>.</p>
 
-  <div id="busena" class="mazas"></div>
+  </section>
+  <div id="busena" class="mazas" aria-live="polite" style="margin:18px 0"></div>
 
   <div id="dirbtinis" hidden>
     <div class="kortele">
