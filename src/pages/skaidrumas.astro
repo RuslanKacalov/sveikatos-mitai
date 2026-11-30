@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { nuoroda, PERZIURA } from '../lib/zodynas';
+
+const mitai = (await getCollection('mitai')).sort((a,b) => a.data.teiginys.localeCompare(b.data.teiginys,'lt'));
+const redakciskaiPatikslinti = new Set([
+  'kreatinas-kenkia-inkstams',
+  'kremas-nuo-saules-sukelia-vezi',
+  'vape-tik-garai',
+  'nikotino-pagalveles-be-priklausomybes',
+  'ciberzole-gydo-vezi',
+  'saltas-dusas-gydo-depresija',
+]);
+const gydytojuPatvirtinta = mitai.filter(m => m.data.gydytojo_perziura.busena === 'patvirtinta').length;
+---
+<Base title="Skaidrumas ir pakeitimų istorija" description="Viešai skelbiame straipsnių audito būseną, redakcinius pakeitimus ir ekspertų peržiūros eigą.">
+  <div class="puslapio-ivadas">
+    <span class="eyebrow">Atvirumas ir atsakomybė</span>
+    <h1>Skaidrumas – ne pažadas, o procesas.</h1>
+    <p>Čia matysi, kas jau buvo redakciškai patikslinta, kurių šaltinių pilnas auditas dar laukia ir ar straipsnį iš tikrųjų peržiūrėjo sveikatos priežiūros specialistas.</p>
+  </div>
+  <div class="info-juosta">
+    <div class="info-blokas"><strong>{mitai.length} mitų straipsnių</strong><p>Visi esami įrašai išsaugoti. Archyvo skaičius atnaujinamas automatiškai.</p></div>
+    <div class="info-blokas"><strong>{redakciskaiPatikslinti.size} redakciškai patikslinti</strong><p>Atnaujinta formuluotė ar įrodymų interpretacija. Tai nėra pilno šaltinių audito patvirtinimas.</p></div>
+    <div class="info-blokas"><strong>{gydytojuPatvirtinta} gydytojo patvirtinimų</strong><p>Gydytojo peržiūra žymima tik po realios, dokumentuotos specialisto recenzijos.</p></div>
+  </div>
+  <section class="kortele">
+    <h2 style="margin-top:0">Kaip skaityti būsenas</h2>
+    <p><strong>Redakciškai patikslinta:</strong> pakeistos kai kurios formuluotės, statistika ar interpretacija, tačiau pilnas kiekvieno šaltinio ir pilno teksto auditas dar nėra užbaigtas.</p>
+    <p><strong>Pilnas šaltinių auditas laukia:</strong> straipsnis dar neperėjo dokumentuoto bibliografinio ir metodologinio patikrinimo pagal visą redakcinę tvarką.</p>
+    <p><strong>{PERZIURA.laukia}:</strong> specialisto recenzija neatlikta. Ši žyma nėra kokybės sertifikatas ar gydytojo rekomendacija.</p>
+  </section>
+  <h2>Visų straipsnių audito būsena</h2>
+  <div class="mitu-tinklelis">
+    {mitai.map(m => {
+      const patikslintas = redakciskaiPatikslinti.has(m.id);
+      return <article class="kortele">
+        <p class="mazas blankus" style="margin-bottom:5px">{m.data.tema}</p>
+        <h3 style="margin-top:0"><a href={nuoroda(`mitai/${m.id}/`)}>{m.data.teiginys}</a></h3>
+        <p><span class="zenklelis">{patikslintas ? 'Redakciškai patikslinta' : 'Pilnas auditas laukia'}</span></p>
+        <p class="mazas blankus">Straipsnio atnaujinimo data: {m.data.atnaujinta}</p>
+        <p class="mazas blankus">Gydytojo peržiūra: {PERZIURA[m.data.gydytojo_perziura.busena]}</p>
+      </article>;
+    })}
+  </div>
+  <h2>Vieša pakeitimų istorija</h2>
+  <div class="kortele">
+    <p class="mazas blankus">2026-11-30 · Mokslinės redakcijos etapas</p>
+    <ul>
+      <li><a href={nuoroda('mitai/kreatinas-kenkia-inkstams/')}>Kreatinas ir inkstai:</a> atskirtas kreatinino pokytis nuo tikro filtracijos funkcijos pablogėjimo; papildytas 2026 m. įrodymų kontekstas.</li>
+      <li><a href={nuoroda('mitai/kremas-nuo-saules-sukelia-vezi/')}>Apsauga nuo saulės:</a> patikslinta 2011 m. atsitiktinių imčių tyrimo statistinė interpretacija.</li>
+      <li><a href={nuoroda('mitai/vape-tik-garai/')}>Elektroninės cigaretės:</a> OR atskirtas nuo rizikos santykio, paaiškintas stebėjimo tyrimų priežastingumo ribotumas.</li>
+      <li><a href={nuoroda('mitai/nikotino-pagalveles-be-priklausomybes/')}>Nikotino pagalvėlės:</a> atskirtas snus nuo tabako neturinčių nikotino pagalvėlių.</li>
+      <li><a href={nuoroda('mitai/ciberzole-gydo-vezi/')}>Ciberžolė ir vėžys:</a> laboratoriniai duomenys atskirti nuo klinikinių gydymo įrodymų.</li>
+      <li><a href={nuoroda('mitai/saltas-dusas-gydo-depresija/')}>Šaltas vanduo ir depresija:</a> atnaujinta 2026 m. sisteminės apžvalgos interpretacija.</li>
+    </ul>
+    <p class="mazas blankus">Pakeitimų šaltinis: <a href="https://github.com/RuslanKacalov/sveikatos-mitai/pull/2" target="_blank" rel="noopener">GitHub mokslinio audito PR #2 ↗</a>. Sąrašas apima reikšmingus turinio pakeitimus; smulkios rašybos korekcijos atskirai nefiksuojamos.</p>
+  </div>
+  <h2>Kas dar liko</h2>
+  <ul>
+    <li>Užbaigti visų 20 straipsnių pilno teksto, skaičių, šaltinių būsenos ir metodologinių apribojimų auditą.</li>
+    <li>Gauti nepriklausomų atitinkamų sričių specialistų recenzijas ir viešai deklaruoti jų kvalifikaciją bei interesų konfliktus.</li>
+    <li>Automatiškai tikrinti PMID ir DOI identifikatorius bei perspėti apie atšauktas publikacijas.</li>
+  </ul>
+  <p class="blankus mazas">Automatinis bibliografinių identifikatorių patikrinimas nepatvirtina tyrimo kokybės ir nėra medicininė recenzija.</p>
+</Base>
