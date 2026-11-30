@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import registras from '../data/recenziju-registras.json';
+import { nuoroda } from '../lib/zodynas';
+const reviews = [...registras.reviews].sort((a,b) => (b.review_date || '').localeCompare(a.review_date || ''));
+---
+<Base title="Nepriklausomų ekspertų recenzijos" description="Viešas dokumentuotų nepriklausomų sveikatos straipsnių recenzijų registras.">
+  <div class="puslapio-ivadas">
+    <span class="eyebrow">Nepriklausoma ekspertinė peržiūra</span>
+    <h1>Recenzijų registras</h1>
+    <p>Čia skelbiamos tik realiai atliktos, dokumentuotos ir recenzentų viešinimui patvirtintos peržiūros. Tuščias registras nereiškia, kad straipsniai patvirtinti – jis reiškia, kad dar neturime viešai dokumentuotų recenzijų.</p>
+  </div>
+  <div class="info-juosta">
+    <div class="info-blokas"><strong>{reviews.length} dokumentuotų recenzijų</strong><p>Recenzijų skaičius atnaujinamas pagal viešą registrą.</p></div>
+    <div class="info-blokas"><strong>0 automatinių patvirtinimų</strong><p>DI ar bibliografinis įrankis negali suteikti medicininio patvirtinimo.</p></div>
+  </div>
+  {reviews.length === 0 ? <section class="kortele"><h2 style="margin-top:0">Kol kas recenzijų nėra</h2><p>Ieškome savanorių gydytojų ir atitinkamų sveikatos mokslų specialistų. Kai recenzija bus atlikta, patikrinta ir gautas leidimas viešinti, čia paskelbsime jos apimtį, datą, išvadą ir recenzento kvalifikaciją.</p><p><a class="mygtukas" href={nuoroda("prisijunk/")}>Prisidėti kaip ekspertui</a></p></section> : reviews.map(item => <article class="kortele"><p class="mazas blankus">{item.review_date} · {item.status}</p><h2>{item.article_title}</h2><p><strong>Recenzentas:</strong> {item.reviewer_display}</p><p><strong>Kvalifikacija:</strong> {item.qualification}</p><p><strong>Peržiūros apimtis:</strong> {item.scope}</p><p><strong>Išvada:</strong> {item.conclusion}</p>{item.conflict_statement && <p><strong>Interesų konfliktai:</strong> {item.conflict_statement}</p>}</article>)}
+  <section class="kortele"><h2 style="margin-top:0">Kaip vyksta recenzija?</h2><p>Recenzentai vertina tik savo kompetencijos temas, peržiūri pirminius šaltinius, metodologiją, skaičius, publikacijų būseną ir galimą žalą. Vardai, darbovietės ir profesiniai profiliai viešinami tik gavus aiškų sutikimą.</p><p><a href={nuoroda("ekspertams/recenzavimo-taisykles/")}>Skaityti recenzavimo taisykles</a> · <a href={nuoroda("skaidrumas/")}>Skaidrumo registras</a></p></section>
+</Base>

@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { nuoroda } from '../lib/zodynas';
+---
+<Base title="Savaitinis mokslinių įrodymų stebėjimas" description="Kaip nemokamai ieškome naujų sveikatos mokslinių publikacijų ir perduodame jas žmogaus patikrai.">
+  <div class="puslapio-ivadas"><span class="eyebrow">Nuolatinis atnaujinimas</span><h1>Savaitinis mokslinių įrodymų stebėjimas</h1><p>Kiekvieną pirmadienį automatinė paieška Europe PMC duomenų bazėje peržiūri naujas publikacijas pagal 20 svetainės temų. Jos tikslas – pastebėti naujus įrodymus, o ne automatiškai nuspręsti, ką jie reiškia.</p></div>
+  <section class="kortele"><h2 style="margin-top:0">Kaip veikia procesas</h2><ol><li>Paieška apima slenkantį 45 dienų laikotarpį ir 20 iš anksto apibrėžtų temų.</li><li>Surenkami publikacijos metaduomenys: pavadinimas, autoriai, žurnalas, data, PMID, DOI ir PMCID.</li><li>Nauji, anksčiau stebėjimo registre nematyti identifikatoriai perduodami redaktoriui kaip GitHub užduotis.</li><li>Redaktorius patikrina publikacijos būseną, visą tekstą, metodologiją, rezultatus ir aktualumą konkrečiam teiginiui.</li><li>Tik po žmogaus sprendimo galima atnaujinti straipsnį ar audito registrą.</li></ol></section>
+  <section class="kortele"><h2 style="margin-top:0">Ko automatika nedaro</h2><ul><li>Neskelbia medicininių išvadų ir nekeičia straipsnių verdiktų.</li><li>Nelaiko publikacijos patikima vien todėl, kad ji nauja ar publikuota recenzuojamame žurnale.</li><li>Nekopijuoja mokamų pilnų tekstų. Jei pilnas tekstas nemokamai ir teisėtai neprieinamas, tai pažymima.</li><li>Nesuteikia gydytojo patvirtinimo ir neatlieka recenzento darbo.</li><li>Paieška gali praleisti publikacijas dėl terminijos, indeksavimo ar duomenų bazės apribojimų.</li></ul></section>
+  <section class="kortele"><h2 style="margin-top:0">Nemokamumas</h2><p>Naudojame viešą Europe PMC paieškos sąsają ir GitHub Actions / Issues. Nereikia mokamos API, serverio ar DI prenumeratos. Jei nemokama kvota išnaudojama, procesas sustoja – jokie mokami planai neįjungiami.</p></section>
+  <p><a href={nuoroda('nepriklausomas-auditas/')}>Nepriklausomo audito registras</a> · <a href={nuoroda('recenzijos/')}>Ekspertų recenzijų registras</a> · <a href={nuoroda('skaidrumas/')}>Skaidrumo puslapis</a></p>
+</Base>
