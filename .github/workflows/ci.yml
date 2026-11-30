@@ -23,6 +23,8 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - name: Validate editorial register
+        run: python scripts/check_editorial_register.py
       - run: npm ci
       - name: Astro production build
         run: npm run build
