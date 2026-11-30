@@ -56,17 +56,23 @@ const pataisymaiNuoNaujausio = [...pataisymai].sort((a,b) => b.date.localeCompar
       {mitas && <p class="mazas blankus">Straipsnio verdiktas: {mitas.data.verdiktas.replaceAll('-', ' ')} · Gydytojo peržiūra: {PERZIURA[mitas.data.gydytojo_perziura.busena]}</p>}
     </article>;
   })}
+  <h2>Pilno teksto ir metodologijos auditas</h2>
+  <div class="kortele"><p>Redakcinis atnaujinimas užbaigtas visiems 20 straipsnių, tačiau tai nėra pilnas nepriklausomas auditas. Kiekvienam straipsniui atskirai fiksuojame pilno teksto prieinamumą, tyrimo dizainą, imtį, baigtis, statistiką, šališkumo riziką, publikacijos būseną ir tiesioginį ryšį su teiginiu.</p><p><a href={nuoroda('nepriklausomas-auditas/')}>Peržiūrėti 20 straipsnių nepriklausomo audito eigą</a></p></div>
+  <h2>Nepriklausomų ekspertų recenzijos</h2>
+  <div class="kortele"><p>Viešame registre rodomos tik realiai atliktos ir dokumentuotos specialistų recenzijos. Kol kas recenzijų nėra; gydytojo patvirtinimų skaičius lieka nulis.</p><p><a href={nuoroda('recenzijos/')}>Atidaryti viešą recenzijų registrą</a></p></div>
   <h2>Automatinė bibliografinė patikra</h2>
   <div class="kortele"><p>Kas savaitę ir keičiant mitų straipsnius GitHub Actions patikrina PMID / DOI identifikatorių atitikimą PubMed ir Crossref duomenų bazėse ir ieško galimų atšaukimo signalų. Įspėjimai perduodami redakcinei peržiūrai; automatinė sistema pati nekeičia straipsnių verdiktų.</p><p class="mazas blankus">Tai bibliografinė, o ne metodologinės kokybės ar gydytojo peržiūra.</p></div>
+  <h2>Savaitinis naujų įrodymų stebėjimas</h2>
+  <div class="kortele"><p>Kiekvieną savaitę nemokamas Europe PMC paieškos procesas ieško naujų publikacijų pagal 20 straipsnių temas. Nauji kandidatai perduodami redaktoriui kaip GitHub užduotys. Sistema tik aptinka publikacijas – ji nevertina jų kokybės ir automatiškai nekeičia straipsnių.</p><p><a href={nuoroda('savaitinis-irodymu-stebejimas/')}>Kaip veikia įrodymų stebėjimas ir jo ribos</a></p></div>
   <h2>Kaip dirbame</h2>
   <div class="kortele"><p>Ekspertų recenzavimo eiga ir kompetencijų sritys pateiktos mūsų svetainėje:</p><ul><li><a href={nuoroda('ekspertams/recenzavimo-taisykles/')}>Ekspertų recenzavimo taisyklės</a></li><li><a href={nuoroda('ekspertams/kompetencijos/')}>Straipsnių kompetencijų žemėlapis</a></li></ul><p>Naujo teiginio pasiūlymą arba pranešimą apie klaidą galima pateikti <a href={nuoroda('pateikti-teigini/')}>šioje formoje</a>.</p></div>
   <h2>Projekto finansavimas ir tvarumas</h2>
   <div class="kortele"><p>Projektas kuriamas pagal nulinio biudžeto principą: naudojame nemokamą talpinimą, atvirojo kodo įrankius ir viešas mokslinių šaltinių sąsajas. Steigėjas neprisiima įsipareigojimo finansuoti paslaugas asmeninėmis ar šeimos lėšomis. Jei nemokamos kvotos baigiasi, automatika pristabdoma, o mokami planai neįjungiami.</p><p><a href={nuoroda('finansavimas/')}>Perskaityti nulinio biudžeto ir būsimos paramos principus →</a></p></div>
-  <h2>Kas dar liko</h2>
+  <h2>Atviri darbai</h2>
   <ul>
-    <li>Užbaigti visų 20 straipsnių pilno teksto, skaičių, šaltinių būsenos ir metodologinių apribojimų auditą.</li>
-    <li>Gauti nepriklausomų atitinkamų sričių specialistų recenzijas ir viešai deklaruoti jų kvalifikaciją bei interesų konfliktus.</li>
-    <li>Automatiškai tikrinti PMID ir DOI identifikatorius bei perspėti apie atšauktas publikacijas.</li>
+    <li>Atlikti dokumentuotą kiekvieno šaltinio pilno teksto ir metodologijos auditą.</li>
+    <li>Gauti pirmąsias nepriklausomas specialistų recenzijas.</li>
+    <li>Peržiūrėti savaitinio stebėjimo rastus kandidatus ir tik po žmogaus sprendimo keisti turinį.</li>
   </ul>
   <p class="blankus mazas">Automatinis bibliografinių identifikatorių patikrinimas nepatvirtina tyrimo kokybės ir nėra medicininė recenzija.</p>
 </Base>
