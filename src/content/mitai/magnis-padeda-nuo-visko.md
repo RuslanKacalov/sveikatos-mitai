@@ -38,9 +38,9 @@ saltiniai:
     tipas: sistemine-apzvalga
     patikrinta: true
   - pavadinimas: "Magnesium supplementation for anxiety and depression: a systematic review of clinical evidence and mechanistic insights"
-    autoriai: autoriai nurodyti publikacijoje
+    autoriai: Campedelli L, Cicoli A, Lastretti M, Spagna S, D’Aleo E
     metai: 2026
-    leidinys: Discover Mental Health
+    leidinys: Food Production, Processing and Nutrition
     doi: 10.1186/s43014-026-00424-6
     url: https://doi.org/10.1186/s43014-026-00424-6
     tipas: sistemine-apzvalga
