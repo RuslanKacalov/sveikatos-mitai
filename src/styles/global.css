@@ -96,6 +96,13 @@ ul.saltiniai li{margin:0 0 16px;padding-left:4px}
 details{background:#f7faf8;border:1px solid var(--linija);border-radius:12px;padding:13px}
 summary{cursor:pointer;font-weight:700}
 textarea{min-height:180px;margin-top:10px}
+form#eksperto-forma,form#teiginio-forma{display:grid;gap:10px;max-width:760px}
+form label{font-weight:700;font-size:14px;margin-top:8px}
+form input,form select,form textarea{margin:0}
+form .sutikimas{display:flex;align-items:flex-start;gap:10px;font-weight:500;line-height:1.5;margin:12px 0}
+form .sutikimas input{width:auto;margin-top:5px;flex:0 0 auto}
+form button{justify-self:start;margin-top:8px}
+form input[type=email],form input[type=url]{font:inherit;width:100%;padding:13px 15px;border-radius:11px;border:1px solid #d7e3dc;background:#fff;color:var(--tekstas)}
 [hidden]{display:none!important}
 @media(max-width:760px){
  .konteineris{width:min(100% - 28px,1120px)}

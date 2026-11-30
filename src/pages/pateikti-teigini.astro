@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Pateikti teiginį arba pranešti apie klaidą" description="Pateikite viešą sveikatos teiginį tikrinimui arba praneškite apie galimą klaidą Sveikatos mitų redakcijai.">
+  <div class="puslapio-ivadas"><span class="eyebrow">Padėk tikrinti informaciją</span><h1>Pastebėjai mitą ar klaidą?</h1><p>Trumpai aprašyk teiginį arba nurodyk, ką reikėtų patikrinti. Redakcija įvertins pasiūlymą – pateikimas negarantuoja, kad bus sukurtas naujas straipsnis.</p></div>
+  <div class="kortele"><p><strong>Privatumas:</strong> nesiųsk asmens sveikatos duomenų, pacientų istorijų, privačių susirašinėjimų, asmens kodų ar kitų konfidencialių duomenų. Forma paruoš laišką tavo el. pašto programoje; niekas neišsiunčiama automatiškai.</p>
+    <form id="teiginio-forma">
+      <label for="tipas">Ką nori pateikti?</label><select id="tipas" required><option value="Naujas teiginys tikrinimui">Naują teiginį tikrinimui</option><option value="Pranešimas apie galimą klaidą">Pranešimą apie galimą klaidą</option><option value="Mokslinio šaltinio pasiūlymas">Mokslinio šaltinio pasiūlymą</option></select>
+      <label for="teiginys">Teiginys arba klaidos aprašymas</label><textarea id="teiginys" required maxlength="3000" placeholder="Ką tiksliai reikėtų patikrinti?"></textarea>
+      <label for="saltinis">Vieša nuoroda į šaltinį arba straipsnį (nebūtina)</label><input id="saltinis" type="url" placeholder="https://...">
+      <label for="vardas">Vardas arba slapyvardis (nebūtina)</label><input id="vardas" type="text" maxlength="80" placeholder="Kaip į tave kreiptis?">
+      <label for="kontaktas">El. paštas atsakymui (nebūtina)</label><input id="kontaktas" type="email" placeholder="vardas@example.com">
+      <button type="submit">Paruošti laišką</button>
+    </form><p id="formos-pranesimas" class="mazas blankus" aria-live="polite"></p>
+  </div>
+  <script>
+    const form = document.querySelector('#teiginio-forma');
+    form?.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const value = (id) => document.querySelector('#' + id).value.trim();
+      const body = ['Tipas: ' + value('tipas'), 'Aprašymas: ' + value('teiginys'), 'Vieša nuoroda: ' + value('saltinis'), 'Vardas / slapyvardis: ' + value('vardas'), 'Atsakymo el. paštas: ' + value('kontaktas')].join('\n\n');
+      const to = String.fromCharCode(114,107,97,99,97,108,111,118,43,115,118,101,105,107,97,116,111,115,109,105,116,97,105,64,103,109,97,105,108,46,99,111,109);
+      window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Sveikatos mitai – pasiūlymas') + '&body=' + encodeURIComponent(body);
+      document.querySelector('#formos-pranesimas').textContent = 'Atidaroma tavo el. pašto programa. Prieš išsiųsdamas gali peržiūrėti ir papildyti laišką.';
+    });
+  </script>
+</Base>
