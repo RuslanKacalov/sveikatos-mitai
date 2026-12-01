@@ -65,7 +65,7 @@ saltiniai:
   - pavadinimas: "Effects of Omega-3 Fatty Acid Treatment on Risk for Atrial Fibrillation: An Updated Meta-Analysis of 35 Trials including 114 592 Individuals"
     autoriai: Abuknesha NR, O'Keefe JH, Qian F ir kt.
     metai: 2026
-    leidinys: Circulation: Arrhythmia and Electrophysiology
+    leidinys: "Circulation: Arrhythmia and Electrophysiology"
     pmid: "42517224"
     doi: 10.1161/CIRCEP.125.014785
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13489779/
