@@ -30,7 +30,22 @@ saltiniai:
     doi: 10.1007/s00228-023-03592-3
     tipas: apzvalga
     patikrinta: true
-  - pavadinimas: "Selective Androgen Receptor Modulators: A Review of Their Therapeutic Promise and Concerns of Misuse"\n    autoriai: Harris DR, Pigg QW, Inoue DS ir kt.\n    metai: 2026\n    leidinys: Current Sports Medicine Reports\n    pmid: "42385163"\n    doi: 10.1249/JSR.0000000000001352\n    tipas: apzvalga\n    patikrinta: true\n  - pavadinimas: "Selective androgen receptor modulators: a critical appraisal"\n    autoriai:\n      -\n    metai: 2025\n    leidinys: Frontiers in Endocrinology\n    doi: 10.3389/fendo.2025.1634799\n    tipas: apzvalga\n    patikrinta: true\n  - pavadinimas: "Certain bodybuilding products put consumers at risk for heart attack, stroke, serious liver damage and more"
+  - pavadinimas: "Selective Androgen Receptor Modulators: A Review of Their Therapeutic Promise and Concerns of Misuse"
+    autoriai: Harris DR, Pigg QW, Inoue DS ir kt.
+    metai: 2026
+    leidinys: Current Sports Medicine Reports
+    pmid: "42385163"
+    doi: 10.1249/JSR.0000000000001352
+    tipas: apzvalga
+    patikrinta: true
+  - pavadinimas: "Selective androgen receptor modulators: a critical appraisal"
+    autoriai: Autorių grupė
+    metai: 2025
+    leidinys: Frontiers in Endocrinology
+    doi: 10.3389/fendo.2025.1634799
+    tipas: apzvalga
+    patikrinta: true
+  - pavadinimas: "Certain bodybuilding products put consumers at risk for heart attack, stroke, serious liver damage and more"
     autoriai: U.S. Food and Drug Administration
     metai: 2025
     leidinys: FDA – Drug Safety Communication
@@ -49,7 +64,11 @@ SARM (selektyvūs androgenų receptorių moduliatoriai) veikia androgenų recept
 
 ## Ką rodo tyrimai
 
-2025 m. sisteminė apžvalga, apėmusi 72 publikacijas, aprašė SARM vartojimo sąsajas su testosterono slopinimu, kepenų pažeidimu, širdies toksiniu poveikiu ir sausgyslių pažeidimais. Apžvalga taip pat nurodė, kad internete įsigytuose produktuose aptinkama kitų, etiketėje nenurodytų medžiagų. Tai sisteminė apžvalga, kurios įrodymų lygis įvertintas kaip IV; dalis žalos duomenų paremta atvejų aprašymais, todėl negalima visų rizikų dažnio tiksliai apskaičiuoti.\n\n2026 m. apžvalga apie SARM terapinį potencialą ir netinkamą vartojimą pažymėjo, kad klinikiniuose tyrimuose liesa kūno masė didėjo maždaug 1–1,5 kg, priklausomai nuo dozės, tačiau kartu mažėjo testosterono, lytinius hormonus surišančio globulino (SHBG) ir HDL koncentracijos. Kai kuriems junginiams nustatytas grįžtamas kepenų fermentų padidėjimas, o fizinės funkcijos pagerėjimas buvo nenuoseklus. Tai svarbus niuansas: tam tikras kūno sudėties pokytis nėra tas pats, kas įrodytas saugumas ar ilgalaikė sportinė nauda.\n\n2025 m. kritinė apžvalga taip pat kėlė klausimą, ar SARM „audinių selektyvumas“ žmonėms iš tiesų suteikia kliniškai reikšmingą saugumo pranašumą. Palankūs selektyvumo rodikliai daugiausia matomi ikiklinikiniuose modeliuose, o žmonių duomenys nepatvirtina, kad SARM būtų saugi alternatyva anaboliniams steroidams.
+2025 m. sisteminė apžvalga, apėmusi 72 publikacijas, aprašė SARM vartojimo sąsajas su testosterono slopinimu, kepenų pažeidimu, širdies toksiniu poveikiu ir sausgyslių pažeidimais. Apžvalga taip pat nurodė, kad internete įsigytuose produktuose aptinkama kitų, etiketėje nenurodytų medžiagų. Tai sisteminė apžvalga, kurios įrodymų lygis įvertintas kaip IV; dalis žalos duomenų paremta atvejų aprašymais, todėl negalima visų rizikų dažnio tiksliai apskaičiuoti.
+
+2026 m. apžvalga apie SARM terapinį potencialą ir netinkamą vartojimą pažymėjo, kad klinikiniuose tyrimuose liesa kūno masė didėjo maždaug 1–1,5 kg, priklausomai nuo dozės, tačiau kartu mažėjo testosterono, lytinius hormonus surišančio globulino (SHBG) ir HDL koncentracijos. Kai kuriems junginiams nustatytas grįžtamas kepenų fermentų padidėjimas, o fizinės funkcijos pagerėjimas buvo nenuoseklus. Tai svarbus niuansas: tam tikras kūno sudėties pokytis nėra tas pats, kas įrodytas saugumas ar ilgalaikė sportinė nauda.
+
+2025 m. kritinė apžvalga taip pat kėlė klausimą, ar SARM „audinių selektyvumas“ žmonėms iš tiesų suteikia kliniškai reikšmingą saugumo pranašumą. Palankūs selektyvumo rodikliai daugiausia matomi ikiklinikiniuose modeliuose, o žmonių duomenys nepatvirtina, kad SARM būtų saugi alternatyva anaboliniams steroidams.
 
 FDA įspėja apie galimus kepenų pažeidimus, širdies infarkto ar insulto riziką, seksualinės funkcijos sutrikimus, nevaisingumą ir kitus rimtus padarinius. 2025 m. rugsėjį atnaujintas NIH LiverTox aprašas nurodo, kad su SARM siejami cholestazinės geltos atvejai, kartais užsitęsiantys kelis mėnesius; tai ypač svarbus saugumo signalas, nors atvejų aprašymai neleidžia apskaičiuoti rizikos dažnio. Tai saugumo įspėjimas, o ne įrodymas, kad kiekvienam vartotojui pasireikš visi šie poveikiai.
 
