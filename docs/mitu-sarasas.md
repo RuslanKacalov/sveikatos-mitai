@@ -1,4 +1,4 @@
-# 20 jaunimo sveikatos mitų: juodraštis
+# 21 jaunimo sveikatos mito: temų sąrašas
 
 *Sudaryta: 2026-11-30. Sąrašą dar turi peržiūrėti gydytojas: ar temos tinkamos, ko trūksta, kurias pirmiau.*
 
@@ -44,6 +44,12 @@
 | 19 | Šalti dušai ir ledinės vonios išgydo depresiją | ✅ ⚠️ |
 | 20 | Vakcinos sukelia autizmą | ✅ |
 
+## Širdies sveikata
+
+| # | Teiginys | Būsena |
+|---|---|---|
+| 21 | Omega-3 žuvų taukai apsaugo širdį ir apsaugo nuo infarkto | ✅ |
+
 ## Kitos idėjos (atsarginis sąrašas)
 
 - „Looksmaxxing“: „mewing“ pakeičia veido formą
@@ -57,4 +63,4 @@
 1. Ar šios temos aktualios tam, ką jis mato praktikoje su jaunimu?
 2. Kokių teiginių sąraše trūksta?
 3. Kurias temas laikyti jautriomis ir peržiūrėti prieš skelbiant?
-4. Ar visų 20 įrašų verdiktai ir paaiškinimai tikslūs? Ką pakeisti formate?
+4. Ar visų 21 įrašo verdiktai ir paaiškinimai tikslūs? Ką pakeisti formate?
