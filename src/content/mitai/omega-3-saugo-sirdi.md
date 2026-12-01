@@ -53,6 +53,51 @@ saltiniai:
     tipas: institucija
     url: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
     patikrinta: true
+  - pavadinimas: "Omega-3 Fatty Acids in the Management of Cardiovascular Disease Prevention"
+    autoriai: Finocchiaro S, Cutore L, Bordonaro C ir kt.
+    metai: 2026
+    leidinys: Cardiovascular Drugs and Therapy
+    pmid: "42848298"
+    doi: 10.1007/s10557-026-07974-4
+    url: https://link.springer.com/article/10.1007/s10557-026-07974-4
+    tipas: apzvalga
+    patikrinta: true
+  - pavadinimas: "Effects of Omega-3 Fatty Acid Treatment on Risk for Atrial Fibrillation: An Updated Meta-Analysis of 35 Trials including 114 592 Individuals"
+    autoriai: Abuknesha NR, O'Keefe JH, Qian F ir kt.
+    metai: 2026
+    leidinys: "Circulation: Arrhythmia and Electrophysiology"
+    pmid: "42517224"
+    doi: 10.1161/CIRCEP.125.014785
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13489779/
+    tipas: metaanalize
+    patikrinta: true
+  - pavadinimas: "Effect of eicosapentaenoic acid supplementation on endothelial dysfunction in subjects with moderate-to-high cardiovascular risk: A systematic review and meta-analysis"
+    autoriai: Tirandi A, Ministrini S, Künzli A ir kt.
+    metai: 2026
+    leidinys: Vascular Pharmacology
+    pmid: "43044997"
+    doi: 10.1016/j.vph.2026.107724
+    url: https://pubmed.ncbi.nlm.nih.gov/43044997/
+    tipas: metaanalize
+    patikrinta: true
+  - pavadinimas: "Omega-3 Fatty Acid Supplementation and Vascular Health Biomarkers - A Systematic Review and Meta-Analysis"
+    autoriai: Norouzzadeh M, Rashedi MH, Hamidi N ir kt.
+    metai: 2026
+    leidinys: Journal of the American Nutrition Association
+    pmid: "41493572"
+    doi: 10.1080/27697061.2025.2606059
+    url: https://pubmed.ncbi.nlm.nih.gov/41493572/
+    tipas: metaanalize
+    patikrinta: true
+  - pavadinimas: "Robustness of highly purified eicosapentaenoic acid trials and their cardiovascular outcomes"
+    autoriai: Zuin M, Bilato C
+    metai: 2026
+    leidinys: Journal of Cardiovascular Medicine
+    pmid: "41870913"
+    doi: 10.2459/JCM.0000000000001857
+    url: https://pubmed.ncbi.nlm.nih.gov/41870913/
+    tipas: sistemine-apzvalga
+    patikrinta: true
 gydytojo_perziura:
   busena: laukia
 sukurta: "2026-12-01"
@@ -85,6 +130,38 @@ Nėra pagrindo teigti, kad įprastos žuvų taukų kapsulės „ištirpdo“ ate
 2026 m. atnaujinta metaanalizė apėmė 35 atsitiktinių imčių tyrimus ir 114 592 žmones. Statistiškai reikšmingas naujo prieširdžių virpėjimo rizikos padidėjimas nustatytas didelės širdies ir kraujagyslių rizikos pacientams, vartojusiems daugiau kaip 1 500 mg EPA+DHA per parą: santykinė rizika buvo didesnė (OR 1,43; 95 % PI 1,14–1,79), o absoliutus rizikos skirtumas – apie 0,8 %. Kitose trijose rizikos ir dozės grupėse reikšmingo padidėjimo nenustatyta. Tai nereiškia, kad kiekvienas vartojantis didesnę dozę patirs aritmiją, tačiau didelės dozės neturėtų būti pradedamos savarankiškai.
 
 Didelių dozių receptinių preparatų tyrimuose taip pat stebėtas didesnis hospitalizavimo dėl prieširdžių virpėjimo dažnis, o icosapent ethyl tyrime – skaitinis kraujavimo atvejų padidėjimas. Vartojant antikoaguliantus ar antitrombocitinius vaistus, riziką reikia aptarti su gydytoju. Dažnesni nepageidaujami poveikiai gali būti žuvies poskonis, raugėjimas ir virškinimo sutrikimai.
+
+## Ką tiksliai leidžia teigti 2026 m. gairės?
+
+2026 m. ACC/AHA dislipidemijos gairėse yra dvi skirtingos rekomendacijų kryptys, kurių nereikėtų suplakti:
+
+- **Nereceptiniai maisto papildai:** žmonėms, turintiems dislipidemiją, maisto papildai nerekomenduojami LDL-C ar trigliceridams mažinti, nes duomenys riboti ir nevienodi, o klinikinė nauda maža arba neaiški.
+- **Receptinis icosapent ethyl (IPE):** gali būti svarstomas 50 metų ir vyresniems pacientams, turintiems nustatytą aterosklerozinę širdies ir kraujagyslių ligą arba diabetą su bent vienu papildomu rizikos veiksniu, kai trigliceridai išlieka 150–499 mg/dL (1,7–5,6 mmol/L), LDL-C mažesnis nei 100 mg/dL (2,6 mmol/L), o pacientas jau vartoja maksimaliai toleruojamą statino dozę. Tai sąlyginė, konkrečiai pacientų grupei skirta rekomendacija, o ne leidimas pakeisti vaistus nereceptiniais žuvų taukais.
+- **Labai dideli trigliceridai:** esant 500–999 mg/dL (5,7–11,3 mmol/L), ypač ≥1000 mg/dL (11,3 mmol/L), receptiniai omega-3 preparatai gali būti svarstomi trigliceridams mažinti ir pankreatito rizikai mažinti. Šis tikslas skiriasi nuo įrodymo, kad preparatas apsaugo nuo infarkto.
+
+2025 m. ESC/EAS Europos gairių atnaujinimas taip pat palaiko didelės dozės icosapent ethyl svarstymą kartu su statinu didelės arba labai didelės rizikos pacientams, kurių trigliceridai 135–499 mg/dL. Konkretaus preparato tinkamumą ir prieinamumą reikia vertinti pagal ES indikaciją bei gydytojo sprendimą.
+
+## 2026 m. duomenys: ar EPA gerina endotelio funkciją?
+
+2026 m. EPA sisteminė apžvalga įtraukė 24 publikacijas. Devyni tyrimai (584 dalyviai) pateko į žasto arterijos tėkmės sukelto išsiplėtimo (FMD) metaanalizę. Bendras poveikis nebuvo statistiškai reikšmingas: vidutinis skirtumas 0,47 procentinio punkto (95 % PI nuo −0,24 iki 1,18; p=0,19), o heterogeniškumas buvo didelis (I²=67,5 %). Nė vienas tyrimas nebuvo įvertintas kaip turintis mažą šališkumo riziką, o įrodymų tikrumas buvo labai žemas. Tai nepatvirtina tvirtos išvados, kad EPA patikimai „atkuria endotelį“.
+
+Kita 2026 m. metaanalizė įtraukė 20 RCT ir 1 208 dalyvius. Ji nerado reikšmingo poveikio pulsinės bangos greičiui (PWV), bet nustatė palankų augmentacijos indekso (AIx) pokytį ir kai kuriuos FMD pogrupių signalus. Įrodymų tikrumas svyravo nuo vidutinio iki žemo. Šie rezultatai gali rodyti tam tikrų kraujagyslių biomarkerių pokyčius, tačiau biomarkeris nėra infarktas, insultas ar aterosklerozinės plokštelės regresija. Skirtingų apžvalgų rezultatai priklauso nuo įtrauktų preparatų, tyrimų populiacijų ir pasirinkto kraujagyslių matavimo būdo.
+
+## Naujausias prieširdžių virpėjimo rizikos vertinimas
+
+2026 m. metaanalizė apėmė 35 atsitiktinių imčių tyrimus, 37 duomenų rinkinius ir 114 592 dalyvius. Reikšmingas naujo prieširdžių virpėjimo (AF) padidėjimas nustatytas tik didelės širdies ir kraujagyslių rizikos grupėje, vartojusioje daugiau kaip 1 500 mg EPA+DHA per parą: OR 1,43 (95 % PI 1,14–1,79), absoliutus rizikos skirtumas apie 0,8 %. Kitose trijose rizikos ir dozės grupėse statistiškai reikšmingo padidėjimo nenustatyta.
+
+Šią išvadą būtina skaityti kartu su finansavimo deklaracijomis: tyrimą iš dalies rėmė Global Organization for EPA and DHA Omega-3s (GOED). Vienas autorius nurodė esąs omega-3 produktus parduodančios įmonės CardioTabs vyriausiasis medicinos pareigūnas, kitas – turintis OmegaQuant Analytics akcijų. Tai savaime nepaneigia rezultatų, bet yra svarbus interesų kontekstas. Metaanalizės metodai taip pat turėjo apribojimų: AF baigčių apibrėžimai tarp tyrimų nebuvo visiškai standartizuoti, o kai kurių senų tyrimų pirminių duomenų nebuvo įmanoma patikrinti.
+
+## Ar gryno EPA nauda yra tvirta?
+
+2026 m. sisteminė apžvalga apie išgryninto EPA tyrimų rezultatų patikimumą įtraukė tris pagrindinius tyrimus: REDUCE-IT, RESPECT-EPA ir JELIS. Visuose trijuose pirminės sudėtinės baigties įverčiai buvo palankūs EPA, tačiau rezultatų patikimumas skyrėsi: REDUCE-IT turėjo didžiausią „fragility index“, o JELIS ir RESPECT-EPA – trapesnius rezultatus. Tyrimai skyrėsi pacientų atranka, statinų vartojimu, baigčių apibrėžimais ir dizainu. Ši apžvalga sustiprina argumentą, kad išgrynintas EPA gali būti naudingas atrinktiems pacientams, tačiau neleidžia teigti, kad bet kuris žuvų taukų papildas duos tokį patį rezultatą.
+
+REDUCE-IT naudojo mineralinio aliejaus kontrolę; jos pasirinkimo įtaka rezultatų interpretacijai tebėra diskutuojama. 2026 m. apžvalga šį klausimą įvardija kaip vieną iš likusių neapibrėžtumų. Todėl REDUCE-IT rezultatus reikia vertinti kartu su kitais EPA tyrimais ir skirtingais jų dizainais, o ne izoliuotai.
+
+## Ar Omega-3 mažina aterosklerozines plokšteles?
+
+Šiame straipsnyje aptarti 2026 m. kraujagyslių biomarkerių tyrimai neįrodo, kad įprasti Omega-3 papildai mažina miego arterijų ar vainikinių arterijų aterosklerozinių plokštelių tūrį, jas stabilizuoja ar „ištirpdo“. Endotelio funkcijos ar arterijų standumo rodiklio pokytis nėra plokštelės regresijos matas. Kol nėra tiesioginių, pakankamos kokybės vaizdinių tyrimų ir klinikinių baigčių duomenų, tokio teiginio vartoti negalima.
 
 ## Išvada
 
