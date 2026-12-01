@@ -53,10 +53,11 @@ Prioritetą nustato redaktorius; jis neapibrėžia verdikto.
 ## Viešas pakeitimų registras
 Viešai skelbiame tik reikšmingus turinio pakeitimus: ką pakeitėme, kodėl ir kuriam straipsniui. Rašybos korekcijos atskirai neregistruojamos. Įrašai saugomi `src/data/pataisymai.json`; įrašą reikia pridėti tame pačiame pakeitime, kuriuo atnaujinamas straipsnis.
 
-## Esama 20 straipsnių pradinė būsena
-Viešas registras `src/data/redakcijos-registras.json` rodo tik dvi šiuo metu pagrįstas redakcines būsenas:
-- 6 straipsniai – **redakciškai patikslinta** (tai nėra pilnas auditas).
-- 14 straipsnių – **pilnas auditas laukia**.
+## Esama 21 straipsnio būsena
+Viešas registras `src/data/redakcijos-registras.json` apima visus 21 publikuotą straipsnį; visi jie pažymėti **redakciškai patikslinta**. Ši būsena aprašo redakcinę pažangą ir nėra pilnas mokslinis auditas.
+
+Atskiras `src/data/nepriklausomo-audito-registras.json` rodo, kad visų 21 straipsnio pilno teksto / metodologinis auditas dar nepradėtas. Tai nėra prieštaravimas: redakcinis patikslinimas ir nepriklausomas auditas yra skirtingi procesai.
+
 Gydytojo recenzijos būseną svetainė ima iš kiekvieno straipsnio frontmatter. Nė vienas straipsnis negali būti žymimas „Patikrinta gydytojo“ be realios, dokumentuotos recenzijos ir recenzento sutikimo.
 
 ## Nemokamo veikimo taisyklė
