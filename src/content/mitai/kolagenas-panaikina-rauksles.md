@@ -44,22 +44,6 @@ saltiniai:
     doi: 10.1111/jocd.71208
     tipas: apzvalga
     patikrinta: true
-  - pavadinimas: "Oral Collagen Peptides and Skin Rejuvenation: A Systematic Review and an Updated Meta-Analysis of Randomized Controlled Trials"
-    autoriai: Batool A, Abbas MS, Farooq R, Akbar MA ir kt.
-    metai: 2026
-    leidinys: Journal of Cosmetic Dermatology
-    doi: 10.1111/jocd.71041
-    url: https://doi.org/10.1111/jocd.71041
-    tipas: metaanalize
-    patikrinta: true
-  - pavadinimas: "Hydrolyzed Collagen for Skin Aging Meta-Analyses Are Unreliable"
-    autoriai: Grimes DR, Mahto A
-    metai: 2026
-    leidinys: Journal of Cosmetic Dermatology
-    pmid: "43047302"
-    doi: 10.1111/jocd.71208
-    tipas: apzvalga
-    patikrinta: true
 gydytojo_perziura:
   busena: laukia
 sukurta: "2026-11-30"
@@ -71,10 +55,6 @@ atnaujinta: "2026-11-30"
 2023 m. metaanalizė apjungė 26 atsitiktinių imčių tyrimus ir rado, kad geriamas hidrolizuotas kolagenas gali pagerinti odos drėgnumo ir elastingumo matavimus. Tačiau tyrimai skyrėsi, o autoriai nurodė šališkumo ir didesnių tyrimų poreikį.
 
 2025 m. metaanalizė įtraukė 23 atsitiktinių imčių tyrimus ir 1 474 dalyvius. Bendroje analizėje rasti statistiškai reikšmingi drėgmės, elastingumo ir raukšlių rodiklių pokyčiai. Tačiau tyrimuose, kurie negavo farmacijos įmonių finansavimo, naudos šiems rodikliams nenustatyta; aukštesnės kokybės tyrimuose taip pat nebuvo reikšmingo poveikio.
-
-2026 m. atnaujinta metaanalizė įtraukė 35 tyrimus ir 2 534 dalyvius. Pagrindinė analizė rado statistiškai reikšmingus instrumentinius odos drėgmės, elastingumo ir barjero rodiklių pokyčius. Tačiau jautrumo ir daugiapakopės analizės parodė, kad struktūriniai rodikliai – raukšlės, odos šiurkštumas ir dermos tankis – buvo stipriai veikiami išskirtinių rezultatų ir didelio tyrimų nevienalytiškumo. Todėl šių rezultatų negalima laikyti patikimu įrodymu, kad raukšlės sumažėja kliniškai reikšmingai.
-
-2026 m. Grimes ir Mahto metodologinė analizė iš naujo įvertino ankstesnių metaanalizių skaičiavimus. Autoriai nurodė netikslius pirminių tyrimų duomenų perkėlimus ir netinkamą skirtingų matavimo metodų jungimą; jų pakartotinė analizė naudos nepatvirtino. Tai metodologinė pakartotinė analizė, o ne naujas atsitiktinių imčių klinikinis tyrimas, todėl ją reikia vertinti kartu su kitais įrodymais, o ne kaip galutinį vienintelį atsakymą.
 
 2026 m. atnaujinta metaanalizė apėmė 35 atsitiktinių imčių tyrimus ir 2 534 dalyvius. Pagrindinėje analizėje nustatyti statistiškai reikšmingi instrumentiniai odos drėgmės, elastingumo ir transepiderminio vandens netekimo (TEWL) pokyčiai. Tačiau raukšlių analizėje, pašalinus vieną labai didelę įtaką turėjusį išskirtinį tyrimą, poveikis buvo praktiškai nulinis ir statistiškai nereikšmingas (SMD −0,06; 95 % PI −0,18 iki 0,06; p=0,46). Autoriai taip pat nurodė didelį nevienalytiškumą ir publikavimo šališkumo požymius. Ši metaanalizė leidžia svarstyti galimą poveikį kai kuriems odos drėgmės rodikliams, bet nepatvirtina raukšlių panaikinimo.
 
