@@ -62,7 +62,7 @@ Kolekcijoje yra 21 straipsnis. Pagrindinė redakcinė stiprybė – daugelyje te
 
 7. `docs/redakcijos-darbo-registras.md`
    - Dokumente aprašoma 20 straipsnių būsena ir senas 6 / 14 pasiskirstymas.
-   - Dabartinis `src/data/redakcijos-registras.json` turi 20 įrašų ir visi jie pažymėti `redakiskai-patikslinta`; naujasis Omega-3 straipsnis registre neįtrauktas.
+   - Dabartinis `src/data/redakcijos-registras.json` jau turi 21 įrašą, įskaitant Omega-3, ir visi jie pažymėti `redakiskai-patikslinta`. Tačiau aprašomasis dokumentas vis dar nurodo 20 straipsnių bei seną 6 / 14 pasiskirstymą.
    - Veiksmas: suderinti dokumentą ir registrą su dabartine 21 straipsnio kolekcija. Aiškiai atskirti redakcinį patikslinimą nuo nepriklausomo audito ir gydytojo recenzijos.
 
 ## Kontrolės, kurios šiuo metu atrodo tinkamos
