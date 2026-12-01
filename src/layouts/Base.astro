@@ -12,7 +12,7 @@ const aktyvus = (segmentas: string) => segmentas === '/' ? kelias.endsWith('/sve
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f5f8f6" />
+    <meta name="theme-color" content="#071426" />
     <meta name="description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={pilnas} />
@@ -27,8 +27,8 @@ const aktyvus = (segmentas: string) => segmentas === '/' ? kelias.endsWith('/sve
     <header class="virsus">
       <div class="konteineris virsus-vidus">
         <a class="logo" href={nuoroda('/')} aria-label="Sveikatos mitai – pradžia">
-          <span class="logo-zenklas" aria-hidden="true">✳</span>
-          <span>SVEIKATOS MITAI</span>
+          <img class="logo-zenklas" src={nuoroda('logo-mark.svg')} alt="" width="48" height="48" />
+          <span class="logo-pavadinimas"><span>Sveikatos</span><span>mitai</span></span>
         </a>
         <nav aria-label="Pagrindinė navigacija">
           <a href={nuoroda('mitai/')} aria-current={aktyvus('/mitai') ? 'page' : undefined}>Mitų archyvas</a>
