@@ -87,7 +87,7 @@ saltiniai:
     metai: 2026
     leidinys: NTAKD
     url: https://ntakd.lrv.lt/lt/naujienos/ntakd-informuoja-apie-rugsejo-menesi-taikytas-poveikio-priemones-3ip/
-    tipas: oficiali-informacija
+    tipas: kita
     patikrinta: true
 gydytojo_perziura:
   busena: laukia
