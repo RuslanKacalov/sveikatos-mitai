@@ -61,6 +61,14 @@ saltiniai:
     doi: 10.1097/MCP.0000000000001321
     tipas: apzvalga
     patikrinta: true
+  - pavadinimas: "Melatonin use in typically developing (TD) children: International Pediatric Sleep Association (IPSA) Expert Consensus Recommendations for Healthcare Providers"
+    autoriai: Melatonin Task Force; Owens J; Simakajornboon N; Kotagal S; Gringras P ir kt.
+    metai: 2025
+    leidinys: Sleep Medicine
+    pmid: "39923609"
+    doi: 10.1016/j.sleep.2025.02.002
+    tipas: gaires
+    patikrinta: true
   - pavadinimas: "Melatonin Use in Young Children: A Systematic Review"
     autoriai: Kracht CL, Bolamperti G, Breeden R ir kt.
     metai: 2026
@@ -82,7 +90,7 @@ Melatoninas yra organizmo gaminamas hormonas, dalyvaujantis reguliuojant miego i
 
 ## Vaikų ir paauglių vartojimas
 
-2024 m. Europos ekspertų rekomendacijose įprastai besivystantiems vaikams siūlomas laipsniškas požiūris: pirmiausia miego higiena, pastovi vakaro rutina ir elgesio priemonės. Jei jų nepakanka, kai kuriais atvejais gali būti svarstomas mažos dozės melatoninas, tačiau vartojimą turi stebėti pediatras ir vertinti veiksmingumą bei nepageidaujamus reiškinius.
+2024 m. Europos ekspertų rekomendacijose įprastai besivystantiems vaikams siūlomas laipsniškas požiūris: pirmiausia miego higiena, pastovi vakaro rutina ir elgesio priemonės. Jei jų nepakanka, kai kuriais atvejais gali būti svarstomas mažos dozės melatoninas, tačiau vartojimą turi stebėti pediatras ir vertinti veiksmingumą bei nepageidaujamus reiškinius. 2025 m. Tarptautinės vaikų miego asociacijos (IPSA) ekspertų konsensusas papildomai pabrėžia, kad melatoninas vaikui turėtų būti skiriamas tik sveikatos priežiūros specialisto rekomendacija ir jam prižiūrint; preparatą reikia laikyti vaistu, o ne nekaltu „natūraliu“ papildu. Konsensuse nurodoma, kad įprastai besivystantiems vaikams ilgesnis nei 3–6 mėnesių vartojimas daugumai nėra pagrįstas; jei vartojama ilgiau, rekomenduojama specialisto priežiūra ir reguliarios veiksmingumo, šalutinių reiškinių bei poreikio tęsti peržiūros. Tai ekspertų rekomendacijos, o ne įrodymas, kad kiekvienam vaikui po 3–6 mėnesių būtinai pasireiškia žala.
 
 2026 m. sisteminė apžvalga atskirai išnagrinėjo 0–6 metų vaikus: įtraukta 19 publikacijų – 12 stebėjimo tyrimų, 6 eksperimentiniai tyrimai ir 1 protokolas. Šeši baigti klinikiniai tyrimai apėmė 245 dalyvius, tačiau 0–6 metų amžiaus pogrupio rezultatai buvo pateikti 167 vaikams. Tyrimai daugiausia atlikti su vaikais, turinčiais autizmo spektro ar kitų neurologinių / raidos sutrikimų. **Apžvalgoje nerasta klinikinių tyrimų, kurie įvertintų veiksmingumą įprastai besivystantiems 0–6 metų vaikams.** Todėl šios amžiaus grupės vaikams negalima priskirti įrodytos naudos iš kitų vaikų grupių tyrimų.
 
