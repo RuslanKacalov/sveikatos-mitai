@@ -44,7 +44,7 @@ saltiniai:
     leidinys: JAMA
     pmid: "33190147"
     doi: 10.1001/jama.2020.22258
-    tipas: atsitiktiniu-iminciu-tyrimas
+    tipas: rct
     patikrinta: true
   - pavadinimas: "Omega-3 Fatty Acids"
     autoriai: NIH Office of Dietary Supplements
@@ -52,7 +52,6 @@ saltiniai:
     leidinys: NIH Office of Dietary Supplements
     tipas: institucija
     url: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
-    tipas: kita
     patikrinta: true
 gydytojo_perziura:
   busena: laukia
