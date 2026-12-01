@@ -17,7 +17,7 @@ const pending = registras.articles.filter(a => a.status === 'nepradetas').length
     <div class="info-blokas"><strong>{pending} nepradėti</strong><p>Laukia pilno audito.</p></div>
   </div>
   <section class="kortele"><h2 style="margin-top:0">Privalomi kriterijai</h2><ol>{registras.criteria.map(c => <li>{c}</li>)}</ol><p class="mazas blankus">{registras.note}</p></section>
-  <h2>20 straipsnių audito būsena</h2>
+  <h2>{registras.articles.length} straipsnių audito būsena</h2>
   {registras.articles.map(item => { const m = byId.get(item.article_id); return <article class="kortele"><h3>{m?.data.teiginys ?? item.article_id}</h3><p><span class="zenklelis">{item.status === 'baigtas' ? 'Auditas baigtas' : item.status === 'vyksta' ? 'Auditas vyksta' : 'Pilnas auditas nepradėtas'}</span></p><p class="mazas blankus">Paskutinė patikra: {item.last_checked ?? 'Dar neatlikta'} · Recenzentas: {item.reviewer ?? 'Nepaskirtas'}</p><p class="mazas"><a href={m ? nuoroda(`mitai/${m.id}/`) : nuoroda("mitai/")}>Atidaryti straipsnį</a></p></article>})}
   <p class="mazas blankus">Audito būsena keičiama tik tada, kai yra išsaugoti patikros įrodymai ir atsakingo žmogaus sprendimas. DI santrauka ar automatinė paieška nėra audito užbaigimas.</p>
 </Base>
