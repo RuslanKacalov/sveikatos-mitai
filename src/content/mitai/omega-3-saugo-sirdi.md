@@ -28,6 +28,7 @@ saltiniai:
     leidinys: "Circulation: Arrhythmia and Electrophysiology"
     pmid: "42517224"
     doi: 10.1161/CIRCEP.125.014785
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13489779/
     tipas: metaanalize
     patikrinta: true
   - pavadinimas: "Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia"
@@ -61,15 +62,6 @@ saltiniai:
     doi: 10.1007/s10557-026-07974-4
     url: https://link.springer.com/article/10.1007/s10557-026-07974-4
     tipas: apzvalga
-    patikrinta: true
-  - pavadinimas: "Effects of Omega-3 Fatty Acid Treatment on Risk for Atrial Fibrillation: An Updated Meta-Analysis of 35 Trials including 114 592 Individuals"
-    autoriai: Abuknesha NR, O'Keefe JH, Qian F ir kt.
-    metai: 2026
-    leidinys: "Circulation: Arrhythmia and Electrophysiology"
-    pmid: "42517224"
-    doi: 10.1161/CIRCEP.125.014785
-    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13489779/
-    tipas: metaanalize
     patikrinta: true
   - pavadinimas: "Effect of eicosapentaenoic acid supplementation on endothelial dysfunction in subjects with moderate-to-high cardiovascular risk: A systematic review and meta-analysis"
     autoriai: Tirandi A, Ministrini S, Künzli A ir kt.
