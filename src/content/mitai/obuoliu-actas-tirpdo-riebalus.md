@@ -1,6 +1,6 @@
 ---
 teiginys: Obuolių actas tirpdo riebalus
-verdiktas: is-dalies
+verdiktas: mitas
 irodymu_lygis: C
 trumpai: Obuolių actas riebalų netirpdo. 2025 m. metaanalizė rado nedidelius trumpalaikius svorio ir KMI pokyčius 10 RCT tyrimų, tačiau dalyvių buvo mažiau nei 800, tyrimų nevienalytiškumas didelis, o ilgalaikė nauda neaiški. Vienas plačiai išgarsėjęs tyrimas buvo atšauktas.
 tema: Mityba
