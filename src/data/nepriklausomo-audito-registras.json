@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "note": "Pradinis nepriklausomo pilno teksto audito registras. Bibliografinė PMID / DOI patikra nėra pilno teksto ar metodologijos auditas. Kiekvienas kriterijus žymimas tik po dokumentuotos žmogaus patikros.",
   "criteria": [
     "Pilno teksto prieinamumas ir perskaitymas",
@@ -377,6 +377,25 @@
     },
     {
       "article_id": "vitaminas-c-apsaugo-nuo-persalimo",
+      "status": "nepradetas",
+      "last_checked": null,
+      "reviewer": null,
+      "review_date": null,
+      "review_notes": null,
+      "checks": {
+        "full_text": false,
+        "design": false,
+        "population": false,
+        "intervention": false,
+        "outcomes": false,
+        "bias": false,
+        "retraction": false,
+        "directness": false,
+        "safety": false
+      }
+    },
+    {
+      "article_id": "omega-3-saugo-sirdi",
       "status": "nepradetas",
       "last_checked": null,
       "reviewer": null,
