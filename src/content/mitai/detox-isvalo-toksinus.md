@@ -2,7 +2,7 @@
 teiginys: Detox sultys ir arbatos išvalo organizmą nuo toksinų
 verdiktas: mitas
 irodymu_lygis: C
-trumpai: Nėra patikimų klinikinių įrodymų, kad komercinės detox dietos, sultys ar arbatos pašalina neįvardytus „toksinus“. 2026 m. apžvalga nustatė menką įrodytą naudą svoriui ir aprašytas galimas rimtas nepageidaujamas reakcijas.
+trumpai: Nėra patikimų klinikinių įrodymų, kad komercinės detox dietos, sultys ar arbatos pašalina neįvardytus „toksinus“. 2026 m. apžvalgos rodo labai ribotus svorio mažinimo įrodymus; dalyje produktų tyrimų ir klinikinių atvejų aprašyta rimtų saugumo signalų, tačiau tai neparodo rizikos dažnio ir netinka visoms arbatoms apibendrinti.
 tema: Mityba
 zymos: [detox, detoksikacija, sultys, arbata, svorio metimas, valymas]
 raudonos_veliaveles:
@@ -29,6 +29,14 @@ saltiniai:
     url: https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know
     tipas: institucija
     patikrinta: true
+  - pavadinimas: "Steeped in misinformation: Unpacking the health risk and marketing tactics of diet and weight loss teas"
+    autoriai: Tran A, Mathew KA, Batista K, Roberts S, Agyeman E
+    metai: 2026
+    leidinys: Nutrition and Health
+    pmid: "41558041"
+    doi: 10.1177/02601060251415285
+    tipas: kita
+    patikrinta: true
   - pavadinimas: "Safety and effectiveness of diet and detox teas for weight loss: a mini-review"
     autoriai: Noor F, Chalise R, Tran A
     metai: 2026
@@ -51,7 +59,7 @@ atnaujinta: "2026-11-30"
 
 2015 m. kritinė apžvalga nerado įtikinamų įrodymų, kad komercinės detox dietos pašalina toksinus ar užtikrina ilgalaikį svorio valdymą. NIH Nacionalinis papildomosios ir integruotosios sveikatos centras (NCCIH) taip pat pažymi, kad žmonių tyrimų nedaug, jie dažnai yra mažos apimties ir metodologiškai silpni. Trumpalaikis svorio sumažėjimas gali būti susijęs su mažu kalorijų kiekiu, o ne su toksinų pašalinimu; ilgalaikio poveikio tyrimų nėra.
 
-2026 m. apžvalga, skirta būtent lieknėjimo ir detox arbatoms, atrinko 10 tyrimų: klinikinių eksperimentų, atvejų aprašymų ir produktų sudėties analizių. Autoriai nustatė, kad įrodyta nauda svoriui labai ribota, o literatūroje aprašyti elektrolitų sutrikimai, širdies ir kraujagyslių įvykiai bei kepenų pažeidimai. Kai kuriuose tirtuose produktuose rasta nepažymėtų vaistinių medžiagų ar stimuliantų. Tai nereiškia, kad kiekviena arbata turi tokių medžiagų, tačiau parodo, kad „natūralus“ ženklinimas negarantuoja saugumo.
+2026 m. balandį paskelbta mini apžvalga apie lieknėjimo ir detox arbatas atrinko 10 skirtingo tipo publikacijų – eksperimentinius tyrimus, klinikinius atvejus, produktų sudėties analizes ir rinkodaros vertinimus. Autoriai nustatė, kad žmonių svorio mažinimo naudos įrodymai labai riboti; dauguma duomenų buvo atvejų aprašymai ir produktų analizės. Aprašyti elektrolitų sutrikimai, širdies ir kraujagyslių įvykiai bei kepenų pažeidimai; kai kuriuose tirtuose produktuose aptikta nepažymėtų vaistinių medžiagų ir stimuliantų. Tačiau tai nėra reprezentatyvus visų rinkoje esančių arbatų tyrimas, neleidžia apskaičiuoti nepageidaujamų reiškinių dažnio ir neįrodo, kad kiekviena „detox“ arbata yra užteršta. Patys autoriai nurodo ribotą paieškos aprėptį (PubMed ir CINAHL), nevienodus produktus bei tai, kad atvejų aprašymai negali patikimai nustatyti priežastingumo.
 
 ## Kaip organizmas tvarkosi su medžiagomis?
 
@@ -59,7 +67,7 @@ Kepenys biochemiškai apdoroja daugelį medžiagų, inkstai šalina vandenyje ti
 
 ## Saugumas
 
-Vidurius laisvinančios ar šlapimą varančios arbatos gali sukelti dehidrataciją ir elektrolitų pokyčius. Ilgas badavimas gali sukelti silpnumą, galvos svaigimą ar alpimą. Nepasterizuotos sultys taip pat gali kelti infekcijų riziką.
+Vidurius laisvinančios ar šlapimą varančios arbatos gali sukelti dehidrataciją ir elektrolitų pokyčius. Tai gali būti ypač pavojinga sergant inkstų ar širdies ligomis arba vartojant diuretikus ir kitus vaistus, veikiančius skysčių bei elektrolitų pusiausvyrą. Ilgas badavimas gali sukelti silpnumą, galvos svaigimą ar alpimą. Nepasterizuotos sultys gali kelti infekcijų riziką. JAV FDA ir FTC yra ėmusios veiksmų prieš kai kuriuos svorio mažinimo / „detox“ produktus dėl paslėptų ingredientų ar klaidinančių gydymo teiginių; tai nėra įrodymas, kad visi tokie produktai turi paslėptų vaistų.
 
 ## Išvada
 
