@@ -1,6 +1,6 @@
 ---
 teiginys: Angliavandeniai, suvalgyti po 18 valandos, virsta riebalais
-verdiktas: is-dalies
+verdiktas: mitas
 irodymu_lygis: B
 trumpai: Nėra biologinės ribos 18:00, po kurios angliavandeniai automatiškai virstų riebalais. 2026 m. metaanalizė rodo, kad ankstesnis valgymo langas kai kuriems metaboliniams rodikliams gali būti palankesnis, tačiau tai nėra draudimas vakarieniauti.
 tema: Mityba
