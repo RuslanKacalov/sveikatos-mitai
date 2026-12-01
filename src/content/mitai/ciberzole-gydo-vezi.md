@@ -69,7 +69,7 @@ saltiniai:
 gydytojo_perziura:
   busena: laukia
 sukurta: "2026-11-30"
-atnaujinta: "2026-11-30"
+atnaujinta: "2026-12-01"
 ---
 
 ## Ką rodo laboratoriniai ir žmonių tyrimai
@@ -78,7 +78,9 @@ Kurkuminas – viena iš ciberžolės veikliųjų medžiagų. Laboratoriniuose t
 
 2025 m. publikuota sisteminė apžvalga įtraukė 34 atsitiktinių imčių tyrimus su 2 580 vėžiu sergančių pacientų, vartojusių kurkuminą kaip papildomą priemonę kartu su įprastu gydymu. Tyrimai skyrėsi preparatais, dozėmis, vėžio rūšimis ir vertintais rezultatais. Visų tyrimų šališkumo rizika įvertinta kaip vidutinė arba didelė. Kai kuriuose tyrimuose matyta galima nauda, pavyzdžiui, burnos gleivinės uždegimo ar svorio mažėjimo kontekste, tačiau autoriai negalėjo padaryti aiškios išvados apie bendrą veiksmingumą.
 
-2026 m. CAM Cancer įrodymų vertinimas apibendrino tris naujesnes sistemines apžvalgas, nagrinėjusias priešvėžinį poveikį, išgyvenamumą ir ligos progresavimą. Vertinime nurodoma, kad turimų tyrimų nedaug, imtys mažos, o klinikinis nevienalytiškumas ir metodologiniai trūkumai riboja išvadas. Įtikinamo poveikio bendram išgyvenamumui ar ligos progresavimui nenustatyta. Šis vertinimas nėra naujas klinikinis tyrimas, o ankstesnių sisteminių apžvalgų kokybės ir rezultatų apibendrinimas.
+2026 m. spalio 16 d. CAM Cancer įrodymų vertinimas apibendrino tris vidutinės kokybės sistemines apžvalgas, nagrinėjusias priešvėžinį poveikį ir naviko baigtis. Jose aprašyti skirtingi RCT rinkiniai: de Waure 2023 – 7 RCT ir 602 dalyviai; Gutsche 2025 – 34 RCT ir 2 580 dalyvių; Limbrunner 2025 – 39 RCT ir 3 184 dalyviai, iš kurių 17 buvo kurkumino tyrimai. Šių skaičių negalima sudėti kaip unikalių pacientų, nes apžvalgų įtraukti tyrimai gali persidengti.
+
+CAM Cancer vertinime bendro išgyvenamumo rezultatai buvo neigiami: tik vienas labai mažas RCT (27 pacientai) pranešė apie pagerėjimą, o kituose išgyvenamumo tyrimuose reikšmingos naudos nenustatyta. Progresavimo / išgyvenamumo be progresavimo duomenys taip pat neparodė įtikinamo poveikio; naviko atsako rezultatai buvo mišrūs ir nenuoseklūs. Apžvalgose nebuvo atliktas GRADE įrodymų tikrumo vertinimas, o CAM Cancer bendrą šių klinikinių baigčių tikrumą apibūdino kaip labai žemą arba žemą. Tai įrodymų vertinimas, o ne naujas klinikinis tyrimas.
 
 Nacionalinio vėžio instituto (NCI) PDQ apžvalgoje taip pat nurodoma, kad turimų žmonių tyrimų nepakanka rekomenduoti kurkumino produktus vėžiui gydyti ar kaip patikimai veiksmingą priedą prie gydymo. Kai kurie ankstyvieji tyrimai nagrinėjo galimą poveikį gydymo šalutiniams reiškiniams, tačiau jie maži, trumpi ir naudoja skirtingas formules bei dozes. Tai nėra įrodymas, kad kurkuminas mažina naviką ar ilgina gyvenimą.
 

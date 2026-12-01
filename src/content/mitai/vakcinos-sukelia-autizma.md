@@ -50,10 +50,18 @@ saltiniai:
     doi: 10.7326/ANNALS-25-00997
     tipas: stebejimo
     patikrinta: true
+  - pavadinimas: "Correction: Aluminum-Adsorbed Vaccines and Chronic Diseases in Childhood"
+    autoriai: Annals of Internal Medicine
+    metai: 2025
+    leidinys: Annals of Internal Medicine
+    pmid: "40674587"
+    doi: 10.7326/ANNALS-25-03233
+    tipas: kita
+    patikrinta: true
 gydytojo_perziura:
   busena: laukia
 sukurta: "2026-11-30"
-atnaujinta: "2026-11-30"
+atnaujinta: "2026-12-01"
 ---
 
 ## Iš kur kilo mitas
@@ -71,7 +79,9 @@ atnaujinta: "2026-11-30"
 
 Aliuminio druskos kai kuriose vakcinose naudojamos kaip adjuvantai, padedantys sukelti imuninį atsaką. Tai nėra tas pats, kas tiomersalis, todėl šias medžiagas reikia vertinti atskirai.
 
-2025 m. Danijos nacionalinių registrų kohortinis tyrimas apėmė 1 224 176 vaikus, gimusius 1997–2018 m. Tyrėjai vertino per pirmuosius dvejus gyvenimo metus su vakcinomis gautą aliuminio kiekį ir 50 lėtinių būklių, įskaitant autizmo spektro sutrikimą. Padidėjusio šių sutrikimų dažnio dėl didesnės aliuminio ekspozicijos nenustatyta. Tai stebėjimo tyrimas, o ne randomizuotas eksperimentas; individualios medicininės bylos nebuvo peržiūrėtos, o pagrindinis stebėjimas tęsėsi iki 5 metų. Todėl jis negali atmesti kiekvieno labai mažo poveikio ar visų vėliau pasireiškiančių retų būklių, tačiau nepalaiko teiginio, kad įprastinė vakcinų aliuminio ekspozicija didina autizmo riziką.
+2025 m. Danijos nacionalinių registrų kohortinis tyrimas apėmė 1 224 176 vaikus, gimusius 1997–2018 m. Tyrėjai vertino per pirmuosius dvejus gyvenimo metus su vakcinomis gautą aliuminio kiekį ir 50 lėtinių būklių, įskaitant autizmo spektro sutrikimą. Pagrindinėje koreguotoje analizėje padidėjusio šių sutrikimų dažnio dėl didesnės aliuminio ekspozicijos nenustatyta. Tai stebėjimo tyrimas, o ne randomizuotas eksperimentas; individualios medicininės bylos nebuvo peržiūrėtos, o pagrindinis stebėjimas tęsėsi maždaug iki 5 metų. Todėl jis negali atmesti kiekvieno labai mažo poveikio ar visų vėliau pasireiškiančių retų būklių.
+
+**Svarbi publikacijos pataisa:** 2025 m. liepos 17 d. žurnalas pataisė šio tyrimo papildomą medžiagą, nes iš pradžių buvo įkelta neteisinga jos versija; pataisymas taip pat registruotas kaip 2025 m. spalio erratumas (PMID 40674587; DOI 10.7326/ANNALS-25-03233). Žurnalo redakcija paaiškino, kad pradinėje papildomoje medžiagoje daliai metų trūko psichiatrijos ligoninių registro duomenų, todėl papildoma medžiaga buvo pakeista pakartotinai apskaičiuotais duomenimis. Pagrindinis straipsnio tekstas ir pirminės koreguotos analizės išvada liko ta pati; antrinės analizės, kuriose buvo daug palyginimų, turi būti vertinamos atsargiai. Tai nėra atšaukta publikacija, bet jos erratumas ir papildomos medžiagos pakeitimas yra svarbus skaidrumo kontekstas. Tyrimo autoriai ir žurnalas nurodė, kad nedideli poveikiai, ypač retoms būklėms, negali būti visiškai atmesti.
 
 ## Kodėl mitas toks gajus
 
