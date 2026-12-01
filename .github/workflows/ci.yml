@@ -27,6 +27,8 @@ jobs:
         run: python scripts/check_editorial_register.py
       - name: Validate independent audit and expert review registers
         run: python scripts/check_independent_audit.py
+      - name: Regenerate lockfile for patched Astro
+        run: npm install --package-lock-only --ignore-scripts
       - run: npm ci
       - name: Report dependency vulnerabilities
         run: |
