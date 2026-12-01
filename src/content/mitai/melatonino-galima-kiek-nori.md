@@ -2,7 +2,7 @@
 teiginys: Melatonino galima gerti kiek nori, nes tai natūralu
 verdiktas: mitas
 irodymu_lygis: B
-trumpai: Melatoninas gali padėti esant tam tikriems miego ir cirkadinio ritmo sutrikimams, tačiau nėra universalus migdomasis. Vaikams jo vartojimą turi įvertinti sveikatos specialistas; ilgalaikio vartojimo duomenys riboti, o papildų sudėtis gali neatitikti etiketės.
+trumpai: Melatoninas gali padėti esant tam tikriems miego ir cirkadinio ritmo sutrikimams, tačiau nėra universalus migdomasis. Vaikams jo vartojimą turi įvertinti sveikatos specialistas; ilgalaikio vartojimo duomenys riboti, o kai kurių papildų sudėtis gali neatitikti etiketės.
 tema: Miegas
 zymos: [melatoninas, miegas, nemiga, papildai, vaikai]
 raudonos_veliaveles:
@@ -37,6 +37,14 @@ saltiniai:
     doi: 10.15585/mmwr.mm7122a1
     tipas: stebejimo
     patikrinta: true
+  - pavadinimas: "Erratum: Vol. 71, No. 22: Pediatric Melatonin Ingestions - United States, 2012-2021"
+    autoriai: MMWR Editors
+    metai: 2022
+    leidinys: MMWR Morbidity and Mortality Weekly Report
+    pmid: "35797208"
+    doi: 10.15585/mmwr.mm7127a4
+    tipas: kita
+    patikrinta: true
   - pavadinimas: "The short-term and long-term adverse effects of melatonin treatment in children and adolescents: a systematic review and GRADE assessment"
     autoriai: Händel MN, Andersen HK, Ussing A ir kt.
     metai: 2023
@@ -53,12 +61,12 @@ saltiniai:
     doi: 10.1007/s00431-024-05556-w
     tipas: gaires
     patikrinta: true
-  - pavadinimas: "Melatonin in pediatric populations: promise or peril?"
-    autoriai: Owens JA
-    metai: 2026
-    leidinys: Current Opinion in Pulmonary Medicine
-    pmid: "42989694"
-    doi: 10.1097/MCP.0000000000001321
+  - pavadinimas: "Melatonin use in managing insomnia in typically developing (TD) children: A technical report"
+    autoriai: Melatonin Task Force; Owens J; Simakajornboon N; Kotagal S; Gringras P ir kt.
+    metai: 2025
+    leidinys: Sleep Medicine
+    pmid: "39892084"
+    doi: 10.1016/j.sleep.2025.01.031
     tipas: apzvalga
     patikrinta: true
   - pavadinimas: "Melatonin use in typically developing (TD) children: International Pediatric Sleep Association (IPSA) Expert Consensus Recommendations for Healthcare Providers"
@@ -78,34 +86,46 @@ saltiniai:
     pmcid: "PMC12761335"
     tipas: sistemine-apzvalga
     patikrinta: true
+  - pavadinimas: "Melatonin in pediatric populations: promise or peril?"
+    autoriai: Owens JA
+    metai: 2026
+    leidinys: Current Opinion in Pulmonary Medicine
+    pmid: "42989694"
+    doi: 10.1097/MCP.0000000000001321
+    tipas: apzvalga
+    patikrinta: true
 sukurta: "2026-11-30"
-atnaujinta: "2026-11-30"
+atnaujinta: "2026-12-01"
 gydytojo_perziura:
   busena: laukia
 ---
 
 ## Poveikis miegui
 
-Melatoninas yra organizmo gaminamas hormonas, dalyvaujantis reguliuojant miego ir budrumo ritmą. Jis nėra universalus migdomasis vaistas. 2013 m. metaanalizėje, apėmusioje 19 tyrimų ir apie 1 700 žmonių, nustatytas vidutinis užmigimo laiko sutrumpėjimas maždaug 7 minutėmis ir bendro miego laiko pailgėjimas apie 8 minutes. Tai vidutinis rezultatas tirtose pirminio miego sutrikimų grupėse, todėl jo negalima laikyti vienodu poveikiu kiekvienam žmogui ar kiekvienai diagnozei.
+Melatoninas yra organizmo gaminamas hormonas, dalyvaujantis reguliuojant miego ir budrumo ritmą. Jis nėra universalus migdomasis vaistas. 2013 m. metaanalizėje, apėmusioje 19 atsitiktinių imčių tyrimų ir 1 683 suaugusiuosius bei vaikus, vidutiniškai nustatytas užmigimo laiko sutrumpėjimas maždaug 7 minutėmis ir bendro miego laiko pailgėjimas apie 8 minutes. Tai bendras skirtingų amžiaus grupių ir pirminių miego sutrikimų rezultatas, todėl jo negalima laikyti vienodu poveikiu kiekvienam žmogui ar konkrečiai vaikų grupei.
 
 ## Vaikų ir paauglių vartojimas
 
-2024 m. Europos ekspertų rekomendacijose įprastai besivystantiems vaikams siūlomas laipsniškas požiūris: pirmiausia miego higiena, pastovi vakaro rutina ir elgesio priemonės. Jei jų nepakanka, kai kuriais atvejais gali būti svarstomas mažos dozės melatoninas, tačiau vartojimą turi stebėti pediatras ir vertinti veiksmingumą bei nepageidaujamus reiškinius. 2025 m. Tarptautinės vaikų miego asociacijos (IPSA) ekspertų konsensusas papildomai pabrėžia, kad melatoninas vaikui turėtų būti skiriamas tik sveikatos priežiūros specialisto rekomendacija ir jam prižiūrint; preparatą reikia laikyti vaistu, o ne nekaltu „natūraliu“ papildu. Konsensuse nurodoma, kad įprastai besivystantiems vaikams ilgesnis nei 3–6 mėnesių vartojimas daugumai nėra pagrįstas; jei vartojama ilgiau, rekomenduojama specialisto priežiūra ir reguliarios veiksmingumo, šalutinių reiškinių bei poreikio tęsti peržiūros. Tai ekspertų rekomendacijos, o ne įrodymas, kad kiekvienam vaikui po 3–6 mėnesių būtinai pasireiškia žala. IPSA taip pat rekomenduoja prieš svarstant melatoniną išsamiai įvertinti miego problemos priežastis; gali padėti 14 dienų miego dienoraštis. Elgesio priemonės turėtų būti taikomos prieš melatoniną ir kartu su juo. Įprastai besivystantiems vaikams iki 2 metų melatoninas nerekomenduojamas, išskyrus labai retas specialisto įvertintas situacijas. Jo nereikėtų vartoti vien tam, kad vaikas „geriau miegotų“, jei nėra miego sutrikimo, ar kitoms nei lėtinė nemiga ir cirkadinio ritmo miego–budrumo sutrikimai problemoms.
+Prieš svarstant melatoniną svarbu išsiaiškinti, kodėl vaikui sunku užmigti: priežastis gali būti netinkamas režimas, vakarinė šviesa ir ekranai, nerimas, skausmas, vaistų vartojimo laikas ar kitas miego sutrikimas. Tarptautinės vaikų miego asociacijos (IPSA) 2025 m. konsensusas rekomenduoja pirmiausia taikyti amžiui tinkamas miego ir elgesio priemones, o melatoniną vartoti tik sveikatos priežiūros specialistui rekomendavus ir prižiūrint. Gali padėti 14 dienų miego dienoraštis. Įprastai besivystantiems vaikams iki 2 metų melatoninas nerekomenduojamas, išskyrus labai retas specialisto įvertintas situacijas.
 
-2026 m. sisteminė apžvalga atskirai išnagrinėjo 0–6 metų vaikus: įtraukta 19 publikacijų – 12 stebėjimo tyrimų, 6 eksperimentiniai tyrimai ir 1 protokolas. Šeši baigti klinikiniai tyrimai apėmė 245 dalyvius, tačiau 0–6 metų amžiaus pogrupio rezultatai buvo pateikti 167 vaikams. Tyrimai daugiausia atlikti su vaikais, turinčiais autizmo spektro ar kitų neurologinių / raidos sutrikimų. **Apžvalgoje nerasta klinikinių tyrimų, kurie įvertintų veiksmingumą įprastai besivystantiems 0–6 metų vaikams.** Todėl šios amžiaus grupės vaikams negalima priskirti įrodytos naudos iš kitų vaikų grupių tyrimų.
+2024 m. Europos ekspertų rekomendacijose taip pat siūloma pradėti nuo miego higienos, pastovios vakaro rutinos ir elgesio priemonių. Jei jų nepakanka, tam tikrais atvejais gali būti svarstomas mažos dozės melatoninas, prižiūrint pediatrui. Šiame dokumente tėvams patariama nevartoti ilgiau nei 14 dienų be gydytojo rekomendacijos; taip pat aprašomas trumpas 3–4 savaičių vartojimo laikotarpis kartu tęsiant elgesio priemones, po kurio siūloma vartojimą nutraukti ir įvertinti rezultatą. Tai ekspertų rekomendacijos, o ne atsitiktinių imčių tyrimu nustatyta universali trukmė. Svarbu ir tai, kad šio 2024 m. dokumento visi autoriai deklaravo gavę pranešimų ar konsultavimo honorarų iš „Procter & Gamble“, o ekspertų apskritojo stalo diskusiją, po kurios parengtos rekomendacijos, rėmė ši bendrovė.
 
-Toje pačioje apžvalgoje stebėjimo duomenys rodė, kad kai kuriose šalyse didėjo melatonino skyrimas, ilgesnis vartojimas ir atsitiktinio nurijimo / perdozavimo atvejai. Tai daugiausia registrų ir apsinuodijimų duomenys iš Šiaurės Europos, Australijos, JAV ir Portugalijos – jie neparodo Lietuvos paplitimo ir patys savaime neįrodo, kad melatoninas sukėlė kiekvieną registruotą sveikatos įvykį.
+2025 m. IPSA konsensusas nurodo, kad įprastai besivystantiems vaikams ilgesnis nei 3–6 mėnesių vartojimas daugumai nėra pagrįstas; jei svarstoma vartoti ilgiau, rekomenduojama miego specialisto konsultacija ir reguliari veiksmingumo, šalutinių reiškinių bei poreikio tęsti peržiūra. Ši 3–6 mėnesių nuostata nėra biologinė saugumo riba ir neįrodo, kad ilgesnis vartojimas būtinai sukelia žalą. Tai ekspertų rekomendacija, kuri turi būti vertinama kartu su ribotais ilgalaikiais tyrimų duomenimis. IPSA dokumento autoriai nurodė neturintys žinomų konkuruojančių finansinių interesų.
 
-2023 m. sisteminė apžvalga, vertinusi 5–20 metų vaikus ir paauglius, apėmė 22 atsitiktinių imčių tyrimus su 1 350 dalyvių ir 4 stebėjimo tyrimus su 105 dalyviais, vertinusiais brendimo raidą. Melatoninas nebuvo susijęs su rimtais nepageidaujamais reiškiniais trumpuoju laikotarpiu, tačiau nerimti nepageidaujami reiškiniai buvo dažnesni (RR 1,56; 95 % PI 1,01–2,43). Ilgalaikiai duomenys apie brendimą ir kaulų sveikatą buvo labai riboti: vienas tyrimas nurodė galimą brendimo vėlavimą vartojant ilgiau nei 7 metus, bet autoriai pabrėžė metodologinius apribojimus. Tai nėra įrodymas, kad melatoninas būtinai stabdo brendimą; tai neapibrėžtumas, kurį reikia sąžiningai įvardyti.
+2026 m. sisteminė apžvalga atskirai išnagrinėjo 0–6 metų vaikus. Įtraukta 19 publikacijų: 12 stebėjimo tyrimų, 6 baigti eksperimentiniai tyrimai ir 1 tyrimo protokolas. Šešiuose baigtuose tyrimuose iš viso dalyvavo 245 vaikai, o 0–6 metų pogrupio rezultatai buvo pateikti 167 vaikams. Tyrimai truko vidutiniškai 12,7 savaitės (nuo 2 savaičių iki 2 metų); didžioji dalis veiksmingumo duomenų gauta iš vaikų, turinčių neurologinių ar raidos sutrikimų, pavyzdžiui, autizmo spektro sutrikimą. **Nė vienas įtrauktas tyrimas nevertino veiksmingumo įprastai besivystantiems 0–6 metų vaikams.** Dėl skirtingų tyrimų rezultatų ir mažų imčių metaanalizė neatlikta. Tyrimų kokybė buvo nevienoda: 3 įvertinti kaip prastos, 9 kaip vidutinės ir 6 kaip geros kokybės; protokolas nebuvo vertinamas kaip baigtas tyrimas. Apžvalgos paieška baigta 2025 m. vasario 26 d., todėl ji neapima vėlesnių publikacijų.
 
-2026 m. klinikinė apžvalga pabrėžia, kad melatoninas gali turėti vietą vaikų nemigos ir cirkadinio ritmo sutrikimų gydyme, bet elgesio ir miego režimo priemonės išlieka pirmo pasirinkimo strategija. Įprastai besivystančių vaikų įrodymų bazė gerokai mažesnė nei vaikų, turinčių neurovystymosi sutrikimų.
+Toje pačioje apžvalgoje registrų ir apsinuodijimų duomenys rodė, kad kai kuriose šalyse didėjo melatonino skyrimas, ilgesnis vartojimas ir atsitiktinio nurijimo atvejai. Tai daugiausia Šiaurės Europos, Australijos, JAV ir Portugalijos duomenys – jie neparodo Lietuvos paplitimo ir patys savaime neįrodo, kad melatoninas sukėlė kiekvieną registruotą sveikatos įvykį.
 
-## Papildų sudėties ir apsinuodijimų rizika
+2023 m. sisteminė apžvalga, vertinusi 5–20 metų vaikus ir paauglius, apėmė 22 atsitiktinių imčių tyrimus su 1 350 dalyvių ir 4 stebėjimo tyrimus su 105 dalyviais, vertinusiais brendimo raidą. Melatoninas nebuvo susijęs su statistiškai aiškiu rimtų nepageidaujamų reiškinių padidėjimu, tačiau nerimti nepageidaujami reiškiniai buvo dažnesni (RR 1,56; 95 % PI 1,01–2,43; 17 tyrimų). Trys stebėjimo tyrimai, vertinę 2–4 metų vartojimą, nurodė mažą arba jokio poveikio brendimo raidai; vienas tyrimas parodė galimo vėlavimo signalą vartojant ilgiau nei 7 metus. Autoriai pabrėžė metodologinius apribojimus. Duomenų apie kaulų sveikatą taip pat nepakanka. Tai nėra įrodymas, kad melatoninas būtinai stabdo brendimą – tai ilgalaikio saugumo neapibrėžtumas.
 
-2017 m. JAV parduotų 31 melatonino papildo tyrime nustatyta, kad tikrasis melatonino kiekis svyravo nuo 83 % mažiau iki 478 % daugiau, nei nurodyta etiketėje; dalyje produktų aptikta serotonino. Tai vienos rinkos ir konkretaus laikotarpio tyrimas, todėl jo skaičių negalima automatiškai pritaikyti visiems Lietuvoje parduodamiems produktams.
+2026 m. lapkričio 6 d. internete paskelbtoje pediatrinėje klinikinėje apžvalgoje (žurnalo numeris numatytas 2027 m. sausį) taip pat pabrėžiama, kad melatoninas gali turėti vietą gydant tam tikrus vaikų nemigos ir cirkadinio ritmo sutrikimus, tačiau įrodymų bazė vaikams su neurovystymosi sutrikimais yra stipresnė nei įprastai besivystantiems vaikams. Apžvalgoje elgesio ir miego režimo priemonės įvardijamos kaip pirmo pasirinkimo strategija. Tai naratyvinė klinikinė apžvalga, o ne naujas klinikinis tyrimas.
 
-JAV 2012–2021 m. apsinuodijimų centrams pranešta apie 260 435 vaikų ir paauglių melatonino nurijimo atvejus; metinis pranešimų skaičius per šį laikotarpį padidėjo 530 %. Dauguma atvejų buvo atsitiktiniai, ypač mažiems vaikams. Tai JAV pranešimų sistema, todėl skaičių negalima tiesiogiai perkelti Lietuvai, tačiau ji pagrindžia saugaus laikymo svarbą.
+## Papildų sudėties ir atsitiktinio nurijimo rizika
+
+2017 m. Kanados Guelph miesto parduotuvėse ir vaistinėse pirktų 31 melatonino papildo mėginių tyrime (16 prekės ženklų) tikrasis melatonino kiekis svyravo nuo 83 % mažesnio iki 478 % didesnio nei nurodyta etiketėje. Daugiau kaip 71 % mėginių melatonino kiekis neatitiko etiketės deklaracijos net ±10 % ribose. Serotonino aptikta 8 iš 30 mėginių, kuriuose jis buvo tirtas. Tai vienos vietovės ir konkretaus laikotarpio produktų laboratorinis tyrimas, todėl jo skaičių negalima automatiškai pritaikyti visiems Lietuvoje ar ES parduodamiems produktams.
+
+JAV apsinuodijimų centrams 2012–2021 m. pranešta apie 260 435 melatonino nurijimo atvejus tarp vaikų, paauglių ir jaunuolių iki 19 metų; metinis pranešimų skaičius per šį laikotarpį padidėjo 530 %. 94,3 % pranešimų buvo apie netyčinį nurijimą, o 84,4 % atvejų vaikai buvo be simptomų. 1,6 % pranešimų buvo priskirti rimtesnėms pasekmėms; penkiems vaikams prireikė dirbtinės plaučių ventiliacijos, du mirė. Vienas mirties atvejis buvo susijęs su tyčiniu netinkamu vaisto vartojimu, o kito priežastis liko neaiški. Šie skaičiai yra JAV apsinuodijimų centrų pranešimai, o ne Lietuvos paplitimo ar individualios rizikos rodikliai; jie taip pat neįrodo, kad melatoninas vienas pats sukėlė kiekvieną sunkų padarinį. Pirminė CDC ataskaita buvo pataisyta 2022 m. liepos mėn. erratumu; šiame straipsnyje naudojamas pataisytas 84,4 % skaičius.
 
 ## Išvada
 
-Melatoninas nėra neribotai saugus vien todėl, kad organizmas jį gamina natūraliai. Jis gali būti naudingas konkrečioms indikacijoms, ypač kai vartojimas parinktas ir stebimas sveikatos specialisto. **Vaikams jo nereikėtų duoti savarankiškai**, o pirmiausia svarbu įvertinti miego problemos priežastį ir taikyti elgesio bei miego režimo priemones. Papildus būtina laikyti vaikams nepasiekiamoje vietoje.
+Melatoninas nėra neribotai saugus vien todėl, kad organizmas jį gamina natūraliai. Jis gali būti naudingas konkrečioms indikacijoms, ypač kai vartojimas parinktas ir stebimas sveikatos specialisto. **Vaikams jo nereikėtų duoti savarankiškai**: pirmiausia reikia įvertinti miego problemos priežastį ir taikyti elgesio bei miego režimo priemones. Ilgalaikio vartojimo saugumo duomenys riboti, o papildų sudėtis gali skirtis nuo etiketės. Melatonino produktus būtina laikyti vaikams nepasiekiamoje vietoje, geriausia originalioje pakuotėje su vaikų neatidaromu dangteliu.
