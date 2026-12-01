@@ -194,3 +194,33 @@ hr{border:0;border-top:1px solid var(--linija)}
  .logo-pavadinimas{font-size:17px}
  nav{border-top:1px solid var(--linija);padding-top:8px}
 }
+
+
+/* Brand consistency hardening: ensure every internal route uses the same theme. */
+:root {
+  color-scheme: dark;
+  --fonas:#071426; --kortele:#0d1d32; --tekstas:#f3f7fc; --blankus:#a8b8cb;
+  --linija:#243951; --akcentas:#20b8e8; --akcentas-tamsus:#0d91c2;
+  --sviesiai-zalia:#102c42; --shadow:0 16px 42px rgba(0,0,0,.24);
+}
+html, body { background:#071426; color:#f3f7fc; }
+body { min-height:100vh; }
+header.virsus { background:rgba(7,20,38,.96); border-bottom:1px solid #243951; }
+header.virsus .logo { display:flex; align-items:center; color:#f3f7fc; }
+header.virsus .logo img.logo-zenklas { display:block; width:46px; height:46px; object-fit:contain; background:transparent; }
+header.virsus .logo-pavadinimas { display:flex; flex-direction:column; color:#f3f7fc; line-height:1.02; }
+header.virsus .logo-pavadinimas span:last-child { color:#20b8e8; }
+header.virsus nav a { color:#b4c3d4; }
+header.virsus nav a:hover, header.virsus nav a[aria-current="page"] { color:#49c9ed; background:#102c42; }
+main.konteineris { color:#f3f7fc; }
+main.konteineris h1, main.konteineris h2, main.konteineris h3, main.konteineris h4 { color:#f3f7fc; }
+main.konteineris .puslapio-ivadas p, main.konteineris p.blankus { color:#a8b8cb; }
+main.konteineris .kortele, main.konteineris .info-blokas { color:#f3f7fc; background:#0d1d32; border-color:#243951; }
+main.konteineris .eyebrow { color:#51cfee; }
+main.konteineris input, main.konteineris select, main.konteineris textarea {
+  color:#f3f7fc; background:#09182a; border-color:#30465f;
+}
+main.konteineris input::placeholder, main.konteineris textarea::placeholder { color:#8296ad; }
+main.konteineris button, main.konteineris .mygtukas { color:#041321; background:#13a9d8; }
+footer.apacia { color:#a8b8cb; background:#09182a; border-color:#243951; }
+footer.apacia strong { color:#f3f7fc; }
