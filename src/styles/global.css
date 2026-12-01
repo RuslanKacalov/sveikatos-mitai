@@ -120,3 +120,77 @@ form input[type=email],form input[type=url]{font:inherit;width:100%;padding:13px
  .article-verdict{padding:20px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Sveikatos mitai — unified midnight / cyan brand system */
+:root {
+  color-scheme: dark;
+  --fonas:#071426;
+  --kortele:#0d1d32;
+  --tekstas:#f3f7fc;
+  --blankus:#a8b8cb;
+  --linija:#243951;
+  --akcentas:#20b8e8;
+  --akcentas-tamsus:#0d91c2;
+  --patvirtinta:#55d6a0;
+  --is-dalies:#f0c36b;
+  --nepatvirtinta:#9fb4ca;
+  --mitas:#ff8792;
+  --pavojinga:#ff777d;
+  --ispejimas-fonas:#30291d;
+  --sviesiai-zalia:#102c42;
+  --shadow:0 16px 42px rgba(0,0,0,.24);
+}
+body{background:var(--fonas);color:var(--tekstas)}
+a{color:var(--akcentas)}
+a:hover{color:#7de0fa}
+.bandomoji{background:#0b1b2f;color:#9eb4c9;border-color:#1d344c}
+.virsus{background:rgba(7,20,38,.94);border-color:var(--linija)}
+.logo{gap:12px;color:var(--tekstas);font-size:16px}
+.logo-zenklas{display:block;width:46px;height:46px;object-fit:contain;padding:0;border-radius:0;background:transparent}
+.logo-pavadinimas{display:flex;flex-direction:column;line-height:1.02;letter-spacing:-.045em;font-size:18px;font-weight:800}
+.logo-pavadinimas span:last-child{color:#20b8e8}
+nav a{color:#b4c3d4}
+nav a:hover,nav a[aria-current="page"]{background:#102c42;color:#49c9ed}
+h1,h2,h3,h4{color:#f3f7fc}
+main>p:first-of-type{color:var(--blankus)}
+.kortele,.info-blokas{background:var(--kortele);border-color:var(--linija);box-shadow:0 3px 14px rgba(0,0,0,.12)}
+.mito-kortele:hover{border-color:#247da0;box-shadow:var(--shadow)}
+.blankus,.perziura,.article-meta{color:var(--blankus)}
+.v-patvirtinta{color:#70e4b2;background:#102d2b;border-color:#205b4d}
+.v-is-dalies{color:#f4cd83;background:#332b1c;border-color:#66502b}
+.v-nepatvirtinta{color:#b5c9de;background:#18283b;border-color:#344b65}
+.v-mitas{color:#ffabb2;background:#351f2a;border-color:#673744}
+.v-pavojinga{color:#ff9ca0;background:#351e27;border-color:#69333b}
+.ispejimas{background:#30291d;border-color:#66502b;color:#f5dfb6}
+input[type=search],input[type=text],input[type=email],input[type=url],select,textarea{
+  background:#09182a;color:var(--tekstas);border-color:#30465f
+}
+input::placeholder,textarea::placeholder{color:#8296ad}
+input:focus,select:focus,textarea:focus{border-color:#20b8e8;box-shadow:0 0 0 3px rgba(32,184,232,.16)}
+button,.mygtukas{background:#13a9d8;color:#041321}
+button:hover,.mygtukas:hover{background:#48c9ec;color:#041321}
+button.antrinis{background:#102c42;color:#9ce7fb;border-color:#28536d}
+.apacia{background:#09182a;border-color:var(--linija);color:var(--blankus)}
+.apacia strong{color:var(--tekstas)}
+.hero{background:linear-gradient(135deg,#0d2740 0%,#0b1b30 58%,#103348 100%);border-color:#24445f}
+.hero:after{border-color:rgba(32,184,232,.16);box-shadow:0 0 0 35px rgba(32,184,232,.045),0 0 0 75px rgba(32,184,232,.025)}
+.hero p{color:#b6c8d9}
+.eyebrow{color:#51cfee}
+.hero-search{background:#09182a;border-color:#2b4862}
+.hero-search input{background:transparent;color:var(--tekstas)}
+.hero-meta{color:#a7bacd}
+.info-blokas p{color:var(--blankus)}
+.article-verdict{background:#0d2635;border-color:#24556a}
+.tag-list span{background:#102c42;color:#a6e8f7}
+details{background:#0b1b2f;border-color:var(--linija)}
+summary{color:#eaf3fb}
+form label{color:#dce7f2}
+form input[type=email],form input[type=url]{background:#09182a;color:var(--tekstas);border-color:#30465f}
+hr{border:0;border-top:1px solid var(--linija)}
+::selection{background:rgba(32,184,232,.32);color:#fff}
+@media(max-width:760px){
+ .logo-zenklas{width:42px;height:42px}
+ .logo-pavadinimas{font-size:17px}
+ nav{border-top:1px solid var(--linija);padding-top:8px}
+}
