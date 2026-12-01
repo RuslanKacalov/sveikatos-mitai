@@ -2,7 +2,7 @@
 teiginys: "Magnis padeda nuo visko: nerimo, nemigos, streso"
 verdiktas: nepatvirtinta
 irodymu_lygis: C
-trumpai: Magnis būtinas normaliai organizmo veiklai, tačiau papildų nauda nerimui ir miegui nėra patikimai įrodyta visiems. 2026 m. miego tyrimų apžvalga nustatė prieštaringus rezultatus ir žemą arba labai žemą įrodymų tikrumą.
+trumpai: Magnis būtinas normaliai organizmo veiklai, tačiau papildai nėra universali priemonė nuo nerimo, streso ar nemigos. 2026 m. atsitiktinių imčių tyrimų apžvalga nerado pakankamai patikimų įrodymų rekomenduoti magnį įprastam nemigos gydymui; nerimo tyrimai taip pat nevienalyčiai.
 tema: Papildai
 zymos: [magnis, nerimas, stresas, miegas, nemiga, papildai]
 raudonos_veliaveles:
@@ -37,6 +37,14 @@ saltiniai:
     doi: 10.1080/19390211.2026.2719670
     tipas: sistemine-apzvalga
     patikrinta: true
+  - pavadinimas: "Safety of magnesium l-threonate as a novel food pursuant to Regulation (EU) 2015/2283 and bioavailability of magnesium from this source in the context of Directive 2002/46/EC"
+    autoriai: EFSA Panel on Nutrition, Novel Foods and Food Allergens
+    metai: 2024
+    leidinys: EFSA Journal
+    doi: 10.2903/j.efsa.2024.8656
+    url: https://doi.org/10.2903/j.efsa.2024.8656
+    tipas: kita
+    patikrinta: true
   - pavadinimas: "Magnesium supplementation for anxiety and depression: a systematic review of clinical evidence and mechanistic insights"
     autoriai: Campedelli L, Cicoli A, Lastretti M, Spagna S, D’Aleo E
     metai: 2026
@@ -55,7 +63,7 @@ atnaujinta: "2026-11-30"
 
 2017 m. sisteminė apžvalga įtraukė 18 tyrimų ir rado galimų teigiamų signalų, ypač kai kurioms nerimo simptomų turinčioms grupėms. Tačiau tyrimai buvo nevienalyčiai, dažnai maži ir metodologiškai riboti. Autoriai pabrėžė, kad patikimesnėms išvadoms reikia geresnių klinikinių tyrimų. Tai nėra įrodymas, kad magnis gydo nerimo sutrikimą ar stresą.
 
-2026 m. sisteminė apžvalga apibendrino 21 žmogaus tyrimą – 9 atsitiktinių imčių tyrimus, 8 stebėjimo tyrimus ir 4 ankstesnes apžvalgas. Joje nurodyta, kad kai kuriuose tyrimuose magnio papildymas buvo susijęs su mažesniais nerimo ar depresijos simptomais, ypač esant mažam magnio kiekiui ar kaip papildoma priemonė. Tačiau tyrimų dozės, preparatai ir dalyvių grupės skyrėsi, todėl rezultatai negali būti laikomi universalia rekomendacija.
+2026 m. sisteminė apžvalga apibendrino 21 žmogaus tyrimą – 9 atsitiktinių imčių tyrimus, 8 stebėjimo tyrimus ir 4 ankstesnes apžvalgas. Joje aprašyti galimi teigiami signalai, ypač kai kurioms grupėms, tačiau dėl didelio tyrimų nevienalytiškumo nauja metaanalizė neatlikta. Apžvalgos abstrakte nerimo įrodymų tikrumas apibūdinamas kaip žemas–vidutinis, o kai kuriose išvadų vietose pateikiamos stipresnės formuluotės. Todėl jos optimistinių apibendrinimų nereikėtų laikyti įrodymu, kad magnis gydo nerimo sutrikimą ar kad jis tinka visiems. Tyrimų dozės, preparatai ir dalyvių grupės skyrėsi.
 
 ## Miegas
 
@@ -65,7 +73,9 @@ atnaujinta: "2026-11-30"
 
 ## Saugumas
 
-Magnis iš maisto ir didelės papildų dozės nėra tas pats. Papildai gali sukelti viduriavimą, pykinimą ir pilvo spazmus. Esant sutrikusiai inkstų funkcijai, magnio perteklius gali kauptis organizme, todėl papildus reikėtų aptarti su gydytoju. Taip pat magnis gali trukdyti įsisavinti kai kuriuos antibiotikus ir kitus vaistus, jei vartojamas tuo pačiu metu.
+Magnis iš įprasto maisto ir magnio papildai nėra tas pats. Europos Sąjungos mokslinis komitetas (SCF), kurio nustatytą ribą EFSA tebenurodo savo suvestinėse, suaugusiesiems nustatė 250 mg per parą viršutinį toleruotiną kiekį iš lengvai atsiskiriančių magnio druskų ir papildų. Ši riba **neapima** natūraliai maiste esančio magnio. Ji nustatyta daugiausia dėl lengvo vidurius laisvinančio poveikio. Tai nėra rekomenduojama dozė ar riba, nuo kurios kiekvienam būtinai pasireiškia žala. JAV NIH taiko kitą – 350 mg per parą – ribą papildams ir vaistams; skirtingų institucijų ribų nereikėtų suplakti.
+
+Papildai gali sukelti viduriavimą, pykinimą ir pilvo spazmus. Esant sutrikusiai inkstų funkcijai, magnio perteklius gali kauptis organizme ir sukelti rimtą toksinį poveikį. Magnis gali mažinti kai kurių tetraciklinų ir fluorochinolonų antibiotikų bei geriamųjų bisfosfonatų įsisavinimą, todėl vartojimo laiką reikia suderinti su gydytoju ar vaistininku.
 
 ## Išvada
 
