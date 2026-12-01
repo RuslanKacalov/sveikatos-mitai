@@ -75,3 +75,50 @@ Neužbaigta:
 - nepriklausomo žmogaus recenzento peržiūra.
 
 Šis dokumentas nėra gydytojo patvirtinimas. Viešas straipsnio statusas ir nepriklausomo audito registras neturi būti žymimi kaip baigti remiantis vien šia preliminaria peržiūra.
+
+
+## 7. Nauji 2025–2026 m. šaltiniai
+
+### Harris ir kt., 2026 – terapinio potencialo ir netinkamo vartojimo apžvalga
+
+PMID: 42385163  
+DOI: https://doi.org/10.1249/JSR.0000000000001352  
+PubMed: https://pubmed.ncbi.nlm.nih.gov/42385163/
+
+- Apžvalga apibendrina SARM tyrimų terapinį potencialą ir piktnaudžiavimo rizikas.
+- Klinikiniuose tyrimuose liesa kūno masė didėjo maždaug 1–1,5 kg, priklausomai nuo dozės.
+- Kartu mažėjo testosterono, SHBG ir HDL; kai kuriems junginiams nustatytas grįžtamas aminotransferazių padidėjimas.
+- Fizinės funkcijos pagerėjimas buvo nenuoseklus.
+- Apžvalga pažymi, kad produktai, parduodami kaip SARM, dažnai neteisingai paženklinti; kai kuriuose aptikta kitų nepatvirtintų medžiagų, o dozės neatitiko etikečių.
+
+**Vertinimas:** naudinga nauja sintezė, parodanti, kad liesos masės pokytis neįrodo saugumo ar aiškios funkcinės naudos. Tai nėra ilgalaikis rekreacinių vartotojų RCT, todėl negalima jos naudoti tiksliam ilgalaikės rizikos dažniui apskaičiuoti.
+
+### 2025 m. kritinė apžvalga apie SARM selektyvumą
+
+DOI: https://doi.org/10.3389/fendo.2025.1634799  
+Pilnas tekstas: https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2025.1634799/full
+
+Apžvalga kritiškai vertina prielaidą, kad SARM selektyvumas raumenų ir kitų audinių atžvilgiu žmonėms automatiškai reiškia mažesnę klinikinę riziką. Ikiklinikiniai duomenys atrodo palankesni nei klinikiniai įrodymai; nėra tiesioginių palyginamųjų tyrimų, kurie įrodytų aiškų saugumo pranašumą prieš įprastus androgenus.
+
+**Vertinimas:** mechanistinė ir kritinė apžvalga, ne naujas RCT. Ji padeda išvengti rinkodarinės formuluotės „selektyvus = saugus“.
+
+### NIH LiverTox, atnaujinta 2025-09-20
+
+https://www.ncbi.nlm.nih.gov/books/NBK619971/
+
+NIH LiverTox aprašas nurodo, kad SARM produktai, įsigyti rekreaciniam vartojimui ar esantys papilduose kaip nepažymėtos priemaišos, siejami su sunkiais cholestazinės geltos atvejais. Aprašyti atvejai gali užsitęsti kelis mėnesius. Tai farmakologinės / klinikinės informacijos apžvalga, o ne rizikos dažnio tyrimas.
+
+### FDA – atnaujintas saugumo įspėjimas
+
+https://www.fda.gov/drugs/fraudulent-products/certain-bodybuilding-products-put-consumers-risk-heart-attack-stroke-serious-liver-damage-and-more
+
+FDA pabrėžia, kad socialiniuose tinkluose SARM reklamuojami ir paaugliams bei jauniems suaugusiesiems. Agentūra nurodo galimus kepenų pažeidimus, infarktą, insultą, nevaisingumą ir seksualinės funkcijos sutrikimus; tai saugumo signalai, o ne individualios rizikos prognozė.
+
+## 8. Papildyta sintezė
+
+- SARM klinikiniuose tyrimuose gali padidinti liesą kūno masę, tačiau tai nereiškia, kad pagerėja sportinė funkcija ar kad preparatai yra saugūs.
+- Testosterono, SHBG ir HDL sumažėjimas yra svarbūs biologiniai nepageidaujami pokyčiai.
+- Rekreacinis vartojimas dažnai vyksta didesnėmis dozėmis, su kelių preparatų deriniais ir be medicininės priežiūros; klinikinių tyrimų duomenys negali būti tiesiogiai perkeliami į tokį vartojimą.
+- Produktų etiketės ne visada atitinka tikrąją sudėtį, todėl vartotojas gali nežinoti, kokią medžiagą ar dozę iš tikrųjų vartoja.
+- Jaunesniems žmonėms papildomą atsargumą pagrindžia hormonų sistemos vystymasis ir tiesioginių ilgalaikio saugumo duomenų stoka.
+
