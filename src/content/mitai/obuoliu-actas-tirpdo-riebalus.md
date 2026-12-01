@@ -36,6 +36,14 @@ saltiniai:
     doi: 10.5177/ntvt.2012.12.12192
     tipas: kita
     patikrinta: true
+  - pavadinimas: "Vinegar Consumption and Health: An Umbrella Review of Meta-Analyses of Randomized Controlled Trials"
+    autoriai: Shahmohammadi F, Amiri Khosroshahi R, Derakhshanian H, Mohammadi H
+    metai: 2026
+    leidinys: Food Science & Nutrition
+    pmid: "42110393"
+    doi: 10.1002/fsn3.71849
+    tipas: sistemine-apzvalga
+    patikrinta: true
 gydytojo_perziura:
   busena: laukia
 sukurta: "2026-11-30"
@@ -48,11 +56,13 @@ Ne. Obuolių actas nėra riebalų tirpiklis ir nepašalina riebalinio audinio. K
 
 ## Ką rodo 2025 m. metaanalizė
 
-2025 m. sisteminė apžvalga ir metaanalizė apėmė 10 atsitiktinių imčių tyrimų, kuriuose dalyvavo 789 suaugusieji, turintys antsvorio, nutukimą ar 2 tipo diabetą. Bendroje analizėje nustatyti statistiškai reikšmingi kūno svorio, KMI ir liemens apimties pokyčiai. Tačiau:
+2025 m. rugsėjo 19 d. paskelbta sisteminė apžvalga ir metaanalizė apėmė 10 atsitiktinių imčių tyrimų (789 suaugusieji, turintys antsvorio, nutukimą ar 2 tipo diabetą). Joje nustatyti statistiškai reikšmingi kūno svorio, KMI ir liemens apimties pokyčiai. **Svarbi metodologinė išlyga:** į šios metaanalizės įtrauktų tyrimų lentelę pateko ir 2024 m. BMJ tyrimas, kuris 2025 m. rugsėjo 23 d. buvo atšauktas – praėjus keturioms dienoms po metaanalizės paskelbimo. Todėl 2025 m. metaanalizės bendri įverčiai nėra nepriklausomas patvirtinimas, kad obuolių actas mažina svorį; būtina atsargiai vertinti, kiek jos išvados priklauso nuo vėliau atšaukto tyrimo. Taip pat:
 - tyrimų nevienalytiškumas buvo didelis, ypač KMI rodikliui;
 - intervencijos truko ne ilgiau kaip kelis mėnesius, todėl ilgalaikis poveikis nežinomas;
 - kitiems kūno sudėties rodikliams reikšmingo poveikio nenustatyta;
 - rezultatai nėra pagrindas rekomenduoti actą kaip savarankišką svorio mažinimo gydymą.
+
+2026 m. skėtinė metaanalizių apžvalga apibendrino ne vien obuolių, bet įvairių rūšių actą. Joje nustatytas vidutinis apie 1,06 kg kūno svorio skirtumas, tačiau KMI ir liemens apimties reikšmingo pokyčio nenustatyta. Apžvalgos svorio analizėje buvo 12 tyrimų iš keturių ankstesnių metaanalizių; atšauktas 2024 m. Libano tyrimas į šį 12 tyrimų sąrašą neįtrauktas. Vis dėlto tai nėra vien obuolių acto įvertis, o pirminių tyrimų ir metaanalizių persidengimas reiškia, kad šių rezultatų negalima laikyti naujais nepriklausomais 12 tyrimų patvirtinimais.
 
 ## Svarbus atšauktas tyrimas
 
