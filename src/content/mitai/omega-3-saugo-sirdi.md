@@ -36,7 +36,7 @@ saltiniai:
     leidinys: New England Journal of Medicine
     pmid: "30415628"
     doi: 10.1056/NEJMoa1812792
-    tipas: atsitiktiniu-iminciu-tyrimas
+    tipas: rct
     patikrinta: true
   - pavadinimas: "Effect of High-Dose Omega-3 Fatty Acids vs Corn Oil on Major Adverse Cardiovascular Events in Patients at High Cardiovascular Risk: The STRENGTH Randomized Clinical Trial"
     autoriai: Nicholls SJ, Lincoff AM, Garcia M ir kt.
@@ -49,6 +49,8 @@ saltiniai:
   - pavadinimas: "Omega-3 Fatty Acids"
     autoriai: NIH Office of Dietary Supplements
     metai: 2025
+    leidinys: NIH Office of Dietary Supplements
+    tipas: institucija
     url: https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/
     tipas: kita
     patikrinta: true
