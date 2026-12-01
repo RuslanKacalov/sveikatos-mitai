@@ -81,6 +81,8 @@ https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.016
 
 ## 8. 2026 m. AF metaanalizė – 35 RCT / 114 592 dalyviai
 
+**Žurnalas:** Circulation: Arrhythmia and Electrophysiology.
+
 Abuknesha NR, O'Keefe JH, Qian F ir kt. *Effects of Omega-3 Fatty Acid Treatment on Risk for Atrial Fibrillation: An Updated Meta-Analysis of 35 Trials including 114 592 Individuals.* Circulation: Arrhythmia and Electrophysiology. 2026; DOI 10.1161/CIRCEP.125.014785; PMID 42517224; PMCID PMC13489779.  
 Pilnas tekstas: https://pmc.ncbi.nlm.nih.gov/articles/PMC13489779/
 
