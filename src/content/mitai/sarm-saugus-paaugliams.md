@@ -2,7 +2,7 @@
 teiginys: SARM nėra saugi steroidų alternatyva, o „testosterono stiprintuvų“ saugumas priklauso nuo konkrečios sudėties
 verdiktas: pavojinga
 irodymu_lygis: C
-trumpai: SARM nėra patvirtinti vaistai raumenų auginimui ar sportiniams rezultatams gerinti. Jie siejami su kepenų pažeidimu, hormonų slopinimu ir galimais širdies bei kraujagyslių pažeidimais. „Testosterono stiprintuvai“ nėra viena vienalytė medžiagų grupė.
+trumpai: SARM nėra patvirtinti vaistai raumenų auginimui ar sportiniams rezultatams gerinti. Tyrimuose matomas nedidelis liesos kūno masės didėjimas, bet kartu slopinamas testosteronas ir HDL, o realiame vartojime aprašyti kepenų pažeidimai bei kiti rimti nepageidaujami reiškiniai. „Testosterono stiprintuvai“ nėra viena vienalytė medžiagų grupė.
 tema: Sportas
 zymos: [SARM, steroidai, testosteronas, sporto papildai, raumenys, dopingas, kepenys]
 jautri_tema: true
@@ -30,6 +30,21 @@ saltiniai:
     doi: 10.1007/s00228-023-03592-3
     tipas: apzvalga
     patikrinta: true
+  - pavadinimas: "Selective Androgen Receptor Modulators: A Review of Their Therapeutic Promise and Concerns of Misuse"
+    autoriai: Harris DR, Pigg QW, Inoue DS ir kt.
+    metai: 2026
+    leidinys: Current Sports Medicine Reports
+    pmid: "42385163"
+    doi: 10.1249/JSR.0000000000001352
+    tipas: apzvalga
+    patikrinta: true
+  - pavadinimas: "Selective androgen receptor modulators: a critical appraisal"
+    autoriai: Autorių grupė
+    metai: 2025
+    leidinys: Frontiers in Endocrinology
+    doi: 10.3389/fendo.2025.1634799
+    tipas: apzvalga
+    patikrinta: true
   - pavadinimas: "Certain bodybuilding products put consumers at risk for heart attack, stroke, serious liver damage and more"
     autoriai: U.S. Food and Drug Administration
     metai: 2025
@@ -40,7 +55,7 @@ saltiniai:
 gydytojo_perziura:
   busena: laukia
 sukurta: "2026-11-30"
-atnaujinta: "2026-11-30"
+atnaujinta: "2026-12-01"
 ---
 
 ## Kas yra SARM
@@ -51,7 +66,11 @@ SARM (selektyvūs androgenų receptorių moduliatoriai) veikia androgenų recept
 
 2025 m. sisteminė apžvalga, apėmusi 72 publikacijas, aprašė SARM vartojimo sąsajas su testosterono slopinimu, kepenų pažeidimu, širdies toksiniu poveikiu ir sausgyslių pažeidimais. Apžvalga taip pat nurodė, kad internete įsigytuose produktuose aptinkama kitų, etiketėje nenurodytų medžiagų. Tai sisteminė apžvalga, kurios įrodymų lygis įvertintas kaip IV; dalis žalos duomenų paremta atvejų aprašymais, todėl negalima visų rizikų dažnio tiksliai apskaičiuoti.
 
-FDA įspėja apie galimus kepenų pažeidimus, širdies infarkto ar insulto riziką, seksualinės funkcijos sutrikimus, nevaisingumą ir kitus rimtus padarinius. Tai saugumo įspėjimas, o ne įrodymas, kad kiekvienam vartotojui pasireikš visi šie poveikiai.
+2026 m. apžvalga apie SARM terapinį potencialą ir netinkamą vartojimą pažymėjo, kad klinikiniuose tyrimuose liesa kūno masė didėjo maždaug 1–1,5 kg, priklausomai nuo dozės, tačiau kartu mažėjo testosterono, lytinius hormonus surišančio globulino (SHBG) ir HDL koncentracijos. Kai kuriems junginiams nustatytas grįžtamas kepenų fermentų padidėjimas, o fizinės funkcijos pagerėjimas buvo nenuoseklus. Tai svarbus niuansas: tam tikras kūno sudėties pokytis nėra tas pats, kas įrodytas saugumas ar ilgalaikė sportinė nauda.
+
+2025 m. kritinė apžvalga taip pat kėlė klausimą, ar SARM „audinių selektyvumas“ žmonėms iš tiesų suteikia kliniškai reikšmingą saugumo pranašumą. Palankūs selektyvumo rodikliai daugiausia matomi ikiklinikiniuose modeliuose, o žmonių duomenys nepatvirtina, kad SARM būtų saugi alternatyva anaboliniams steroidams.
+
+FDA įspėja apie galimus kepenų pažeidimus, širdies infarkto ar insulto riziką, seksualinės funkcijos sutrikimus, nevaisingumą ir kitus rimtus padarinius. 2025 m. rugsėjį atnaujintas NIH LiverTox aprašas nurodo, kad su SARM siejami cholestazinės geltos atvejai, kartais užsitęsiantys kelis mėnesius; tai ypač svarbus saugumo signalas, nors atvejų aprašymai neleidžia apskaičiuoti rizikos dažnio. Tai saugumo įspėjimas, o ne įrodymas, kad kiekvienam vartotojui pasireikš visi šie poveikiai.
 
 **Svarbu atskirti SARM nuo „natūralių testosterono stiprintuvų“.** Tai nėra viena sudedamoji medžiaga ar vienoda produktų klasė. Jų sudėtis, veiksmingumo įrodymai ir rizikos skiriasi, todėl negalima visų produktų paskelbti vienodai pavojingais ar veiksmingais. Tačiau užrašas „natūralus“ savaime negarantuoja saugumo, kokybės ar testosterono padidėjimo.
 
