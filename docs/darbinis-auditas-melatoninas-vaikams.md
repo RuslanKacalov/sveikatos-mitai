@@ -58,7 +58,21 @@ PMID: 42989694
 
 Apžvalga pabrėžia, kad įrodymų bazė vaikams su neurovystymosi sutrikimais yra stipresnė nei įprastai besivystantiems vaikams; aptariamas didėjantis vartojimas, nereceptinių produktų sudėties patikimumas ir atsitiktinis nurijimas. Elgesio intervencijos nurodomos kaip pirmo pasirinkimo priemonė.
 
-## 5. Dabartinio straipsnio teiginių patikra
+## 5. Tarptautinės vaikų miego asociacijos (IPSA) 2025 m. ekspertų konsensusas
+
+DOI: https://doi.org/10.1016/j.sleep.2025.02.002  
+PMID: 39923609  
+Visas rekomendacijų tekstas: https://ipsasleep.org/wp-content/uploads/2025/12/Melatonin-use-in-typically-developing-children-IPSA-expert-consensus-recommendations-for-healthcare-providers.pdf
+
+- Dokumentą parengė IPSA Melatonino darbo grupė; rekomendacijas peržiūrėjo ir patvirtino IPSA komitetas bei valdyba.
+- Rekomenduojama melatoniną vartoti tik sveikatos priežiūros specialistui rekomendavus ir prižiūrint; jis turi būti laikomas vaistu, nors dažnai vadinamas „natūraliu“.
+- Įprastai besivystantiems vaikams ilgesnis nei 3–6 mėnesių vartojimas daugumai nėra nurodomas / pagrįstas.
+- Jei vartojimas tęsiasi ilgiau, rekomenduojama konsultuotis su miego medicinos specialistu, reguliariai vertinti veiksmingumą, šalutinius reiškinius ir periodiškai iš naujo įvertinti, ar vaisto vis dar reikia.
+- Tai ekspertų konsensusas, o ne atsitiktinių imčių klinikinis tyrimas. 3–6 mėnesių riba nėra biologinė „saugumo riba“ ir neįrodo, kad ilgesnis vartojimas būtinai sukelia žalą.
+
+**Vertinimas:** tai naujesnis, tiesiogiai į įprastai besivystančius vaikus orientuotas praktinis šaltinis. Jis sustiprina straipsnio rekomendaciją dėl specialisto priežiūros ir aiškesnio ilgalaikio vartojimo ribojimo.
+
+## 6. Dabartinio straipsnio teiginių patikra
 
 | Teiginys | Vertinimas | Ribos |
 |---|---|---|
@@ -69,9 +83,10 @@ Apžvalga pabrėžia, kad įrodymų bazė vaikams su neurovystymosi sutrikimais 
 | Papildų etiketės kiekis gali skirtis nuo faktinio | Pagrįstas konkretaus 2017 m. tyrimo kontekste | Tyrimas atliktas su 31 JAV produktu; negalima apibendrinti visai Lietuvos rinkai. |
 | Atsitiktinis vaikų nurijimas kelia saugumo problemų | Pagrįstas | JAV stebėsenos duomenys negali būti laikomi Lietuvos statistika. |
 
-## 6. Redakciniai sprendimai
+## 7. Redakciniai sprendimai
 
 - Įtrauktas 2026 m. JAMA Network Open sisteminės apžvalgos šaltinis.
+- Įtrauktas 2025 m. IPSA ekspertų konsensusas; įvardytas 3–6 mėn. ilgalaikio vartojimo apribojimas daugumai įprastai besivystančių vaikų ir reguliarios peržiūros poreikis.
 - Įtrauktas 2023 m. GRADE sisteminės apžvalgos šaltinis ir 2024 m. Europos ekspertų rekomendacijos.
 - Atskirta 0–6 m. amžiaus grupė nuo vyresnių vaikų ir neurovystymosi sutrikimų grupių.
 - Pašalintas galimas pernelyg platus įspūdis, kad vaikų melatoninas visais atvejais neveiksmingas.
