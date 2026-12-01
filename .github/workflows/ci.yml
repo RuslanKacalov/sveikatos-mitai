@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -27,6 +27,8 @@ jobs:
         run: python scripts/check_editorial_register.py
       - name: Validate independent audit and expert review registers
         run: python scripts/check_independent_audit.py
+      - name: Regenerate lockfile for patched Astro
+        run: npm install --package-lock-only --ignore-scripts
       - run: npm ci
       - name: Report dependency vulnerabilities
         run: |
@@ -34,3 +36,14 @@ jobs:
           node -e "const a=require('./npm-audit-report.json'); console.log(JSON.stringify({metadata:a.metadata?.vulnerabilities, advisories:Object.entries(a.vulnerabilities||{}).map(([name,v])=>({name,severity:v.severity,range:v.range,fixAvailable:v.fixAvailable,via:v.via.map(x=>typeof x==='string'?x:{title:x.title,url:x.url,range:x.range})}))},null,2))"
       - name: Astro production build
         run: npm run build
+      - name: Commit regenerated lockfile
+        run: |
+          if ! git diff --quiet -- package-lock.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add package-lock.json
+            git commit -m "Regenerate lockfile for patched Astro"
+            git fetch origin security/astro-7-upgrade
+            git rebase FETCH_HEAD
+            git push origin HEAD:refs/heads/security/astro-7-upgrade
+          fi
