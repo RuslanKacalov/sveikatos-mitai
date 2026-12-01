@@ -73,14 +73,14 @@ saltiniai:
     metai: 2026
     leidinys: WHO global report
     url: https://www.who.int/publications/i/item/9789240114920
-    tipas: ataskaita
+    tipas: institucija
     patikrinta: true
   - pavadinimas: "Teismas: nikotino pagalvėlių „Grant“ dizainas neteisėtai imitavo tabako gaminį „Snus“"
     autoriai: Narkotikų, tabako ir alkoholio kontrolės departamentas
     metai: 2026
     leidinys: NTAKD
     url: https://ntakd.lrv.lt/lt/naujienos/teismas-nikotino-pagalveliu-grant-dizainas-neteisetai-imitavo-tabako-gamini-snus-VbH/
-    tipas: oficiali-informacija
+    tipas: kita
     patikrinta: true
   - pavadinimas: "NTAKD informuoja apie rugsėjo mėnesį taikytas poveikio priemones"
     autoriai: Narkotikų, tabako ir alkoholio kontrolės departamentas
