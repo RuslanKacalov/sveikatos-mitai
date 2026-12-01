@@ -1,7 +1,7 @@
 ---
 teiginys: Ciberžolė (kurkuminas) gydo vėžį
 verdiktas: pavojinga
-irodymu_lygis: D
+irodymu_lygis: C
 trumpai: Nėra patikimų įrodymų, kad kurkuminas išgydo vėžį ar pagerina išgyvenamumą. Žmonių tyrimai daugiausia maži, nevienalyčiai ir metodologiškai riboti; koncentruoti papildai gali pažeisti kepenis ir sąveikauti su gydymu.
 tema: Papildai
 zymos: [ciberžolė, kurkuminas, vėžys, natūralus gydymas, alternatyvi medicina]
