@@ -27,7 +27,7 @@ saltiniai:
     leidinys: Medicina
     pmid: "42654430"
     doi: 10.3390/medicina62081533
-    tipas: naratyvine-apzvalga
+    tipas: apzvalga
     patikrinta: true
   - pavadinimas: "Caffeine and the Young Heart: A Systematic Review of Arrhythmogenic Risks in Children and Adolescents"
     autoriai: Oeffl N, Koestenberger M, Sallmon H, Kurath-Koller S
